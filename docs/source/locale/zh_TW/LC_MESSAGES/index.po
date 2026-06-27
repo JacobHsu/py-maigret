@@ -1,0 +1,120 @@
+# Traditional Chinese translation of Maigret documentation.
+# Copyright (C) 2025, soxoj
+# This file is distributed under the same license as the Maigret package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Maigret 0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-27 15:55+0800\n"
+"PO-Revision-Date: 2026-06-27 16:00+0800\n"
+"Last-Translator: \n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../source/index.rst:36
+msgid "Sections"
+msgstr "章節"
+
+#: ../../source/index.rst:51
+msgid "Advanced usage"
+msgstr "進階用法"
+
+#: ../../source/index.rst:59
+msgid "Use cases"
+msgstr "使用情境"
+
+#: ../../source/index.rst:4 763f45ad189f4f438268507a607cdb07
+msgid "Welcome to the Maigret docs!"
+msgstr "歡迎來到 Maigret 文件！"
+
+#: ../../source/index.rst:6 935f5f5a573a4c42b8343f64ff72394b
+msgid ""
+"**Maigret** is an easy-to-use and powerful OSINT tool for collecting a "
+"dossier on a person by a username (alias) only."
+msgstr ""
+"**Maigret** 是一款易於使用且功能強大的 OSINT 工具，僅憑使用者名稱（別名）即可"
+"蒐集個人檔案。"
+
+#: ../../source/index.rst:8 d02643969ac0497a9be979bc98e97197
+msgid ""
+"This is achieved by checking for accounts on a huge number of sites and "
+"gathering all the available information from web pages."
+msgstr ""
+"它的做法是在海量網站上檢查帳號是否存在，並從網頁中蒐集所有可取得的資訊。"
+
+#: ../../source/index.rst:10 f4f4999963cc4027876aee93da8cdea1
+msgid ""
+"The project's main goal — give to OSINT researchers and pentesters a "
+"**universal tool** to get maximum information about a person of interest "
+"by a username and integrate it with other tools in automatization "
+"pipelines."
+msgstr ""
+"本專案的主要目標 — 為 OSINT 研究人員與滲透測試人員提供一個**通用工具**，僅"
+"憑使用者名稱即可取得目標人物的最大量資訊，並可整合進其他工具的自動化流程中。"
+
+#: ../../source/index.rst:14 0603a97a18354823992d4d481992f0b9
+msgid ""
+"**This tool is intended for educational and lawful purposes only.** The "
+"developers do not endorse or encourage any illegal activities or misuse "
+"of this tool. Regulations regarding the collection and use of personal "
+"data vary by country and region, including but not limited to GDPR in the"
+" EU, CCPA in the USA, and similar laws worldwide."
+msgstr ""
+"**本工具僅供教育與合法用途使用。** 開發者不認可、亦不鼓勵任何非法活動或濫用"
+"本工具的行為。各國與各地區針對個人資料蒐集與使用之法規不盡相同，包含但不限"
+"於歐盟 GDPR、美國 CCPA，以及世界各地類似的法律。"
+
+#: ../../source/index.rst:19 1745ae3d97eb4b479ed24c18590a9995
+msgid ""
+"It is your sole responsibility to ensure that your use of this tool "
+"complies with all applicable laws and regulations in your jurisdiction. "
+"Any illegal use of this tool is strictly prohibited, and you are fully "
+"accountable for your actions."
+msgstr ""
+"確保使用本工具符合您所在司法管轄區內所有相關法律與法規，完全是您的個人責任"
+"。嚴禁任何非法使用本工具的行為，您必須對自己的行為負完全責任。"
+
+#: ../../source/index.rst:23 ca4c4596bea14970a6d5efda760dc6fe
+msgid ""
+"The authors and developers of this tool bear no responsibility for any "
+"misuse or unlawful activities conducted by its users."
+msgstr ""
+"本工具的作者與開發者，對使用者任何濫用或不法行為，概不負責。"
+
+#: ../../source/index.rst:27 5b08147873a44d629a74d3537c6fb1e3
+msgid "You may be interested in:"
+msgstr "您可能也會感興趣："
+
+#: ../../source/index.rst:28 4ade4d5e8c6546408d051714faefc6bf
+msgid ":doc:`Quick start <quick-start>`"
+msgstr ":doc:`快速開始 <quick-start>`"
+
+#: ../../source/index.rst:29 5a83b321dd434890ba634bdc940a55f3
+msgid ":doc:`Usage examples <usage-examples>`"
+msgstr ":doc:`使用範例 <usage-examples>`"
+
+#: ../../source/index.rst:30 5a4ce82cb122464981974a2bfe79507c
+msgid ":doc:`FAQ <faq>`"
+msgstr ":doc:`常見問題 <faq>`"
+
+#: ../../source/index.rst:31 8761e79ba2b845bbb780076c38ee3c6c
+msgid ":doc:`Command line options <command-line-options>`"
+msgstr ":doc:`命令列選項 <command-line-options>`"
+
+#: ../../source/index.rst:32 a09b759f6ee041f1aa1f8584e299c5d9
+msgid ":doc:`Features list <features>`"
+msgstr ":doc:`功能清單 <features>`"
+
+#: ../../source/index.rst:33 64767cf101c4477aa710aa679e2735e0
+msgid ":doc:`Library usage <library-usage>`"
+msgstr ":doc:`作為函式庫使用 <library-usage>`"
+
+#: ../../source/index.rst:34 da6f8c6a68cc40e8a371c9c809f0aee8
+msgid ":doc:`Tor, I2P, and proxies <tor-and-proxies>`"
+msgstr ":doc:`Tor、I2P 與代理 <tor-and-proxies>`"

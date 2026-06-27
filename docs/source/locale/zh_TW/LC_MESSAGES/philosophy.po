@@ -1,0 +1,113 @@
+# Traditional Chinese translation of Maigret documentation.
+# Copyright (C) 2025, soxoj
+# This file is distributed under the same license as the Maigret package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Maigret 0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-27 15:55+0800\n"
+"PO-Revision-Date: 2026-06-27 16:00+0800\n"
+"Last-Translator: \n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../source/philosophy.rst:4 b73b1173d06c43b5b8118272d5d409cd
+msgid "Philosophy"
+msgstr "理念"
+
+#: ../../source/philosophy.rst:6 030985ad509e495cb91c9e5c195fe216
+msgid ""
+"*The Commissioner Jules Maigret is a fictional French police detective, "
+"created by Georges Simenon. His investigation method is based on "
+"understanding the personality of different people and their "
+"interactions.*"
+msgstr ""
+"*警司朱爾・梅格雷（Jules Maigret）是 Georges Simenon 筆下的法國虛構警探。"
+"他的偵查方法立基於理解不同人物的性格與他們之間的互動。*"
+
+#: ../../source/philosophy.rst:10 e3a98fe160bf4575922a904a71d3fa98
+msgid "TL;DR: Username => Dossier"
+msgstr "TL;DR：使用者名稱 => 個人檔案"
+
+#: ../../source/philosophy.rst:12 25b47f092532457caec171097098a684
+msgid ""
+"Maigret is designed to gather all the available information about person "
+"by his username."
+msgstr ""
+"Maigret 的設計目的是僅憑使用者名稱蒐集一個人所有可取得的資訊。"
+
+#: ../../source/philosophy.rst:14 bf761f7373f24ebd8725cbedd57306a5
+msgid ""
+"What kind of information is this? First, links to person accounts. "
+"Secondly, all the machine-extractable pieces of info, such as: other "
+"usernames, full name, URLs to people's images, birthday, location "
+"(country, city, etc.), gender."
+msgstr ""
+"是哪種資訊？首先，是該人物各個帳號的連結；其次，是所有機器可擷取的資訊片段，"
+"例如：其他使用者名稱、全名、人物照片 URL、生日、所在地（國家、城市等）、性別。"
+
+#: ../../source/philosophy.rst:18 4611cec34b74439ab355bb13c503e873
+msgid ""
+"All this information forms some dossier, but it also useful for other "
+"tools and analytical purposes. Each collected piece of data has a label "
+"of a certain format (for example, ``follower_count`` for the number of "
+"subscribers or ``created_at`` for account creation time) so that it can "
+"be parsed and analyzed by various systems and stored in databases."
+msgstr ""
+"這些資訊整體可構成個人檔案，但對其他工具與分析用途也同樣有用。每筆蒐集到的"
+"資料都有特定格式的標籤（例如以 ``follower_count`` 表示追蹤者數、以 "
+"``created_at`` 表示帳號建立時間），便於各種系統解析、分析並儲存於資料庫中。"
+
+#: ../../source/philosophy.rst:24 75e4e7b6ac244d9993b705cd8fcf09bd
+msgid "Origins"
+msgstr "起源"
+
+#: ../../source/philosophy.rst:26 04b1038bd4884fde8ac615596439a922
+msgid ""
+"Maigret started from studying what OSINT investigators actually use in "
+"practice — and from the realization that many popular tools do not "
+"deliver real investigative value. The original research behind this "
+"observation is summarized in the article `What's wrong with namecheckers "
+"<https://soxoj.medium.com/whats-wrong-with-namecheckers-981e5cba600e>`_. "
+"For a broader landscape of username-checking tools, see the curated "
+"`OSINT namecheckers list <https://github.com/soxoj/osint-namecheckers-"
+"list>`_."
+msgstr ""
+"Maigret 始於對 OSINT 調查人員實際使用工具的研究 — 以及這項認知：許多熱門"
+"工具其實並未帶來真正的偵查價值。背後的原始研究整理於文章 `What's wrong with "
+"namecheckers <https://soxoj.medium.com/whats-wrong-with-namecheckers-981e5cba600e>`_。"
+"使用者名稱檢查工具的全景，請見精選清單 `OSINT namecheckers list "
+"<https://github.com/soxoj/osint-namecheckers-list>`_。"
+
+#: ../../source/philosophy.rst:33 1fe9f64b7ee1401fa0db200c596b7ed8
+msgid "Two ideas grew out of that research:"
+msgstr "這項研究衍生出兩個想法："
+
+#: ../../source/philosophy.rst:35 267ea0ea561848bd95d3df6075e2c6b3
+msgid ""
+"`socid-extractor <https://github.com/soxoj/socid-extractor>`_ — a library"
+" focused on pulling structured identity data (user IDs, full names, "
+"linked accounts, bios, timestamps, etc.) out of account pages and public "
+"API responses, so that finding an account is not the end of the pipeline."
+msgstr ""
+"`socid-extractor <https://github.com/soxoj/socid-extractor>`_ — 一個專注於"
+"從帳號頁面與公開 API 回應中擷取結構化身份資料（使用者 ID、全名、關聯帳號、"
+"簡介、時間戳…）的函式庫，讓「找到帳號」不再是流程終點。"
+
+#: ../../source/philosophy.rst:38 d4d5638b6ba04997b9c089324a3c17f5
+msgid ""
+"**Maigret** itself — which started as a fork of `Sherlock "
+"<https://github.com/sherlock-project/sherlock>`_ but has long since "
+"outgrown the original project in coverage, extraction depth, and check "
+"reliability. Today Maigret is used as a component by major OSINT vendors "
+"in their commercial products."
+msgstr ""
+"**Maigret** 本身 — 最初是 `Sherlock <https://github.com/sherlock-project/sherlock>`_ "
+"的 fork，但早已在涵蓋範圍、擷取深度與檢查可靠度上遠超原專案。今日 Maigret "
+"已被多家主要 OSINT 廠商納入其商業產品作為元件使用。"

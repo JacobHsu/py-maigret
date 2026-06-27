@@ -1,0 +1,80 @@
+# Traditional Chinese translation of Maigret documentation.
+# Copyright (C) 2025, soxoj
+# This file is distributed under the same license as the Maigret package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Maigret 0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-27 15:55+0800\n"
+"PO-Revision-Date: 2026-06-27 16:00+0800\n"
+"Last-Translator: \n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../source/supported-identifier-types.rst:4
+#: 7dc4e0a43bcd4d058ec4dfb53cf95de0
+msgid "Supported identifier types"
+msgstr "支援的識別碼類型"
+
+#: ../../source/supported-identifier-types.rst:6
+#: 73f835d44a4142098743ed25c0e9e745
+msgid ""
+"Maigret can search against not only ordinary usernames, but also through "
+"certain common identifiers. There is a list of all currently supported "
+"identifiers."
+msgstr ""
+"Maigret 不僅可以搜尋一般的使用者名稱，也支援某些常見的識別碼。以下是目前"
+"支援的所有識別碼清單。"
+
+#: ../../source/supported-identifier-types.rst:8
+#: b4486de66a2249a6babfb73a029d2291
+msgid ""
+"**gaia_id** - Google inner numeric user identifier, in former times was "
+"placed in a Google Plus account URL."
+msgstr ""
+"**gaia_id** - Google 內部數字使用者識別碼，過去曾出現在 Google Plus 帳號 URL 中。"
+
+#: ../../source/supported-identifier-types.rst:9
+#: dbbee7fe3a9b4b758abb70ba710914d0
+msgid "**steam_id** - Steam inner numeric user identifier."
+msgstr "**steam_id** - Steam 內部數字使用者識別碼。"
+
+#: ../../source/supported-identifier-types.rst:10
+#: 3024dd29d0094fdb878454d020d9b8b2
+msgid "**wikimapia_uid** - Wikimapia.org inner numeric user identifier."
+msgstr "**wikimapia_uid** - Wikimapia.org 內部數字使用者識別碼。"
+
+#: ../../source/supported-identifier-types.rst:11
+#: 2e09604d77f0469bb3fafb777aabd10f
+msgid "**uidme_uguid** - uID.me inner numeric user identifier."
+msgstr "**uidme_uguid** - uID.me 內部數字使用者識別碼。"
+
+#: ../../source/supported-identifier-types.rst:12
+#: 3c52ec3bc29a488d89c6a563f46bf390
+msgid ""
+"**yandex_public_id** - Yandex sites inner letter user identifier. See "
+"also: `YaSeeker <https://github.com/HowToFind-bot/YaSeeker>`_."
+msgstr ""
+"**yandex_public_id** - Yandex 系列網站的內部字母型使用者識別碼。延伸閱讀："
+"`YaSeeker <https://github.com/HowToFind-bot/YaSeeker>`_。"
+
+#: ../../source/supported-identifier-types.rst:13
+#: 41685c238d6e49d18ea968cd5796c777
+msgid "**vk_id** - VK.com inner numeric user identifier."
+msgstr "**vk_id** - VK.com 內部數字使用者識別碼。"
+
+#: ../../source/supported-identifier-types.rst:14
+#: 5bd1f6ee48394137bd8550d1c75dea3e
+msgid "**ok_id** - OK.ru inner numeric user identifier."
+msgstr "**ok_id** - OK.ru 內部數字使用者識別碼。"
+
+#: ../../source/supported-identifier-types.rst:15
+#: 44826bfba62544fa8bb50acc449fc9bc
+msgid "**yelp_userid** - Yelp inner user identifier."
+msgstr "**yelp_userid** - Yelp 內部使用者識別碼。"

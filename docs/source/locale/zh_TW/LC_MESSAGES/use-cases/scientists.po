@@ -1,0 +1,428 @@
+# Traditional Chinese translation of Maigret documentation.
+# Copyright (C) 2025, soxoj
+# This file is distributed under the same license as the Maigret package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Maigret 0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-27 15:55+0800\n"
+"PO-Revision-Date: 2026-06-27 16:00+0800\n"
+"Last-Translator: \n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../source/use-cases/scientists.rst:4 b671a2819c3f4ab898c4ae475ea68fb9
+msgid "Academic & Research Investigations"
+msgstr "學術與研究調查"
+
+#: ../../source/use-cases/scientists.rst:6 aee18fa1fdf4474689b2097f5a28a55c
+msgid ""
+"Academic identity has a unique anchor that social-media identity does "
+"not: the **ORCID** (Open Researcher and Contributor ID). Every ORCID is "
+"verified, globally unique, and tied to a confirmed email — a single "
+"confirmed ORCID match between two platforms means the **same human**, "
+"with effectively zero false-positive rate."
+msgstr ""
+"學術身份有一個社群媒體身份所沒有的獨特錨點：**ORCID**（Open Researcher and "
+"Contributor ID）。每個 ORCID 皆經過驗證、全球唯一，且綁定已確認的 email — "
+"只要兩個平台間有一次經確認的 ORCID 相符，就代表是**同一個人**，誤判率實質為零。"
+
+#: ../../source/use-cases/scientists.rst:8 ec598b55bf704cbdb220ab34d04731b1
+msgid ""
+"Maigret uses ORCID as a first-class identifier: extract it once from a "
+"username-keyed profile (iNaturalist, GitHub bio, lab homepage), then "
+"pivot into the academic graph (ORCID, OpenAlex, arXiv, DBLP, Scholia) — a"
+" chain of HTTP calls that turns an anonymous handle into a CV with "
+"employer, education, publication list, citation count, co-author graph, "
+"and topical area."
+msgstr ""
+"Maigret 將 ORCID 視為一級識別碼：先從以使用者名稱為主鍵的個人頁面"
+"（iNaturalist、GitHub 簡介、實驗室首頁）擷取一次，接著轉入學術網絡"
+"（ORCID、OpenAlex、arXiv、DBLP、Scholia） — 這條 HTTP 呼叫鏈可把匿名帳號"
+"變成一份含雇主、學歷、論文清單、引用數、共同作者網絡與主題領域的履歷。"
+
+#: ../../source/use-cases/scientists.rst:11 4a80a9942d4840c8acc9235f6032ea78
+msgid "Why it matters"
+msgstr "為何重要"
+
+#: ../../source/use-cases/scientists.rst:13 6b85d9dd43e14cfcb74c711dbd25d4de
+msgid ""
+"Most OSINT work on academic targets stalls at the same bottleneck: people"
+" use one alias on a citizen-science site, a different alias on Twitter, a"
+" third in a forum signature, and only their real name on PubMed. "
+"Connecting the personas by hand means trawling Google Scholar, "
+"ResearchGate, university web pages, and old conference programmes. ORCID "
+"short-circuits this entirely — one verified identifier resolves all of "
+"them."
+msgstr ""
+"對學術對象進行 OSINT 通常都卡在同一個瓶頸：當事人在公民科學網站用一個別名、"
+"在 Twitter 用另一個別名、在論壇簽名檔用第三個，只在 PubMed 上才用真名。要"
+"以人工串起這些身份得翻遍 Google Scholar、ResearchGate、大學網頁與舊會議"
+"議程。ORCID 直接短路了整個過程 — 一個經驗證的識別碼即可全部解析。"
+
+#: ../../source/use-cases/scientists.rst:15 ef6863a6e4914cf6bbf1219edae7837d
+msgid "Common scenarios:"
+msgstr "常見情境："
+
+#: ../../source/use-cases/scientists.rst:17 7c28c2cd4ea043c9856b906130283e74
+msgid ""
+"**Researcher background check.** Before a collaboration, a preprint "
+"review, or a grant decision — verifying that a claimed h-index, "
+"employment history, and publication count actually match the public ORCID"
+" record."
+msgstr ""
+"**研究者背景查核。** 在合作、預印本審閱或補助決策前 — 確認對方宣稱的 h-index、"
+"任職經歷與論文數是否真的與公開 ORCID 紀錄相符。"
+
+#: ../../source/use-cases/scientists.rst:18 5ffeeac942e540768f1996e3d7913e6b
+msgid ""
+"**Co-author graph reconstruction.** From a single ORCID, OpenAlex returns"
+" every co-author, their institutions, and topical clusters — useful for "
+"spotting undisclosed conflicts of interest."
+msgstr ""
+"**共同作者網絡重建。** 從單一 ORCID 即可從 OpenAlex 取得所有共同作者、其所屬"
+"機構與主題群聚 — 對於揪出未揭露利益衝突相當有用。"
+
+#: ../../source/use-cases/scientists.rst:19 20db44a57b3c44d2b7ef4c3397b29991
+msgid ""
+"**Paper mill / fraud investigation.** When a suspicious paper's authors "
+"share an ORCID-claimed identity, the cross-platform footprint (or absence"
+" of one) is itself evidence."
+msgstr ""
+"**論文工廠 / 學術詐欺調查。** 當可疑論文的作者共享一個 ORCID 認領的身份時，"
+"跨平台的足跡（或缺乏足跡）本身就是證據。"
+
+#: ../../source/use-cases/scientists.rst:20 59776b56ccbf4569864c8386845bba23
+msgid ""
+"**Pseudonym deanonymisation.** A wildlife photographer posts naturalist "
+"observations under the handle ``kueda``. iNaturalist's public API returns"
+" their ORCID, and one further request reveals their real name, employer "
+"(California Academy of Sciences), education (UC Berkeley), and 700+ "
+"citable observations."
+msgstr ""
+"**化名去匿名化。** 某野生動物攝影者以 ``kueda`` 帳號發表自然觀察。"
+"iNaturalist 公開 API 回傳其 ORCID，再一次請求即揭露其真實姓名、雇主"
+"（California Academy of Sciences）、學歷（UC Berkeley）以及 700+ 筆可被"
+"引用的觀察紀錄。"
+
+#: ../../source/use-cases/scientists.rst:21 3e53c133c4ea4cd4a7df9ea71940eb73
+msgid ""
+"**Award / appointment due diligence.** Confirming a Turing-Award claim, a"
+" tenure status, or a society fellowship via the DBLP and ORCID activity "
+"timelines rather than a CV PDF."
+msgstr ""
+"**獎項 / 職位盡職調查。** 透過 DBLP 與 ORCID 的活動時間軸而非履歷 PDF，"
+"確認對方所宣稱的圖靈獎、終身教職或學會 Fellow 身份。"
+
+#: ../../source/use-cases/scientists.rst:24 7c23f5ea95014523971ba8053bbd0036
+msgid "Supported sites"
+msgstr "支援的網站"
+
+#: ../../source/use-cases/scientists.rst:26 fbfd0e86fa3d40ce869145706a5c3831
+msgid ""
+"Maigret currently checks the following ORCID-keyed platforms (use ``--id-"
+"type orcid`` when starting from a bare ORCID, or rely on the recursive "
+"chain when starting from a username):"
+msgstr ""
+"Maigret 目前可檢查下列以 ORCID 為主鍵的平台（若從純 ORCID 開始，請使用 "
+"``--id-type orcid``；若從使用者名稱開始，可仰賴遞迴鏈結）："
+
+#: ../../source/use-cases/scientists.rst:32 d36951d2acee44c49d24a2f2b4b790d5
+msgid "Site"
+msgstr "網站"
+
+#: ../../source/use-cases/scientists.rst:33 1127ba7353344322ab9ae2c87dcfd285
+msgid "What it reveals"
+msgstr "可揭露的內容"
+
+#: ../../source/use-cases/scientists.rst:34 8ede152788564154b14a7df32cd97ba5
+msgid "Notes"
+msgstr "備註"
+
+#: ../../source/use-cases/scientists.rst:35 de30a661be744733aa2dbb1bb0562172
+msgid "**ORCID**"
+msgstr "**ORCID**"
+
+#: ../../source/use-cases/scientists.rst:36 a267861acdd347a0ac0d65c128205281
+msgid ""
+"Full name, biography, employment, education, researcher URLs (homepages "
+"and social), keywords, country, linked external IDs (Scopus, "
+"ResearcherID, Loop), publication summary, email-verified status"
+msgstr ""
+"全名、簡介、任職經歷、學歷、研究者 URL（首頁與社群）、關鍵字、國家、關聯"
+"外部 ID（Scopus、ResearcherID、Loop）、論文摘要、email 驗證狀態"
+
+#: ../../source/use-cases/scientists.rst:37 0c2d634901f042f08ef4a5cda3607662
+msgid ""
+"All disciplines — ORCID is a field-agnostic identifier issued to any "
+"researcher."
+msgstr ""
+"涵蓋所有學科 — ORCID 是與領域無關的識別碼，發給任何研究者皆可使用。"
+
+#: ../../source/use-cases/scientists.rst:38 229528c8edb944929e19f74e21023737
+msgid "**OpenAlex**"
+msgstr "**OpenAlex**"
+
+#: ../../source/use-cases/scientists.rst:39 defa7b7d6fb54356bdeb3da7e0add312
+msgid ""
+"Display name and name alternatives, works count, total citations, "
+"h-index, i10-index, last-known institutions (with country), topical "
+"areas, raw author-name variants from publications"
+msgstr ""
+"顯示名稱與其他姓名變體、著作數、總引用數、h-index、i10-index、最後已知"
+"任職機構（含國家）、主題領域、論文中出現的原始作者姓名變體"
+
+#: ../../source/use-cases/scientists.rst:40 e948666d4fc442fd9352492c9b6bf28d
+msgid ""
+"All disciplines — indexes works across the entire scholarly literature, "
+"from humanities to medicine."
+msgstr ""
+"涵蓋所有學科 — 對整個學術文獻進行索引，從人文學科到醫學皆涵蓋。"
+
+#: ../../source/use-cases/scientists.rst:41 c700012fe67b4df58701671d2647bfe2
+msgid "**arXiv**"
+msgstr "**arXiv**"
+
+#: ../../source/use-cases/scientists.rst:42 5645db30159042419650c9e0f8bdd0ee
+msgid "Author preprint listing — paper titles, IDs, dates"
+msgstr "作者預印本清單 — 論文標題、ID、日期"
+
+#: ../../source/use-cases/scientists.rst:43 fa1068c4c1934ca49b31a5e775c8c0eb
+msgid ""
+"Strongly biased toward physics, math, CS (and quantitative biology, "
+"statistics, EE, quantitative finance, economics)."
+msgstr ""
+"明顯偏向物理、數學、資訊（以及定量生物學、統計、電機工程、計量金融、經濟）。"
+
+#: ../../source/use-cases/scientists.rst:44 31c1ee070d4f45fd98cd6210d80952e4
+msgid "**DBLP**"
+msgstr "**DBLP**"
+
+#: ../../source/use-cases/scientists.rst:45 36fc75f7008347b3b3f8accce24e09ae
+msgid ""
+"Full name, DBLP person ID, paper count, affiliation, awards (e.g. Turing "
+"Award), homepage URLs, links to Google Scholar / ResearchGate / Scopus"
+msgstr ""
+"全名、DBLP 個人 ID、論文數、所屬機構、獎項（例如圖靈獎）、首頁 URL、"
+"指向 Google Scholar / ResearchGate / Scopus 的連結"
+
+#: ../../source/use-cases/scientists.rst:46 300d6aea963a49a886c0c06c164fb2b9
+msgid ""
+"Computer science only — a biologist or pure economist will not be in the "
+"index."
+msgstr ""
+"僅涵蓋資訊科學 — 生物學家或純經濟學者不會在索引中。"
+
+#: ../../source/use-cases/scientists.rst:47 4a05ea7713da4d68b8d8be1a3aec83cc
+msgid "**Scholia**"
+msgstr "**Scholia**"
+
+#: ../../source/use-cases/scientists.rst:48 a354a52996bb424a9e37db27df28df16
+msgid ""
+"Wikidata QID for the author, linked publications, co-author graph, "
+"employer/affiliation timeline, topical clusters"
+msgstr ""
+"作者的 Wikidata QID、關聯論文、共同作者網絡、雇主 / 機構時間軸、主題群聚"
+
+#: ../../source/use-cases/scientists.rst:49 53f0112ae5704391b949297c75e5a0fe
+msgid ""
+"All disciplines, but only if the author has been curated in Wikidata — "
+"coverage is broadest for prominent figures (award winners, senior "
+"faculty, deceased researchers)."
+msgstr ""
+"涵蓋所有學科，但前提是該作者已在 Wikidata 中被收錄 — 對知名人物涵蓋最廣"
+"（得獎者、資深教授、已故研究者）。"
+
+#: ../../source/use-cases/scientists.rst:52 dccf77d0fc2a4d41ac0e65873b53782f
+msgid "Workflow: from username to ORCID"
+msgstr "工作流程：從使用者名稱到 ORCID"
+
+#: ../../source/use-cases/scientists.rst:54 6eae6ba94fdc4ee3b795b5f24f8fdc54
+msgid "**Step 1: Find a profile that publishes ORCID**"
+msgstr "**步驟 1：找到會公開 ORCID 的個人頁面**"
+
+#: ../../source/use-cases/scientists.rst:56 ab6541112185445595b98f15f8f707c5
+msgid ""
+"The most reliable bridges from a username to an ORCID are platforms whose"
+" users *want* their academic identity discoverable. In practice:"
+msgstr ""
+"從使用者名稱通往 ORCID 最可靠的橋樑，是那些使用者*希望*自己的學術身份被"
+"找到的平台。實務上："
+
+#: ../../source/use-cases/scientists.rst:58 67416c0b412347c5b0dab244f92f3888
+#, python-brace-format
+msgid ""
+"**iNaturalist** — biologists, naturalists, citizen scientists. Public API"
+" ``api.inaturalist.org/v1/users/{username}`` returns the ORCID directly "
+"in the ``orcid`` field. Maigret extracts it automatically."
+msgstr ""
+"**iNaturalist** — 生物學家、自然學者、公民科學家。公開 API "
+"``api.inaturalist.org/v1/users/{username}`` 會在 ``orcid`` 欄位直接回傳 "
+"ORCID。Maigret 會自動擷取。"
+
+#: ../../source/use-cases/scientists.rst:59 43278e83a1de4af1b829343fc2f613c4
+#, python-brace-format
+msgid ""
+"**GitHub** — scientists often paste their ORCID URL into the **bio** or "
+"**blog** field on their GitHub profile, or under a *generic* entry in "
+"``/users/{u}/social_accounts``. A pattern like "
+"``orcid\\.org/(\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX])`` matches both "
+"``http://orcid.org/...`` and ``orcid.org/...`` variants."
+msgstr ""
+"**GitHub** — 科學家常把 ORCID URL 貼到 GitHub 個人頁面的 **bio** 或 "
+"**blog** 欄位，或放在 ``/users/{u}/social_accounts`` 的 *generic* 條目下。"
+"類似 ``orcid\\.org/(\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX])`` 的樣式可同時匹配"
+" ``http://orcid.org/...`` 與 ``orcid.org/...`` 兩種變體。"
+
+#: ../../source/use-cases/scientists.rst:60 130954c09ab94cf4b883fbb08a96c87d
+msgid ""
+"**Lab homepage / institutional bio.** Use ``--parse <URL>`` to scrape an "
+"arbitrary page for known identifiers — useful when the target's footprint"
+" lives at ``faculty.example.edu/~jdoe``."
+msgstr ""
+"**實驗室首頁 / 機構簡介。** 可使用 ``--parse <URL>`` 從任意頁面抓取已知識別碼"
+" — 當對象的足跡位於 ``faculty.example.edu/~jdoe`` 之類處時相當好用。"
+
+#: ../../source/use-cases/scientists.rst:62 b6fc335b21054546bede9e43d127a5b1
+msgid "**Step 2: Let the recursive search run**"
+msgstr "**步驟 2：讓遞迴搜尋自行運作**"
+
+#: ../../source/use-cases/scientists.rst:68 daab5d58432e4854b5723f5954c5f39b
+msgid ""
+"Recursive search is enabled by default. As soon as Maigret extracts an "
+"``orcid`` field from any found profile, it queues an ``--id-type orcid`` "
+"second wave automatically. No manual chaining needed."
+msgstr ""
+"遞迴搜尋預設啟用。一旦 Maigret 從找到的任一個人頁面擷取出 ``orcid`` 欄位，"
+"就會自動排入第二波 ``--id-type orcid`` 搜尋。無需手動串接。"
+
+#: ../../source/use-cases/scientists.rst:70 5cad902f00214370a373b1a4b74c274d
+msgid "**Step 3: Start from a bare ORCID**"
+msgstr "**步驟 3：直接從純 ORCID 起手**"
+
+#: ../../source/use-cases/scientists.rst:72 01870e79ed97414d9329357976e0a9a4
+msgid ""
+"If you already have the ORCID (e.g. from a paper's author footer, a grant"
+" database, or a Wikidata entry):"
+msgstr ""
+"若您已經擁有 ORCID（例如來自論文作者註腳、補助資料庫或 Wikidata 條目）："
+
+#: ../../source/use-cases/scientists.rst:78 e29b67953555405489385697df2fb60d
+msgid "This bypasses the username-bridge step entirely."
+msgstr "這會完全跳過「使用者名稱橋接」這一步。"
+
+#: ../../source/use-cases/scientists.rst:81 ffc6176b41f24c199b7d6dc33752f2b7
+msgid "Workflow: from ORCID to mainstream identity"
+msgstr "工作流程：從 ORCID 到主流身份"
+
+#: ../../source/use-cases/scientists.rst:83 50a928fd82c84ca7b6696f02b20b6014
+msgid ""
+"The ORCID record itself contains the link back to ordinary social "
+"platforms:"
+msgstr ""
+"ORCID 紀錄本身就包含回到一般社群平台的連結："
+
+#: ../../source/use-cases/scientists.rst:85 4f81bcd32ea743419350e51f2dc8c319
+msgid ""
+"**ORCID ``researcher-urls``** — a list of self-declared external links. "
+"Typical entries: lab homepage, Twitter/Bluesky/Mastodon profile, personal"
+" blog. These are entered by the researcher and therefore confirmed."
+msgstr ""
+"**ORCID ``researcher-urls``** — 由研究者自行宣告的外部連結清單。常見條目："
+"實驗室首頁、Twitter / Bluesky / Mastodon 個人頁面、個人部落格。這些都是"
+"研究者親自輸入，因此屬於已確認資料。"
+
+#: ../../source/use-cases/scientists.rst:86 0eb3eaabf500457d89cd3c9225956c34
+msgid ""
+"**ORCID ``external-identifiers``** — IDs from sibling academic systems "
+"(Scopus Author ID, ResearcherID/Publons, Loop profile). Each unlocks "
+"another extraction pipeline."
+msgstr ""
+"**ORCID ``external-identifiers``** — 來自其他學術系統的 ID（Scopus Author "
+"ID、ResearcherID/Publons、Loop profile）。每個都可開啟另一條擷取流水線。"
+
+#: ../../source/use-cases/scientists.rst:87 d07398d210e8460eb07c1e3145c4e796
+msgid ""
+"**OpenAlex ``last_known_institutions``** — current employer with country,"
+" ROR ID, and OpenAlex institution ID; useful for pivoting into the "
+"institution's directory."
+msgstr ""
+"**OpenAlex ``last_known_institutions``** — 現任雇主與所在國家、ROR ID 以及"
+" OpenAlex 機構 ID；有助於轉入該機構的人員名錄。"
+
+#: ../../source/use-cases/scientists.rst:88 9d94878b593d489c9263b14f0dbc4942
+msgid ""
+"**DBLP** ``<url>`` **tags** — DBLP records often embed direct links to "
+"Google Scholar, ResearchGate, and personal pages."
+msgstr ""
+"**DBLP** 的 ``<url>`` **標籤** — DBLP 紀錄常嵌入指向 Google Scholar、"
+"ResearchGate 與個人頁面的直接連結。"
+
+#: ../../source/use-cases/scientists.rst:89 fa7107bb946e4f6189c54713bbb3278b
+msgid ""
+"**Scholia ``wikidata_qid``** — once you have a Wikidata QID, the SPARQL "
+"endpoint unlocks the broadest external ID set in any single OSINT system:"
+" VIAF, LCCN, GND, Twitter handle, Mastodon handle, IMDb, GitHub, ORCID, "
+"and ~200 others."
+msgstr ""
+"**Scholia ``wikidata_qid``** — 一旦取得 Wikidata QID，其 SPARQL 端點即可"
+"解鎖任何單一 OSINT 系統中最廣泛的外部 ID 集合：VIAF、LCCN、GND、Twitter "
+"帳號、Mastodon 帳號、IMDb、GitHub、ORCID 以及約 200 種其他 ID。"
+
+#: ../../source/use-cases/scientists.rst:92 34a3af8f1e9548ac8805fc811aa327b3
+msgid "Tips"
+msgstr "小撇步"
+
+#: ../../source/use-cases/scientists.rst:94 109ba7a074944a7f817f6c24a629976b
+msgid ""
+"**Email comes from ORCID** — within the academic chain (ORCID, OpenAlex, "
+"arXiv, DBLP, Scholia) it is the only source that returns an email "
+"address, and only when the researcher has marked their primary email "
+"public. The same response also carries ``history.verified-primary-"
+"email``, an ORCID-confirmed flag that means the address was email-"
+"validated at registration. Use this as a strong pivot into email-keyed "
+"lookups (Holehe, HIBP, Gravatar, etc.)."
+msgstr ""
+"**email 來自 ORCID** — 在學術鏈結（ORCID、OpenAlex、arXiv、DBLP、Scholia）"
+"中，這是唯一會回傳 email 的來源，且僅在研究者將主要 email 標記為公開時才會"
+"出現。同一回應還會帶 ``history.verified-primary-email``，這是 ORCID 確認過"
+"的旗標，代表該地址在註冊時通過 email 驗證。可作為強力 pivot 進入以 email "
+"為主鍵的查找（Holehe、HIBP、Gravatar 等）。"
+
+#: ../../source/use-cases/scientists.rst:95 7af9b4ff3c494546b8398a38015e03f6
+msgid ""
+"**Outside the academic chain, GitLab is the dev platform most likely to "
+"leak an email** via its public ``public_email`` field — relevant for "
+"scientists who self-host code on a CERN/research-institute GitLab. "
+"GitHub's REST API does not expose email by default."
+msgstr ""
+"**學術鏈結之外，GitLab 是最容易透過公開 ``public_email`` 欄位洩漏 email "
+"的開發平台** — 對於在 CERN / 研究機構自架 GitLab 託管程式碼的科學家相當"
+"相關。GitHub REST API 預設不對外揭露 email。"
+
+#: ../../source/use-cases/scientists.rst:96 741187a05401449180506da5d5e10481
+msgid ""
+"**Compare OpenAlex** ``raw_author_names`` **against the ORCID** ``other-"
+"names``. Discrepancies often expose pre-marriage names, transliterations "
+"from non-Latin scripts, or co-author misattributions worth flagging."
+msgstr ""
+"**將 OpenAlex** ``raw_author_names`` **與 ORCID** ``other-names`` 對照。"
+"差異往往會揭露婚前姓名、非拉丁文字的音譯，或值得標記的共同作者錯誤歸屬。"
+
+#: ../../source/use-cases/scientists.rst:97 70c9e87f8b7a4a9e9e803a130285bef5
+#, python-brace-format
+msgid ""
+"**Anything fed into** ``--id-type orcid`` **must match** "
+"``^\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]$``. The trailing character may "
+"legitimately be ``X`` (ISO checksum); strip ``https://orcid.org/`` "
+"prefixes before passing the bare ID."
+msgstr ""
+"**任何餵給** ``--id-type orcid`` **的內容都必須符合** "
+"``^\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]$``。結尾字元合法上可能是 ``X``（ISO "
+"檢查碼）；傳入純 ID 之前請先去掉 ``https://orcid.org/`` 前綴。"

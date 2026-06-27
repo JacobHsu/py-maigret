@@ -1,0 +1,701 @@
+# Traditional Chinese translation of Maigret documentation.
+# Copyright (C) 2025, soxoj
+# This file is distributed under the same license as the Maigret package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Maigret 0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-27 15:55+0800\n"
+"PO-Revision-Date: 2026-06-27 16:00+0800\n"
+"Last-Translator: \n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../source/command-line-options.rst:4 b7f74e7d45b3428cbc3993827d815a36
+msgid "Command line options"
+msgstr "命令列選項"
+
+#: ../../source/command-line-options.rst:7 9637849cb128405ca49c414f0bf1f63e
+msgid "Usernames"
+msgstr "使用者名稱"
+
+#: ../../source/command-line-options.rst:9 2f8a89fe22374558b39cbb610bcbd937
+msgid "``maigret username1 username2 ...``"
+msgstr "``maigret username1 username2 ...``"
+
+#: ../../source/command-line-options.rst:11 40be93e3bbdf4329a6c1239313ceb4e6
+msgid ""
+"You can specify several usernames separated by space. Usernames are "
+"**not** mandatory as there are other operations modes (see below)."
+msgstr ""
+"可以用空白分隔指定多個使用者名稱。使用者名稱**並非**必要參數，因為還有其他"
+"操作模式（見下文）。"
+
+#: ../../source/command-line-options.rst:15 12aee053d33c401ca4c3571aa995bc40
+msgid "Parsing of account pages and online documents"
+msgstr "解析帳號頁面與線上文件"
+
+#: ../../source/command-line-options.rst:17 5949e92092fd42218927006ca7cf2447
+msgid "``maigret --parse URL``"
+msgstr "``maigret --parse URL``"
+
+#: ../../source/command-line-options.rst:19 26570f1c96274d7cb895906cb03d6728
+msgid ""
+"Maigret will try to extract information about the document/account owner "
+"(including username and other ids) and will make a search by the "
+"extracted username and ids. See examples in the :ref:`extracting-"
+"information-from-pages` section."
+msgstr ""
+"Maigret 會嘗試擷取文件/帳號擁有者的相關資訊（含使用者名稱與其他 ID），並以"
+"擷取出的使用者名稱與 ID 進行搜尋。範例請見 :ref:`extracting-information-from-pages` "
+"章節。"
+
+#: ../../source/command-line-options.rst:24 374fedb9064a45d29df9ce9bc2822ad7
+msgid "Main options"
+msgstr "主要選項"
+
+#: ../../source/command-line-options.rst:26 5e4124ff9ab2482cbc2a11fec44a9f8c
+msgid ""
+"Options are also configurable through settings files, see :doc:`settings "
+"section <settings>`."
+msgstr ""
+"這些選項也可透過設定檔配置，請見 :doc:`設定章節 <settings>`。"
+
+#: ../../source/command-line-options.rst:29 24036ae545c14505831eac9dcd2b37a0
+msgid ""
+"``--tags`` - Filter sites for searching by tags: sites categories and "
+"two-letter country codes (**not a language!**). E.g. photo, dating, "
+"sport; jp, us, global. Multiple tags can be associated with one site. "
+"**Warning**: tags markup is not stable now. Read more :doc:`in the "
+"separate section <tags>`."
+msgstr ""
+"``--tags`` - 依標籤篩選要搜尋的網站：包含網站分類與兩位字母國家代碼"
+"（**不是語言！**）。例如 photo、dating、sport；jp、us、global。一個網站可以"
+"關聯多個標籤。**警告**：標籤標記目前尚未穩定。詳情請見 :doc:`獨立章節 <tags>`。"
+
+#: ../../source/command-line-options.rst:34 2185d051c39d456bb1d9feb4e93ab700
+msgid ""
+"``--exclude-tags`` - Exclude sites with specific tags from the search "
+"(blacklist). E.g. ``--exclude-tags porn,dating`` will skip all sites "
+"tagged with ``porn`` or ``dating``. Can be combined with ``--tags`` to "
+"include certain categories while excluding others. Read more :doc:`in the"
+" separate section <tags>`."
+msgstr ""
+"``--exclude-tags`` - 將具有特定標籤的網站從搜尋中排除（黑名單）。例如 "
+"``--exclude-tags porn,dating`` 會跳過所有標記為 ``porn`` 或 ``dating`` 的網站。"
+"可與 ``--tags`` 併用，納入某些類別同時排除其他類別。詳情請見 "
+":doc:`獨立章節 <tags>`。"
+
+#: ../../source/command-line-options.rst:40 25da3b157c244c18b05ef68a45b93cae
+msgid ""
+"``-n``, ``--max-connections`` - Allowed number of concurrent connections "
+"**(default: 100)**."
+msgstr ""
+"``-n``、``--max-connections`` - 允許的同時連線數**（預設：100）**。"
+
+#: ../../source/command-line-options.rst:43 543577a1009346b398d7d417270ab13c
+msgid "``-a``, ``--all-sites`` - Use all sites for scan **(default: top 500)**."
+msgstr "``-a``、``--all-sites`` - 掃描所有網站**（預設：前 500 名）**。"
+
+#: ../../source/command-line-options.rst:45 deaf0c08b3c14427963c608e16c16408
+msgid ""
+"``--top-sites`` - Count of sites for scan ranked by Majestic Million "
+"**(default: top 500)**."
+msgstr ""
+"``--top-sites`` - 依 Majestic Million 排名所要掃描的網站數量"
+"**（預設：前 500 名）**。"
+
+#: ../../source/command-line-options.rst:48 7103d7406f594e87841c2c473276eafe
+msgid ""
+"**Mirrors:** After the top *N* sites by Majestic Million rank are chosen "
+"(respecting ``--tags``, ``--use-disabled-sites``, etc.), Maigret may add "
+"extra sites whose database field ``source`` names a **parent platform** "
+"that itself falls in the Majestic Million top *N* when ranking "
+"**including disabled** sites. For example, if ``Twitter`` ranks in the "
+"first 500 by Majestic Million, a mirror such as ``memory.lol`` (with "
+"``source: Twitter``) is included even though it has no rank and would "
+"otherwise be cut off. The same applies to Instagram-related mirrors (e.g."
+" Picuki) when ``Instagram`` is in that parent top *N* by rank—even if the"
+" official ``Instagram`` entry is disabled and not scanned by default, its"
+" mirrors can still be pulled in. The final list is the ranked top *N* "
+"plus these mirrors (no fixed upper bound on mirror count)."
+msgstr ""
+"**鏡像站：** 依 Majestic Million 排名挑選出前 *N* 名網站後（同時遵循 "
+"``--tags``、``--use-disabled-sites`` 等），Maigret 可能額外加入資料庫中 "
+"``source`` 欄位指向**母平台**的網站，前提是該母平台在計入**包含停用**網站"
+"的排序中本身落在 Majestic Million 前 *N* 名。例如 ``Twitter`` 排在前 500 名"
+"時，鏡像站 ``memory.lol``（``source: Twitter``）即使本身沒有排名、原本會被"
+"截除，仍會被納入。Instagram 相關鏡像站（如 Picuki）亦同：只要 ``Instagram`` "
+"在母排名前 *N* 名內，即便官方 ``Instagram`` 條目被停用、預設不掃描，其鏡像站"
+"仍可被納入。最終清單為前 *N* 名加上這些鏡像站（鏡像站數量無固定上限）。"
+
+#: ../../source/command-line-options.rst:60 26c2af1aa3ed41d2bedfb7be5e980fa9
+msgid ""
+"``--timeout`` - Time (in seconds) to wait for responses from sites "
+"**(default: 30)**. A longer timeout will be more likely to get results "
+"from slow sites. On the other hand, this may cause a long delay to gather"
+" all results. The choice of the right timeout should be carried out "
+"taking into account the bandwidth of the Internet connection."
+msgstr ""
+"``--timeout`` - 等待網站回應的時間（秒）**（預設：30）**。較長的逾時時間"
+"較容易取得慢速網站的結果，但相對也會拖長整體蒐集所有結果的時間。請依據網路"
+"頻寬選擇適當的逾時值。"
+
+#: ../../source/command-line-options.rst:67 e98b9fe1f95344cb9928c6a697b3832c
+msgid "Network and proxy options"
+msgstr "網路與代理選項"
+
+#: ../../source/command-line-options.rst:69 89aa154d082d4ce7aba8e9175e9d55e7
+msgid ""
+"``--proxy PROXY_URL`` / ``-p PROXY_URL`` - Route **every** check through "
+"the given HTTP or SOCKS proxy. Example: ``socks5://127.0.0.1:1080``, "
+"``http://user:pass@proxy.example:3128``. This is the flag to use for "
+"routing the whole run through Tor (``--proxy socks5://127.0.0.1:9050``), "
+"a residential proxy, or any corporate gateway. No default."
+msgstr ""
+"``--proxy PROXY_URL`` / ``-p PROXY_URL`` - 將**所有**檢查經由指定的 HTTP 或 "
+"SOCKS 代理路由。例如：``socks5://127.0.0.1:1080``、"
+"``http://user:pass@proxy.example:3128``。要將整次執行透過 Tor "
+"（``--proxy socks5://127.0.0.1:9050``）、住宅代理或公司閘道發送請使用此旗標。"
+"無預設值。"
+
+#: ../../source/command-line-options.rst:75 272c6d80f6504d96a81361c576557602
+msgid ""
+"``--tor-proxy TOR_PROXY_URL`` - Gateway used **only** for ``.onion`` "
+"sites in the database **(default: socks5://127.0.0.1:9050)**. Clearweb "
+"sites are unaffected — for them Maigret uses your direct connection or "
+"``--proxy`` if you set one. Without this flag, ``.onion`` sites are "
+"silently skipped."
+msgstr ""
+"``--tor-proxy TOR_PROXY_URL`` - **僅**用於資料庫中 ``.onion`` 網站的閘道"
+"**（預設：socks5://127.0.0.1:9050）**。明網網站不受影響 — 對這些網站 Maigret "
+"使用您的直連，或者您所設定的 ``--proxy``。未指定此旗標時，``.onion`` 網站會"
+"被靜默跳過。"
+
+#: ../../source/command-line-options.rst:81 dee3ee86a3714cbe87f737723e80fc77
+msgid ""
+"``--i2p-proxy I2P_PROXY_URL`` - Gateway used **only** for ``.i2p`` sites "
+"in the database **(default: http://127.0.0.1:4444)**. Same \"only "
+"matching protocol\" rule as ``--tor-proxy``."
+msgstr ""
+"``--i2p-proxy I2P_PROXY_URL`` - **僅**用於資料庫中 ``.i2p`` 網站的閘道"
+"**（預設：http://127.0.0.1:4444）**。與 ``--tor-proxy`` 一樣只匹配對應協定。"
+
+#: ../../source/command-line-options.rst:85 0f7d8381c0504254a1acc229cabe1941
+msgid ""
+"Maigret does not start the Tor or I2P daemon for you — launch it first. "
+"For a full walkthrough (Tor Browser vs system ``tor`` port numbers, Tails"
+" OS recipe, timeout/retry tuning), see :doc:`tor-and-proxies`."
+msgstr ""
+"Maigret 不會代您啟動 Tor 或 I2P daemon — 請先自行啟動。完整教學（Tor Browser "
+"與系統 ``tor`` 連接埠的差異、Tails OS 設定、逾時/重試調校）請見 "
+":doc:`tor-and-proxies`。"
+
+#: ../../source/command-line-options.rst:89 eef06ae12d274353b041a2fdc62b7f3e
+msgid ""
+"``--cookies-jar-file`` - File with custom cookies in Netscape format (aka"
+" cookies.txt). You can install an extension to your browser to download "
+"own cookies (`Chrome <https://chrome.google.com/webstore/detail/get-"
+"cookiestxt/bgaddhkoddajcdgocldbbfleckgcbcid>`_, `Firefox "
+"<https://addons.mozilla.org/en-US/firefox/addon/cookies-txt/>`_)."
+msgstr ""
+"``--cookies-jar-file`` - 含自訂 cookies 的 Netscape 格式檔案（即 cookies.txt）。"
+"您可安裝瀏覽器擴充功能來下載自己的 cookies（`Chrome <https://chrome.google.com"
+"/webstore/detail/get-cookiestxt/bgaddhkoddajcdgocldbbfleckgcbcid>`_、"
+"`Firefox <https://addons.mozilla.org/en-US/firefox/addon/cookies-txt/>`_）。"
+
+#: ../../source/command-line-options.rst:93 9e3c8226d0fd42e5a0ccc0ebc6c3bfa4
+msgid ""
+"``--no-recursion`` - Disable parsing pages for other usernames and "
+"recursive search by them."
+msgstr ""
+"``--no-recursion`` - 關閉頁面中其他使用者名稱的解析與遞迴搜尋。"
+
+#: ../../source/command-line-options.rst:96 8a835cfa88df45908702ea7fc39b95b5
+msgid ""
+"``--use-disabled-sites`` - Use disabled sites to search (may cause many "
+"false positives)."
+msgstr ""
+"``--use-disabled-sites`` - 將已停用網站納入搜尋（可能造成大量誤判）。"
+
+#: ../../source/command-line-options.rst:99 67343ed3d5d640298fb30c2e1253f854
+msgid ""
+"``--id-type`` - Specify identifier(s) type (default: username). Supported"
+" types: gaia_id, vk_id, yandex_public_id, ok_id, wikimapia_uid. "
+"Currently, you must add ``-a`` flag to run a scan on sites with custom id"
+" types, sites will be filtered automatically."
+msgstr ""
+"``--id-type`` - 指定識別碼類型（預設：username）。支援類型：gaia_id、vk_id、"
+"yandex_public_id、ok_id、wikimapia_uid。目前必須同時加上 ``-a`` 旗標才能對使用"
+"自訂 ID 類型的網站進行掃描，網站會自動被篩選。"
+
+#: ../../source/command-line-options.rst:104 576d42e03c4c423084081042e1550ec6
+msgid ""
+"``--ignore-ids`` - Do not make search by the specified username or other "
+"ids. Useful for repeated scanning with found known irrelevant usernames."
+msgstr ""
+"``--ignore-ids`` - 不以指定的使用者名稱或其他 ID 進行搜尋。在重複掃描時，"
+"若已知某些使用者名稱無關聯，相當實用。"
+
+#: ../../source/command-line-options.rst:107 0cfbda5c5a864a6fb4782cbd97868288
+msgid ""
+"``--db`` - Load Maigret database from a JSON file or an online, valid, "
+"JSON file. See :ref:`custom-database` below."
+msgstr ""
+"``--db`` - 從 JSON 檔案或線上有效的 JSON 檔案載入 Maigret 資料庫。請見下方 "
+":ref:`custom-database`。"
+
+#: ../../source/command-line-options.rst:110 4845d9dd4209435eba390d04d2580a33
+msgid ""
+"``--no-autoupdate`` - Disable the automatic database update check that "
+"runs at startup. The currently cached (or bundled) database is used as-"
+"is."
+msgstr ""
+"``--no-autoupdate`` - 關閉啟動時的自動資料庫更新檢查。會直接使用目前快取"
+"（或內建）的資料庫。"
+
+#: ../../source/command-line-options.rst:114 e399b81dd37340e2afbf140fd09e31ab
+msgid ""
+"``--force-update`` - Force a database update check at startup, ignoring "
+"the usual check interval. Implies ``--no-autoupdate`` for the rest of the"
+" run after the explicit update finishes."
+msgstr ""
+"``--force-update`` - 啟動時強制執行一次資料庫更新檢查，忽略一般的檢查間隔。"
+"明確更新完成後，該次執行的剩餘流程等同於 ``--no-autoupdate``。"
+
+#: ../../source/command-line-options.rst:118 352f8407f6104c8ca86280cb1ca7d07f
+msgid ""
+"``--retries RETRIES`` - Count of attempts to restart temporarily failed "
+"requests."
+msgstr "``--retries RETRIES`` - 對暫時失敗請求的重試次數。"
+
+#: ../../source/command-line-options.rst:121 c10c465c45664e4d8853989211db6ab0
+#, python-brace-format
+msgid ""
+"``--with-domains`` *(experimental)* - Also resolve a small set of "
+"``{username}.<tld>`` patterns through DNS (A-records) in parallel with "
+"the normal HTTP checks. Currently 7 entries in the database use this path"
+" (``.ddns.net``, ``.com``, ``.pro``, ``.me``, ``.biz``, ``.email``, "
+"``.guru``). DNS-only hits can include parking domains and catch-all "
+"wildcards, so treat results as a lead rather than confirmation. See the "
+":doc:`FAQ entry on DNS domain checks <faq>`."
+msgstr ""
+"``--with-domains``（*實驗性*）- 與一般 HTTP 檢查並行，透過 DNS（A 記錄）"
+"解析少量 ``{username}.<tld>`` 形式的網域。目前資料庫中有 7 個條目使用此路徑"
+"（``.ddns.net``、``.com``、``.pro``、``.me``、``.biz``、``.email``、"
+"``.guru``）。只透過 DNS 命中的結果可能包含 parking 網域與萬用比對，請將"
+"結果視為線索而非確認。請見 :doc:`關於 DNS 網域檢查的 FAQ 條目 <faq>`。"
+
+#: ../../source/command-line-options.rst:129 41abbd8b68384079b3cf942507b6c741
+msgid ""
+"``--cloudflare-bypass`` *(experimental)* - Route checks for sites tagged "
+"``protection: [\"cf_js_challenge\"]`` / ``[\"cf_firewall\"]`` / "
+"``[\"webgate\"]`` through a local Chrome-based solver (FlareSolverr by "
+"default). The bypass is opt-in — without this flag (or "
+"``settings.cloudflare_bypass.enabled = true``) those sites are checked "
+"the usual way, which Cloudflare almost always blocks: you get an UNKNOWN "
+"status with a JS-challenge / firewall error rather than a real result. "
+"Configure the backend in ``settings.cloudflare_bypass.modules``. See :ref"
+":`cloudflare-bypass`. **Experimental** — the flag, schema and routing "
+"rules may change without backwards-compatibility guarantees."
+msgstr ""
+"``--cloudflare-bypass``（*實驗性*）- 將標記為 ``protection: "
+"[\"cf_js_challenge\"]`` / ``[\"cf_firewall\"]`` / ``[\"webgate\"]`` 的網站"
+"檢查改由本機 Chrome 系解算器處理（預設為 FlareSolverr）。此繞過為 opt-in — "
+"未指定此旗標（或 ``settings.cloudflare_bypass.enabled = true``）時，這些網站"
+"會用一般方式檢查，而 Cloudflare 幾乎一律會擋下：您會看到 UNKNOWN 狀態，附上 "
+"JS-challenge / firewall 錯誤而非真正結果。請於 "
+"``settings.cloudflare_bypass.modules`` 設定後端。請見 :ref:`cloudflare-bypass`。"
+"**實驗性** — 此旗標、schema 與路由規則可能變動，不保證向下相容。"
+
+#: ../../source/command-line-options.rst:143 a1f503322f7749b483817d1ae0f7d6b2
+msgid "Using a custom sites database"
+msgstr "使用自訂站點資料庫"
+
+#: ../../source/command-line-options.rst:145 40947c53e0484ad4b9974f71c00212c5
+msgid "The ``--db`` flag accepts three forms:"
+msgstr "``--db`` 旗標可接受三種形式："
+
+#: ../../source/command-line-options.rst:147 ef60449594864cac9aea78898e4c9c2d
+msgid ""
+"**HTTP(S) URL** — fetched as-is, e.g. ``--db "
+"https://example.com/my_db.json``."
+msgstr ""
+"**HTTP(S) URL** — 直接抓取，例如 ``--db https://example.com/my_db.json``。"
+
+#: ../../source/command-line-options.rst:149 93f26e1a75204a9d8c4d4c56d35c3bbc
+msgid ""
+"**Local file path** — absolute (``--db /tmp/private.json``) or relative "
+"to the current working directory (``--db LLM/maigret_private_db.json``)."
+msgstr ""
+"**本機檔案路徑** — 絕對路徑（``--db /tmp/private.json``）或相對於目前工作"
+"目錄（``--db LLM/maigret_private_db.json``）。"
+
+#: ../../source/command-line-options.rst:152 a72f76fe97264c8e81b23ff955ffb089
+msgid ""
+"**Module-relative path** — kept for backwards compatibility, resolved "
+"against the installed ``maigret/`` package directory (e.g. the default "
+"``resources/data.json``)."
+msgstr ""
+"**模組相對路徑** — 為向下相容而保留，相對於已安裝的 ``maigret/`` 套件目錄"
+"解析（例如預設的 ``resources/data.json``）。"
+
+#: ../../source/command-line-options.rst:156 50dd7c6121a64267a973a19942757453
+msgid ""
+"Resolution order for local paths: the path is first tried as given "
+"(absolute or cwd-relative); if that file does not exist, Maigret falls "
+"back to the legacy module-relative resolution. If neither location "
+"contains the file, Maigret exits with an error rather than silently "
+"loading the bundled database."
+msgstr ""
+"本機路徑的解析順序：先以原樣嘗試（絕對或相對 cwd）；若該檔案不存在，"
+"Maigret 會退回舊版的模組相對路徑解析。若兩處皆未找到檔案，Maigret 會直接報錯"
+"結束，而非靜默載入內建資料庫。"
+
+#: ../../source/command-line-options.rst:162 086f1e63ec494d968c4dbcf3cf5c1845
+msgid ""
+"When ``--db`` points to a custom file, automatic database updates are "
+"skipped — the file is used exactly as provided."
+msgstr ""
+"當 ``--db`` 指向自訂檔案時，自動資料庫更新會被跳過 — 檔案會原樣使用。"
+
+#: ../../source/command-line-options.rst:165 6f680176300342569114448abdf37cb4
+msgid "On every run Maigret prints the database it actually loaded, for example::"
+msgstr "每次執行 Maigret 都會印出實際載入的資料庫，例如::"
+
+#: ../../source/command-line-options.rst:170 457a99bd4c7740b4acbdf9bed80dcbe3
+msgid ""
+"If loading the requested database fails for any other reason (corrupt "
+"JSON, missing required keys, …), Maigret prints a warning, falls back to "
+"the bundled database, and reports the fallback explicitly::"
+msgstr ""
+"若因其他原因（JSON 損壞、缺少必要欄位…）載入所要求的資料庫失敗，Maigret 會"
+"印出警告、退回到內建資料庫，並明確回報已退回::"
+
+#: ../../source/command-line-options.rst:177 1ab44e6ffdaf4364974582960c0007d9
+msgid ""
+"A typical invocation against a private database, with auto-update "
+"disabled and all sites scanned, looks like::"
+msgstr ""
+"使用私有資料庫、關閉自動更新並掃描所有網站的典型呼叫如下::"
+
+#: ../../source/command-line-options.rst:185 169c6e916adb4b67be290d0805635268
+msgid "Reports"
+msgstr "報告"
+
+#: ../../source/command-line-options.rst:187 1d8c3eb512324f088be68aa57f61c2d0
+msgid ""
+"``-P``, ``--pdf`` - Generate a PDF report (general report on all "
+"usernames)."
+msgstr ""
+"``-P``、``--pdf`` - 產生 PDF 報告（針對所有使用者名稱的綜合報告）。"
+
+#: ../../source/command-line-options.rst:190 812c6fb7d7604670843cb3dc0b0d6ecc
+msgid ""
+"``-H``, ``--html`` - Generate an HTML report file (general report on all "
+"usernames)."
+msgstr ""
+"``-H``、``--html`` - 產生 HTML 報告檔（針對所有使用者名稱的綜合報告）。"
+
+#: ../../source/command-line-options.rst:193 e089c9e2a9234c5d92dffdf8d0ed94ac
+msgid ""
+"``-X``, ``--xmind`` - Generate an XMind 8 mindmap (one report per "
+"username)."
+msgstr ""
+"``-X``、``--xmind`` - 產生 XMind 8 心智圖（每個使用者名稱一份報告）。"
+
+#: ../../source/command-line-options.rst:196 a2d2f46a78764b37b272d374ce144fa9
+msgid "``-C``, ``--csv`` - Generate a CSV report (one report per username)."
+msgstr "``-C``、``--csv`` - 產生 CSV 報告（每個使用者名稱一份報告）。"
+
+#: ../../source/command-line-options.rst:198 aae30917119744349d1a5e568cb3c765
+msgid "``-T``, ``--txt`` - Generate a TXT report (one report per username)."
+msgstr "``-T``、``--txt`` - 產生 TXT 報告（每個使用者名稱一份報告）。"
+
+#: ../../source/command-line-options.rst:200 9c4d04b54aa34ab0a93f9f1c8b3bb51f
+msgid ""
+"``-J``, ``--json`` - Generate a JSON report of specific type: simple, "
+"ndjson (one report per username). E.g. ``--json ndjson``"
+msgstr ""
+"``-J``、``--json`` - 產生指定類型的 JSON 報告：simple、ndjson（每個使用者"
+"名稱一份報告）。例如 ``--json ndjson``"
+
+#: ../../source/command-line-options.rst:203 c1347b1852fe42c6a70fd5c5ced7fa8d
+msgid ""
+"``-M``, ``--md`` - Generate a Markdown report (general report on all "
+"usernames). See :ref:`markdown-report` below."
+msgstr ""
+"``-M``、``--md`` - 產生 Markdown 報告（針對所有使用者名稱的綜合報告）。請見"
+"下方 :ref:`markdown-report`。"
+
+#: ../../source/command-line-options.rst:206 3d6e4410bb514abe8ea4a3bcebc87b11
+msgid ""
+"``--ai`` - Run an AI-powered analysis of the search results using an "
+"OpenAI-compatible chat completion API. The internal Markdown report is "
+"sent to the model, which returns a short investigation summary that is "
+"streamed to the terminal. See :ref:`ai-analysis` below."
+msgstr ""
+"``--ai`` - 透過 OpenAI 相容的 chat completion API 對搜尋結果執行 AI 分析。"
+"內部 Markdown 報告會送至模型，模型回傳簡短的調查摘要並串流輸出到終端機。"
+"請見下方 :ref:`ai-analysis`。"
+
+#: ../../source/command-line-options.rst:211 cc59f22d146b420f8333b6f9d8b3544c
+msgid ""
+"``--ai-model`` - Model name to use with ``--ai``. Defaults to "
+"``openai_model`` from settings (``gpt-4o`` out of the box)."
+msgstr ""
+"``--ai-model`` - 與 ``--ai`` 一起使用的模型名稱。預設為設定中的 "
+"``openai_model``（出廠預設為 ``gpt-4o``）。"
+
+#: ../../source/command-line-options.rst:214 ad91ea0eb82542bc89bb235094734397
+msgid ""
+"``-fo``, ``--folderoutput`` - Results will be saved to this folder, "
+"``results`` by default. Will be created if doesn’t exist."
+msgstr ""
+"``-fo``、``--folderoutput`` - 結果將儲存至此資料夾，預設為 ``results``。"
+"若不存在會自動建立。"
+
+#: ../../source/command-line-options.rst:217 90ea750f8f9c4190af3a3661007a353b
+msgid ""
+"``--web PORT`` - Start the built-in web interface on the given port and "
+"serve results / downloadable reports from a single page. Example: "
+"``maigret --web 5000`` → open ``http://127.0.0.1:5000``. Full walkthrough"
+" with screenshots: :ref:`web-interface`."
+msgstr ""
+"``--web PORT`` - 以指定連接埠啟動內建 Web 介面，並在單一頁面提供結果與可下載"
+"報告。範例：``maigret --web 5000`` → 開啟 ``http://127.0.0.1:5000``。完整圖示"
+"教學：:ref:`web-interface`。"
+
+#: ../../source/command-line-options.rst:223 f4a33dcfa4d84ac4b75b06e195d7eb6e
+msgid "Output options"
+msgstr "輸出選項"
+
+#: ../../source/command-line-options.rst:225 87ae218f37f841b8b5e781949a83c003
+msgid ""
+"``-v``, ``--verbose`` - Display extra information and metrics. "
+"*(loglevel=WARNING)*"
+msgstr ""
+"``-v``、``--verbose`` - 顯示額外資訊與統計。*（loglevel=WARNING）*"
+
+#: ../../source/command-line-options.rst:228 a2ef55c2b507491eab1c609a49494fac
+msgid "``-vv``, ``--info`` - Display service information. *(loglevel=INFO)*"
+msgstr "``-vv``、``--info`` - 顯示服務資訊。*（loglevel=INFO）*"
+
+#: ../../source/command-line-options.rst:230 7b8af8c23f7045b2b6beef3fc848babd
+msgid ""
+"``-vvv``, ``--debug``, ``-d`` - Display debugging information and site "
+"responses. *(loglevel=DEBUG)*"
+msgstr ""
+"``-vvv``、``--debug``、``-d`` - 顯示除錯資訊與網站回應。*（loglevel=DEBUG）*"
+
+#: ../../source/command-line-options.rst:233 dc07e063a7c54c08a5600422dcf0a4a7
+msgid "``--print-not-found`` - Print sites where the username was not found."
+msgstr "``--print-not-found`` - 列印未找到該使用者名稱的網站。"
+
+#: ../../source/command-line-options.rst:235 fd297525e5d041609acb9b6beb4de83a
+msgid ""
+"``--print-errors`` - Print errors messages: connection, captcha, site "
+"country ban, etc."
+msgstr ""
+"``--print-errors`` - 列印錯誤訊息：連線、CAPTCHA、網站區域封鎖等。"
+
+#: ../../source/command-line-options.rst:239 477c08ea5b794a1883c7e6ee6a8e7316
+msgid "Other operations modes"
+msgstr "其他操作模式"
+
+#: ../../source/command-line-options.rst:241 b4514b2c265e4fe9a762d942f3db9f25
+msgid "``--version`` - Display version information and dependencies."
+msgstr "``--version`` - 顯示版本資訊與相依套件。"
+
+#: ../../source/command-line-options.rst:243 e4df60515023489b9953782d198a2fc2
+msgid ""
+"``--self-check`` - Do self-checking for sites and database. Each site is "
+"tested by looking up its known-claimed and known-unclaimed usernames and "
+"verifying that the results match expectations. Individual site failures "
+"(network errors, unexpected exceptions, etc.) are caught and logged "
+"without stopping the overall process, so the check always runs to "
+"completion. After checking, Maigret reports a summary of issues found. If"
+" any sites were disabled (see ``--auto-disable``), Maigret asks if you "
+"want to save updates; answering y/Y will rewrite the local database."
+msgstr ""
+"``--self-check`` - 對網站與資料庫進行自我檢查。每個網站皆會以已知已被佔用與"
+"已知未被佔用的使用者名稱進行測試，並驗證結果是否符合預期。個別網站的失敗"
+"（網路錯誤、非預期例外等）會被攔截並記錄，不會中斷整體流程，因此檢查必定"
+"執行到完成。檢查結束後，Maigret 會回報所找到問題的摘要。若有任何網站被停用"
+"（見 ``--auto-disable``），Maigret 會詢問是否儲存更新；回答 y/Y 將會改寫"
+"本機資料庫。"
+
+#: ../../source/command-line-options.rst:252 6588db4996634a5eb38e1119a63e513d
+msgid ""
+"``--auto-disable`` - Used with ``--self-check``: automatically disable "
+"sites that fail checks (incorrect detection of claimed/unclaimed "
+"usernames, connection errors, or unexpected exceptions). Without this "
+"flag, ``--self-check`` only **reports** issues without modifying the "
+"database."
+msgstr ""
+"``--auto-disable`` - 搭配 ``--self-check`` 使用：自動停用檢查失敗的網站"
+"（誤判已被佔用/未被佔用的使用者名稱、連線錯誤、非預期例外等）。若不加此"
+"旗標，``--self-check`` 只會**回報**問題而不修改資料庫。"
+
+#: ../../source/command-line-options.rst:258 151eed9c54274413ad4428577227dc0c
+msgid ""
+"``--diagnose`` - Used with ``--self-check``: print detailed diagnosis "
+"information for each failing site, including the check type, the list of "
+"issues found, and recommendations (e.g. suggesting a different "
+"``checkType``)."
+msgstr ""
+"``--diagnose`` - 搭配 ``--self-check`` 使用：對每個失敗網站印出詳細診斷"
+"資訊，包含檢查類型、發現的問題清單與建議（例如建議改用另一種 ``checkType``）。"
+
+#: ../../source/command-line-options.rst:263 4aeb938d753a42dd847229e7d41a930e
+msgid ""
+"``--submit URL`` - Do an automatic analysis of the given account URL or "
+"site main page URL to determine the site engine and methods to check "
+"account presence. After checking Maigret asks if you want to add the "
+"site, answering y/Y will rewrite the local database."
+msgstr ""
+"``--submit URL`` - 自動分析指定的帳號 URL 或網站主頁 URL，以判斷網站引擎"
+"以及檢查帳號存在的方法。檢查完成後 Maigret 會詢問是否新增該網站，回答 y/Y "
+"將會改寫本機資料庫。"
+
+#: ../../source/command-line-options.rst:271 609cb8d512234266bed446d0a09a54cc
+msgid "Markdown report (LLM-friendly)"
+msgstr "Markdown 報告（LLM 友善）"
+
+#: ../../source/command-line-options.rst:273 56a42aae38b64819bc87ec7eb31df997
+msgid ""
+"The ``--md`` / ``-M`` flag generates a Markdown report designed for both "
+"human reading and analysis by AI assistants (ChatGPT, Claude, etc.)."
+msgstr ""
+"``--md`` / ``-M`` 旗標會產生 Markdown 報告，同時適用於人類閱讀以及 AI 助手"
+"（ChatGPT、Claude 等）分析。"
+
+#: ../../source/command-line-options.rst:279 8b716d7d7f6e41d88e96c3c9a78cc1b2
+msgid "The report includes:"
+msgstr "報告內容包含："
+
+#: ../../source/command-line-options.rst:281 a4384a25d17d4619978f3a3ab24fb396
+msgid ""
+"**Summary** with aggregated personal data (all fullnames, locations, bios"
+" found across accounts), country tags, website tags, first/last seen "
+"timestamps."
+msgstr ""
+"**摘要**，內含彙整的個人資料（橫跨所有帳號找到的全名、所在地、個人簡介）、"
+"國家標籤、網站標籤，以及首見/末見時間戳記。"
+
+#: ../../source/command-line-options.rst:282 2852aebcc2d94424aad2855f840cf343
+msgid ""
+"**Per-account sections** with profile URL, site tags, and all extracted "
+"fields (username, bio, follower count, linked accounts, etc.)."
+msgstr ""
+"**個別帳號區段**，含個人頁面 URL、網站標籤，以及所有擷取出的欄位（使用者"
+"名稱、簡介、追蹤者數、關聯帳號等）。"
+
+#: ../../source/command-line-options.rst:283 bd3d86a9da624ccdb9e0634d863e8b73
+msgid ""
+"**Possible false positives** disclaimer explaining that accounts may "
+"belong to different people."
+msgstr ""
+"**可能誤判的免責聲明**，說明這些帳號可能分屬不同人。"
+
+#: ../../source/command-line-options.rst:284 575b32ebf0af4152a1ed80297608ec23
+msgid "**Ethical use** notice about applicable data protection laws."
+msgstr "**合乎倫理使用**的提示，涵蓋相關資料保護法規。"
+
+#: ../../source/command-line-options.rst:286 4286637e584d47ae97c8d6537af5b25e
+msgid "**Using with AI tools:**"
+msgstr "**搭配 AI 工具使用：**"
+
+#: ../../source/command-line-options.rst:288 24be9d57207640e6bd6d347c87990ac3
+msgid ""
+"The Markdown format is optimized for LLM context windows. You can feed "
+"the report directly to an AI assistant for follow-up analysis:"
+msgstr ""
+"Markdown 格式針對 LLM 上下文視窗最佳化。您可直接把報告餵給 AI 助手做後續"
+"分析："
+
+#: ../../source/command-line-options.rst:298 8b2fc97225b34c6ea8a871af4c88578b
+msgid ""
+"The structured Markdown with per-site sections makes it easy for AI tools"
+" to extract relationships, cross-reference identities, and identify "
+"patterns across accounts."
+msgstr ""
+"按網站分區的結構化 Markdown，方便 AI 工具擷取關係、交叉比對身份、找出跨帳號"
+"的模式。"
+
+#: ../../source/command-line-options.rst:300 e229f3a18f564251801c08704dd09fcf
+msgid ""
+"For a built-in alternative that calls the model for you and prints the "
+"summary directly, see :ref:`ai-analysis` below."
+msgstr ""
+"若需要由 Maigret 直接呼叫模型並印出摘要的內建替代方案，請見下方 "
+":ref:`ai-analysis`。"
+
+#: ../../source/command-line-options.rst:306 0221d79921da46bd96a8a31024550620
+msgid "AI analysis (built-in)"
+msgstr "AI 分析（內建）"
+
+#: ../../source/command-line-options.rst:308 0cc3c99b974d4de0b7c62cb3c3ea3cab
+msgid ""
+"The ``--ai`` flag turns the search results into a short investigation "
+"summary by sending the internal Markdown report to an OpenAI-compatible "
+"chat completion API and streaming the model's reply to the terminal."
+msgstr ""
+"``--ai`` 旗標會將內部 Markdown 報告送往 OpenAI 相容的 chat completion API，"
+"並將模型回覆串流輸出至終端機，藉此把搜尋結果轉為簡短的調查摘要。"
+
+#: ../../source/command-line-options.rst:320 ef1391e377d048a598b3311fb64efcf5
+msgid ""
+"While ``--ai`` is active, per-site progress lines and the short text "
+"report at the end are suppressed so the streamed summary is the main "
+"output. The Markdown report itself is built in memory and is **not** "
+"written to disk by ``--ai`` alone — combine with ``--md`` if you also "
+"want the file on disk."
+msgstr ""
+"啟用 ``--ai`` 期間，逐站進度行與結尾的簡短文字報告會被抑制，使串流摘要成為"
+"主要輸出。Markdown 報告本身僅在記憶體中建立，**單獨**使用 ``--ai`` 不會寫"
+"入硬碟 — 若同時需要硬碟檔案，請搭配 ``--md`` 使用。"
+
+#: ../../source/command-line-options.rst:326 7f28bbbaab7d4c9b879fd8d70b868a19
+msgid ""
+"The summary follows a fixed format with sections for the most likely real"
+" name, location, occupation, interests, languages, main website, username"
+" variants, number of platforms, active years, a confidence rating, and a "
+"short list of follow-up leads. The model is instructed to rely only on "
+"what is supported by the report and to avoid mixing clearly unrelated "
+"profiles into the main identity."
+msgstr ""
+"摘要採固定格式，內含最可能的真實姓名、所在地、職業、興趣、語言、主要網站、"
+"使用者名稱變體、平台數量、活躍年份、信心評分以及後續調查線索的簡短清單。"
+"模型被指示僅憑報告支援的內容作答，避免將明顯無關的個人頁面併入主要身份。"
+
+#: ../../source/command-line-options.rst:333 d6c760ba1d974bfdb5b6f023319c58fa
+msgid ""
+"**Configuration.** The API key is resolved from "
+"``settings.openai_api_key`` first, then from the ``OPENAI_API_KEY`` "
+"environment variable. The endpoint defaults to "
+"``https://api.openai.com/v1`` and can be redirected to any OpenAI-"
+"compatible service (Azure OpenAI, OpenRouter, a local server, …) by "
+"setting ``openai_api_base_url`` in ``settings.json``. See :ref:`settings`"
+" for the full list of options."
+msgstr ""
+"**設定。** API Key 會先從 ``settings.openai_api_key`` 取得，其次才從環境變數 "
+"``OPENAI_API_KEY``。端點預設為 ``https://api.openai.com/v1``，可在 "
+"``settings.json`` 中設定 ``openai_api_base_url`` 改導向任何 OpenAI 相容服務"
+"（Azure OpenAI、OpenRouter、本機伺服器…）。完整選項清單請見 :ref:`settings`。"
+
+#: ../../source/command-line-options.rst:343 1c9313d47efa404281b99c4688f2458f
+msgid ""
+"``--ai`` makes a network request to the configured chat completion "
+"endpoint and sends the full Markdown report (which contains the gathered "
+"profile data). Use it only with providers and accounts you trust with "
+"that data."
+msgstr ""
+"``--ai`` 會向所設定的 chat completion 端點發送網路請求，並送出完整 Markdown "
+"報告（內含蒐集到的個人資料）。請僅在您信任的服務商與帳號上使用。"

@@ -1,0 +1,1087 @@
+# Traditional Chinese translation of Maigret documentation.
+# Copyright (C) 2025, soxoj
+# This file is distributed under the same license as the Maigret package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Maigret 0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-27 15:55+0800\n"
+"PO-Revision-Date: 2026-06-27 16:00+0800\n"
+"Last-Translator: \n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../source/development.rst:4 60424d4cfeb04d43aad9140fd824fc5b
+msgid "Development"
+msgstr "開發"
+
+#: ../../source/development.rst:7 b787ce21c769464688d6364c18b9dc80
+msgid "Frequently Asked Questions"
+msgstr "常見問題"
+
+#: ../../source/development.rst:9 decbb21ef55846b098d894ece5cb83b0
+msgid "Where to find the list of supported sites?"
+msgstr "支援的網站清單在哪裡？"
+
+#: ../../source/development.rst:11 cf7d6cedc4ba40f6b3c75cd69ec422bb
+msgid ""
+"The human-readable list of supported sites is available in the `sites.md "
+"<https://github.com/soxoj/maigret/blob/main/sites.md>`_ file in the "
+"repository. It's been generated automatically from the main JSON file "
+"with the list of supported sites."
+msgstr ""
+"人類可讀的支援網站清單位於倉庫中的 `sites.md "
+"<https://github.com/soxoj/maigret/blob/main/sites.md>`_ 檔案。它由主要的"
+"網站清單 JSON 檔自動生成。"
+
+#: ../../source/development.rst:14 c36650b7040c41549fa7da5ba66a1a1a
+msgid ""
+"The machine-readable JSON file with the list of supported sites is "
+"available in the `data.json "
+"<https://github.com/soxoj/maigret/blob/main/maigret/resources/data.json>`_"
+" file in the directory `resources`."
+msgstr ""
+"機器可讀的網站清單 JSON 檔位於 `resources` 目錄中的 `data.json "
+"<https://github.com/soxoj/maigret/blob/main/maigret/resources/data.json>`_。"
+
+#: ../../source/development.rst:17 551d63368bb348fc8f638eb1e8304f8f
+msgid "Which methods to check the account presence are supported?"
+msgstr "支援哪些檢查帳號存在的方法？"
+
+#: ../../source/development.rst:19 cda4963ad0414e67a8652ab8dadf520a
+msgid "The supported methods (``checkType`` values in ``data.json``) are:"
+msgstr "支援的方法（``data.json`` 中 ``checkType`` 的值）有："
+
+#: ../../source/development.rst:21 899b8aee75604d5588933b8f36a089b7
+msgid ""
+"``message`` - the most reliable method, checks if any string from "
+"``presenceStrs`` is present and none of the strings from ``absenceStrs`` "
+"are present in the HTML response"
+msgstr ""
+"``message`` - 最可靠的方法，檢查 HTML 回應中是否含有 ``presenceStrs`` 中"
+"任一字串，且不含 ``absenceStrs`` 中任一字串。"
+
+#: ../../source/development.rst:22 b7bdfc7a56db4986a4d5d85cd39e0380
+msgid "``status_code`` - checks that status code of the response is 2XX"
+msgstr "``status_code`` - 檢查回應狀態碼是否為 2XX。"
+
+#: ../../source/development.rst:23 d60c8e16e4154e6f9719653416124981
+msgid "``response_url`` - check if there is not redirect and the response is 2XX"
+msgstr "``response_url`` - 檢查是否未被導向，且回應為 2XX。"
+
+#: ../../source/development.rst:26 06a87f3f5a6c47ff80bfd7b72201b8ae
+msgid ""
+"Maigret natively treats specific anti-bot HTTP status codes (like "
+"LinkedIn's ``HTTP 999``) as a standard \"Not Found/Available\" signal "
+"instead of throwing an infrastructure Server Error, gracefully preventing"
+" false positives."
+msgstr ""
+"Maigret 原生會將特定反爬 HTTP 狀態碼（例如 LinkedIn 的 ``HTTP 999``）視為"
+"標準的「不存在/可用」訊號，而非拋出基礎建設層級的 Server Error，藉此優雅地"
+"避免誤判。"
+
+#: ../../source/development.rst:28 d3f5700c6251493ab6e6c37d77ff6edc
+msgid ""
+"See the details of check mechanisms in the `checking.py "
+"<https://github.com/soxoj/maigret/blob/main/maigret/checking.py#L339>`_ "
+"file."
+msgstr ""
+"檢查機制細節請見 `checking.py "
+"<https://github.com/soxoj/maigret/blob/main/maigret/checking.py#L339>`_。"
+
+#: ../../source/development.rst:31 fd11e5318847410b8e486a3915c14489
+msgid ""
+"Maigret now uses the **Majestic Million** dataset for site popularity "
+"sorting instead of the discontinued Alexa Rank API. For backward "
+"compatibility with existing configurations and parsers, the ranking field"
+" in `data.json` and internal site models remains named ``alexaRank`` and "
+"``alexa_rank``."
+msgstr ""
+"Maigret 現在改用 **Majestic Million** 資料集進行網站熱門度排序，取代已停止"
+"服務的 Alexa Rank API。為了向下相容既有設定與解析器，`data.json` 與內部站點"
+"模型中的排名欄位仍維持 ``alexaRank`` 與 ``alexa_rank`` 名稱。"
+
+#: ../../source/development.rst:33 fc188d655d43493ba60c681c42175dd4
+msgid ""
+"**Mirrors and ``--top-sites``:** When you limit scans with ``--top-sites "
+"N``, Maigret also includes *mirror* sites (entries whose ``source`` field"
+" points at a parent platform such as Twitter or Instagram) if that parent"
+" would appear in the Majestic Million top *N* when disabled sites are "
+"considered for ranking. See the **Mirrors** paragraph under ``--top-"
+"sites`` in :doc:`command-line-options`."
+msgstr ""
+"**鏡像站與 ``--top-sites``：** 當您以 ``--top-sites N`` 限制掃描範圍時，"
+"若某個母平台（例如 Twitter、Instagram）在計入停用網站的排序中能進入 "
+"Majestic Million 前 *N* 名，Maigret 也會把 *鏡像* 站點（``source`` 欄位"
+"指向該母平台的條目）一併納入。請見 :doc:`command-line-options` 中 "
+"``--top-sites`` 下的 **Mirrors** 段落。"
+
+#: ../../source/development.rst:36 248b9682d2cf4e17ac4bfd71a778d8b3
+msgid "Testing"
+msgstr "測試"
+
+#: ../../source/development.rst:38 7f5db62affa947f08e5ca7353784b51a
+msgid "It is recommended use Python 3.10 for testing."
+msgstr "建議使用 Python 3.10 進行測試。"
+
+#: ../../source/development.rst:40 f5084b26fb0c4facb757b0815ba0a67b
+msgid "Install test requirements:"
+msgstr "安裝測試所需套件："
+
+#: ../../source/development.rst:47 fc50aaac8563457688f6600bf004f3dc
+msgid "Use the following commands to check Maigret:"
+msgstr "使用下列指令檢查 Maigret："
+
+#: ../../source/development.rst:73 666daf45c98743559a8902fb0cbeaf76
+msgid "Site naming conventions"
+msgstr "網站命名規範"
+
+#: ../../source/development.rst:75 d3a1d79629224a2f95177c62ea516b7e
+msgid ""
+"Site names are the keys in ``data.json`` and appear in user-facing "
+"reports. Follow these rules:"
+msgstr ""
+"網站名稱是 ``data.json`` 的鍵值，也會出現在面向使用者的報告中。請遵守以下規則："
+
+#: ../../source/development.rst:77 c76c03320969439c82c8cc951e60580f
+msgid "**Title Case** by default: ``Product Hunt``, ``Hacker News``."
+msgstr "預設使用 **Title Case**：``Product Hunt``、``Hacker News``。"
+
+#: ../../source/development.rst:78 452ba5a3c7e149a0a7f9f03508966e26
+msgid ""
+"**Lowercase** only if the brand itself is written that way: ``kofi``, "
+"``note``, ``hi5``."
+msgstr ""
+"僅當品牌本身就以**小寫**呈現時才用小寫：``kofi``、``note``、``hi5``。"
+
+#: ../../source/development.rst:79 a415362b939c4dcca2649900d2f093a0
+msgid ""
+"**No domain suffix** (``calendly.com`` → ``Calendly``), unless the domain"
+" is part of the recognized brand name: ``last.fm``, ``VC.ru``, "
+"``Archive.org``."
+msgstr ""
+"**不要保留網域後綴**（``calendly.com`` → ``Calendly``），除非網域本身已是"
+"公認品牌的一部分：``last.fm``、``VC.ru``、``Archive.org``。"
+
+#: ../../source/development.rst:80 786158631d2647c1a50947c0ca5e0f85
+msgid ""
+"**No full UPPERCASE** unless the brand is an acronym: ``VK``, ``CNET``, "
+"``ICQ``, ``IFTTT``."
+msgstr ""
+"**不要全大寫**，除非品牌就是縮寫：``VK``、``CNET``、``ICQ``、``IFTTT``。"
+
+#: ../../source/development.rst:81 5ee375c63c174bd48d4014e24bad84f3
+msgid "**No** ``www.`` **or** ``https://`` **prefix** in the name."
+msgstr "名稱中**不要**加入 ``www.`` 或 ``https://`` **前綴**。"
+
+#: ../../source/development.rst:82 5bd4fbf87886417787cd276917f9bab4
+msgid ""
+"**Spaces** are allowed when the brand uses them: ``Star Citizen``, "
+"``Google Maps``."
+msgstr ""
+"當品牌本身有空格時，**空格**是允許的：``Star Citizen``、``Google Maps``。"
+
+#: ../../source/development.rst:83 0e5b54e9f6814498b10e69941fd0da02
+#, python-brace-format
+msgid "**{username} templates** in names are acceptable: ``{username}.tilda.ws``."
+msgstr ""
+"名稱中使用 **{username} 樣板**是可接受的：``{username}.tilda.ws``。"
+
+#: ../../source/development.rst:85 8552dc946eff409cb9e3f2b71ff7c0c2
+msgid "When in doubt, check how the service refers to itself on its homepage."
+msgstr "若有疑慮，請參考該服務在首頁如何稱呼自己。"
+
+#: ../../source/development.rst:88 0f21e2634b8544bdbe08fe4ac42f3340
+msgid "How to fix false-positives"
+msgstr "如何修正誤判"
+
+#: ../../source/development.rst:90 8db68fa1bd38490f858330f74e207b55
+msgid ""
+"If you want to work with sites database, don't forget to activate "
+"statistics update git hook, command for it would look like this: ``git "
+"config --local core.hooksPath .githooks/``."
+msgstr ""
+"若您要處理網站資料庫，別忘了啟用統計更新的 git hook，指令如下："
+"``git config --local core.hooksPath .githooks/``。"
+
+#: ../../source/development.rst:92 77bdc0dbaf374da092f7172025b3c8a3
+msgid ""
+"You should make your git commits from your maigret git repo folder, or "
+"else the hook wouldn't find the statistics update script."
+msgstr ""
+"請從 maigret git repo 資料夾下進行 commit，否則 hook 找不到統計更新 script。"
+
+#: ../../source/development.rst:94 58cbc2614087491badf51597f317908a
+msgid "Determine the problematic site."
+msgstr "找出有問題的網站。"
+
+#: ../../source/development.rst:96 4b870e233f1549e1abd4891443f1d61e
+msgid ""
+"If you already know which site has a false-positive and want to fix it "
+"specifically, go to the next step."
+msgstr ""
+"若您已經知道是哪個網站誤判並想直接修正，請至下一步。"
+
+#: ../../source/development.rst:98 c33a51c3845a4566b92dce22b510d0cb
+msgid ""
+"Otherwise, simply run a search with a random username (e.g. "
+"`laiuhi3h4gi3u4hgt`) and check the results. Alternatively, you can use "
+"the `community Telegram bot <https://sites.google.com/view/maigret-bot-"
+"link>`_."
+msgstr ""
+"否則，請用一個隨機使用者名稱（例如 `laiuhi3h4gi3u4hgt`）執行搜尋並檢視結果。"
+"或者可改用`社群 Telegram 機器人 "
+"<https://sites.google.com/view/maigret-bot-link>`_。"
+
+#: ../../source/development.rst:101 faaa3f47295f4a64b21a45e56234f803
+msgid "Open the account link in your browser and check:"
+msgstr "在瀏覽器中開啟帳號連結並檢查："
+
+#: ../../source/development.rst:103 60cd50d6458e4c0996acdf41ad713967
+msgid "If the site is completely gone, remove it from the list"
+msgstr "若該網站已完全消失，請從清單中移除它。"
+
+#: ../../source/development.rst:104 6c943c78c5dd4be09663d009e7604afa
+msgid ""
+"If the site still works but looks different, update in data.json how we "
+"check it"
+msgstr ""
+"若網站仍可運作但長相不同，請於 data.json 中更新檢查方式。"
+
+#: ../../source/development.rst:105 d703c7c28bc140ea9f2ec6dc79a24af5
+msgid "If the site requires login to view profiles, disable checking it"
+msgstr "若網站需要登入才能檢視個人頁面，請停用該網站的檢查。"
+
+#: ../../source/development.rst:107 a8710bc7ad604f9fbe394abee1ca2106
+msgid ""
+"Find the site in the `data.json "
+"<https://github.com/soxoj/maigret/blob/main/maigret/resources/data.json>`_"
+" file."
+msgstr ""
+"於 `data.json <https://github.com/soxoj/maigret/blob/main/maigret/resources/data.json>`_"
+"檔案中找到該網站。"
+
+#: ../../source/development.rst:109 4b11ea52ab3d42c684dd518cb026d8b7
+msgid ""
+"If the ``checkType`` method is not ``message`` and you are going to fix "
+"check, update it: - put ``message`` in ``checkType`` - put in "
+"``absenceStrs`` a keyword that is present in the HTML response for an "
+"non-existing account - put in ``presenceStrs`` a keyword that is present "
+"in the HTML response for an existing account"
+msgstr ""
+"若 ``checkType`` 方法不是 ``message`` 而您打算修正檢查，請更新它："
+"- 將 ``checkType`` 設為 ``message`` - 在 ``absenceStrs`` 填入「不存在帳號」"
+"的 HTML 回應中會出現的關鍵字 - 在 ``presenceStrs`` 填入「存在帳號」的 HTML "
+"回應中會出現的關鍵字"
+
+#: ../../source/development.rst:114 c7dea3d48def48ea991c3eba3b7cefc4
+msgid ""
+"If you have trouble determining the right keywords, you can use automatic"
+" detection by passing the account URL with the ``--submit`` option:"
+msgstr ""
+"若難以決定適合的關鍵字，可透過 ``--submit`` 選項傳入帳號 URL 進行自動偵測："
+
+#: ../../source/development.rst:120 531c3548c6ab48b7bf21cc6cb53cd389
+msgid "To disable checking, set ``disabled`` to ``true`` or simply run:"
+msgstr "若要停用檢查，將 ``disabled`` 設為 ``true``，或直接執行："
+
+#: ../../source/development.rst:126 9dc42eeb1d8740e5aabbac8856e380a9
+msgid "To debug the check method using the response HTML, you can run:"
+msgstr "若要利用回應 HTML 偵錯檢查方法，可執行："
+
+#: ../../source/development.rst:132 f95c31d4dbc34dd7b6aee5ea8c91401d
+msgid "There are few options for sites data.json helpful in various cases:"
+msgstr "data.json 中尚有幾個在不同情境下相當實用的選項："
+
+#: ../../source/development.rst:134 a6d066b319c84390a8d5a700b7128352
+msgid ""
+"``engine`` - a predefined check for the sites of certain type (e.g. "
+"forums), see the ``engines`` section in the JSON file"
+msgstr ""
+"``engine`` - 對特定類型網站（例如論壇）預先定義的檢查，請見 JSON 檔中的 "
+"``engines`` 區段。"
+
+#: ../../source/development.rst:135 ee32ab1cf3c145c79f48c4578a5f328d
+msgid "``headers`` - a dictionary of additional headers to be sent to the site"
+msgstr "``headers`` - 要附加送出的 HTTP 標頭字典。"
+
+#: ../../source/development.rst:136 0ac1f85eb07d4c5d8978e49b8023e21a
+msgid ""
+"``requestHeadOnly`` - set to ``true`` if it's enough to make a HEAD "
+"request to the site"
+msgstr ""
+"``requestHeadOnly`` - 若對該網站發送 HEAD 請求即足夠，請設為 ``true``。"
+
+#: ../../source/development.rst:137 ad3bffef33544848ada9823223b7c4c2
+msgid ""
+"``regexCheck`` - a regex to check if the username is valid, in case of "
+"frequent false-positives"
+msgstr ""
+"``regexCheck`` - 用以驗證使用者名稱是否合法的 regex，可降低常見誤判。"
+
+#: ../../source/development.rst:138 cab06d9bf28d4d119fd2aafb265d2677
+msgid ""
+"``requestMethod`` - set the HTTP method to use (e.g., ``POST``). By "
+"default, Maigret natively defaults to GET or HEAD."
+msgstr ""
+"``requestMethod`` - 設定要使用的 HTTP 方法（例如 ``POST``）。預設情況下，"
+"Maigret 原生使用 GET 或 HEAD。"
+
+#: ../../source/development.rst:139 5603383689794e0ab55e51d06b38726a
+#, python-brace-format
+msgid ""
+"``requestPayload`` - a dictionary with the JSON payload to send for POST "
+"requests (e.g., ``{\"username\": \"{username}\"}``), extremely useful for"
+" parsing GraphQL or modern JSON APIs."
+msgstr ""
+"``requestPayload`` - POST 請求要送出的 JSON payload 字典（例如 "
+"``{\"username\": \"{username}\"}``），對解析 GraphQL 或現代 JSON API "
+"非常有用。"
+
+#: ../../source/development.rst:140 3cddc1dafdde4f7996ef10c555561024
+msgid ""
+"``protection`` - a list of protection types detected on the site (see "
+"below)."
+msgstr ""
+"``protection`` - 該網站偵測到的防護類型清單（見下文）。"
+
+#: ../../source/development.rst:143 1b748dd418364c17a9c75e2b229d74d7
+msgid "``protection`` (site protection tracking)"
+msgstr "``protection``（網站防護追蹤）"
+
+#: ../../source/development.rst:145 8178d4571b654c1b8b325584c3ca4103
+msgid ""
+"The ``protection`` field records what kind of anti-bot protection a site "
+"uses. Maigret reads this field and automatically applies the appropriate "
+"bypass mechanism where one exists."
+msgstr ""
+"``protection`` 欄位紀錄該網站使用何種反爬蟲防護。Maigret 會讀取此欄位，"
+"並在有可用繞過機制時自動套用。"
+
+#: ../../source/development.rst:147 7986279ee0414dd69bcab1e3726d6d20
+msgid "Two categories of tag:"
+msgstr "標籤分兩類："
+
+#: ../../source/development.rst:149 539f65d6f5014ceda95d35f015260ea0
+msgid ""
+"**Load-bearing.** Maigret changes its HTTP client or headers based on the"
+" tag. Currently only ``tls_fingerprint`` (switches to ``curl_cffi`` with "
+"Chrome-class TLS)."
+msgstr ""
+"**載重型。** Maigret 會依此標籤切換 HTTP 客戶端或標頭。目前僅有 "
+"``tls_fingerprint``（切換到使用 Chrome 等級 TLS 的 ``curl_cffi``）。"
+
+#: ../../source/development.rst:150 d771e80cb52344c683ca48e1281e0471
+msgid ""
+"**Documentation-only.** Maigret does **not** change behavior based on the"
+" tag; it records *why* the site is hard so a future solver can target the"
+" right set of sites without re-auditing."
+msgstr ""
+"**文件型。** Maigret **不會**依此標籤改變行為；它只是記錄「為何這個網站難搞」，"
+"以便未來解算器上線時，可直接鎖定正確的網站集合，毋需重新逐站稽核。"
+
+#: ../../source/development.rst:152 6da861981d0c43bf90bea6a014e80aad
+msgid ""
+"Within the documentation-only tags, there is a further split that "
+"dictates whether the site is ``disabled: true``:"
+msgstr ""
+"在文件型標籤中又進一步區分，決定該網站是否 ``disabled: true``："
+
+#: ../../source/development.rst:154 58418a1c320d413f815c00c111142a30
+msgid ""
+"``ip_reputation`` is the **only** doc-tag that **keeps the site "
+"enabled**. It means \"works for most users, fails from datacenter/cloud "
+"IPs.\" Disabling would silently hide a working site from anyone with a "
+"clean IP. The fix is **external** to Maigret (residential IP or "
+"``--proxy``)."
+msgstr ""
+"``ip_reputation`` 是**唯一**會保留**網站啟用**的文件型標籤。它的意思是「對"
+"多數使用者可用，但機房 / 雲端 IP 會失敗」。若停用該網站，將會讓使用乾淨 IP "
+"的使用者再也看不到一個其實可用的站點。解法**不在 Maigret 內部**（請改用住宅"
+"IP 或 ``--proxy``）。"
+
+#: ../../source/development.rst:155 8ff2e89fe81848f98730b3adf9f0cbf4
+msgid ""
+"``cf_js_challenge``, ``cf_firewall``, ``aws_waf_js_challenge``, "
+"``ddos_guard_challenge``, ``custom_bot_protection``, ``js_challenge`` all"
+" pair with ``disabled: true``. They mean \"does not work for anyone right"
+" now\"; the tag identifies the provider so that when a bypass ships, "
+"every site with that tag can be re-enabled in one pass."
+msgstr ""
+"``cf_js_challenge``、``cf_firewall``、``aws_waf_js_challenge``、"
+"``ddos_guard_challenge``、``custom_bot_protection``、``js_challenge`` 皆"
+"與 ``disabled: true`` 成對。它們的意思是「目前對任何人都不會通」；此標籤"
+"標示供應商，待繞過機制上線後，所有掛該標籤的網站即可一次重新啟用。"
+
+#: ../../source/development.rst:157 560ca3b855714de2b7374142c8a5f183
+msgid "Supported values:"
+msgstr "支援的值："
+
+#: ../../source/development.rst:159 509672874c5546dea7582b906518df84
+msgid ""
+"``tls_fingerprint`` *(load-bearing; site stays enabled)* — the site "
+"fingerprints the TLS handshake (JA3/JA4) and blocks non-browser clients. "
+"Maigret automatically uses ``curl_cffi`` with Chrome browser emulation to"
+" bypass this. Requires the ``curl_cffi`` package (included as a "
+"dependency). Examples: Instagram, NPM, Codepen, Kickstarter, Letterboxd."
+msgstr ""
+"``tls_fingerprint``（*載重型；網站保持啟用*）— 該網站會對 TLS 握手"
+"（JA3/JA4）做指紋識別，封鎖非瀏覽器客戶端。Maigret 會自動改用模擬 Chrome "
+"的 ``curl_cffi`` 以繞過此防護。需要 ``curl_cffi`` 套件（已列為相依）。"
+"範例：Instagram、NPM、Codepen、Kickstarter、Letterboxd。"
+
+#: ../../source/development.rst:160 5dfef84d62ac43d4870b582b09aee82b
+msgid ""
+"``ip_reputation`` *(documentation-only; site stays enabled)* — the site "
+"blocks requests from datacenter/cloud IPs regardless of headers or TLS. "
+"Cannot be bypassed automatically; run Maigret from a regular internet "
+"connection (not a datacenter) or use a proxy (``--proxy``). The site is "
+"**not** marked ``disabled`` because it continues to work for users on "
+"residential IPs. Examples: Reddit, Patreon, Figma, OnlyFans."
+msgstr ""
+"``ip_reputation``（*文件型；網站保持啟用*）— 不管標頭或 TLS 為何，網站皆封鎖"
+"來自機房 / 雲端 IP 的請求。無法自動繞過；請從一般網路（非機房）執行 Maigret，"
+"或使用 proxy（``--proxy``）。網站**不會**標記為 ``disabled``，因為對住宅 IP "
+"使用者仍可正常使用。範例：Reddit、Patreon、Figma、OnlyFans。"
+
+#: ../../source/development.rst:161 baaa82451c454393810260b08a4b535a
+msgid ""
+"``cf_js_challenge`` *(documentation-only; pair with ``disabled: true``)* "
+"— Cloudflare Managed Challenge / Turnstile JS challenge. Symptom: HTTP "
+"403 with ``cf-mitigated: challenge`` header; body contains "
+"``challenges.cloudflare.com``, ``_cf_chl_opt``, ``window._cf_chl``, or "
+"\"Just a moment\". Not bypassable via ``curl_cffi`` TLS impersonation "
+"(verified across Chrome 123/124/131, Safari 17/18, Firefox 133/135, Edge "
+"101 — all return the same 403 challenge page); a real browser executing "
+"the challenge JS is required to obtain the clearance cookie. Sites stay "
+"``disabled: true`` until a CF-challenge solver is integrated. Examples: "
+"DMOJ, Elakiri, Fanlore, Bdoutdoors, TheStudentRoom, forum.hr."
+msgstr ""
+"``cf_js_challenge``（*文件型；與 ``disabled: true`` 成對*）— Cloudflare "
+"Managed Challenge / Turnstile JS 挑戰。症狀：HTTP 403，含 ``cf-mitigated: "
+"challenge`` 標頭；body 內含 ``challenges.cloudflare.com``、``_cf_chl_opt``、"
+"``window._cf_chl`` 或「Just a moment」。透過 ``curl_cffi`` TLS 模擬無法繞過"
+"（已於 Chrome 123/124/131、Safari 17/18、Firefox 133/135、Edge 101 上驗證 "
+"— 皆回相同的 403 挑戰頁）；需真正瀏覽器執行挑戰 JS 才能取得 clearance "
+"cookie。在 CF 挑戰解算器整合進來前，這些網站維持 ``disabled: true``。"
+"範例：DMOJ、Elakiri、Fanlore、Bdoutdoors、TheStudentRoom、forum.hr。"
+
+#: ../../source/development.rst:162 cac43737176843bc87f49697a51ae7e2
+msgid ""
+"``cf_firewall`` *(documentation-only; pair with ``disabled: true``)* — "
+"Cloudflare firewall rule / bot score block (WAF action=block, **not** "
+"action=challenge). Symptom: HTTP 403 served by Cloudflare (``server: "
+"cloudflare``, ``cf-ray`` header) **without** JS-challenge markers — body "
+"typically shows \"Access denied\", \"Attention Required\", or just a bare"
+" 1015/1016/1020 error page. Unlike ``ip_reputation``, residential IPs are"
+" **not** sufficient to bypass — Cloudflare decides based on a composite "
+"of bot score, TLS fingerprint, UA, ASN, and custom site-owner rules, so "
+"``curl_cffi`` Chrome impersonation from a residential line still returns "
+"403. Sites stay ``disabled: true`` until a per-site bypass (cookies, real"
+" browser, or residential+clean session) is found. Examples: Fark, Fodors,"
+" Huntingnet, Hunttalk."
+msgstr ""
+"``cf_firewall``（*文件型；與 ``disabled: true`` 成對*）— Cloudflare "
+"防火牆規則 / bot 分數封鎖（WAF action=block，**並非** action=challenge）。"
+"症狀：由 Cloudflare 提供的 HTTP 403（``server: cloudflare``、``cf-ray`` 標頭），"
+"**不**含 JS 挑戰標誌 — body 通常顯示「Access denied」、「Attention Required」，"
+"或單純的 1015/1016/1020 錯誤頁。不同於 ``ip_reputation``，住宅 IP **不**"
+"足以繞過 — Cloudflare 是根據 bot 分數、TLS 指紋、UA、ASN 與網站擁有者自訂"
+"規則綜合判斷，因此從住宅線路用 ``curl_cffi`` 模擬 Chrome 仍會回 403。在找到"
+"個別網站的繞過方式（cookie、真正瀏覽器、或住宅+乾淨 Session）前，網站維持 "
+"``disabled: true``。範例：Fark、Fodors、Huntingnet、Hunttalk。"
+
+#: ../../source/development.rst:163 5b48494b0b784bfa948b1e7a5d4c7f66
+msgid ""
+"``aws_waf_js_challenge`` *(documentation-only; pair with ``disabled: "
+"true``)* — the site is protected by AWS WAF with a JavaScript challenge. "
+"Symptom: HTTP 202 with empty body and ``x-amzn-waf-action: challenge`` "
+"header (a token-granting challenge that requires executing the "
+"CAPTCHA/challenge JS bundle). Neither ``curl_cffi`` TLS impersonation nor"
+" User-Agent changes bypass this — a real browser or the official AWS WAF "
+"challenge-solver SDK is required. Sites stay ``disabled: true`` until a "
+"solver is integrated. Example: Dreamwidth."
+msgstr ""
+"``aws_waf_js_challenge``（*文件型；與 ``disabled: true`` 成對*）— 該網站"
+"由 AWS WAF 提供的 JavaScript 挑戰保護。症狀：HTTP 202、body 為空、含 "
+"``x-amzn-waf-action: challenge`` 標頭（一種需要執行 CAPTCHA / 挑戰 JS 包"
+"才能取得 token 的挑戰）。``curl_cffi`` TLS 模擬與 User-Agent 變更皆無法"
+"繞過 — 需要真正瀏覽器或官方 AWS WAF challenge-solver SDK。在解算器整合前"
+"網站維持 ``disabled: true``。範例：Dreamwidth。"
+
+#: ../../source/development.rst:164 83a16ed9b5cc476e81a5a5ce2c19bb0f
+msgid ""
+"``ddos_guard_challenge`` *(documentation-only; pair with ``disabled: "
+"true``)* — DDoS-Guard (ddos-guard.net) anti-bot page. Symptom: HTTP 403 "
+"with ``server: ddos-guard`` header; body contains \"DDoS-Guard\". DDoS-"
+"Guard fingerprints different UAs per source IP, so a single User-Agent "
+"override does not work across environments; a JS-capable bypass or DDoS-"
+"Guard-aware solver is required. Sites stay ``disabled: true`` until a "
+"solver is integrated. Example: ForumHouse."
+msgstr ""
+"``ddos_guard_challenge``（*文件型；與 ``disabled: true`` 成對*）— "
+"DDoS-Guard（ddos-guard.net）反爬頁面。症狀：HTTP 403，含 ``server: "
+"ddos-guard`` 標頭；body 含「DDoS-Guard」。DDoS-Guard 會依來源 IP 對不同 UA "
+"做指紋識別，因此單純改寫 User-Agent 在不同環境間無法生效；需要可執行 JS 的"
+"繞過方案或對 DDoS-Guard 有感的解算器。在解算器整合前網站維持 ``disabled: "
+"true``。範例：ForumHouse。"
+
+#: ../../source/development.rst:165 f433117f19c3447c84b68e49239b5e74
+msgid ""
+"``js_challenge`` *(documentation-only; pair with ``disabled: true``)* — "
+"**fallback** for JavaScript-challenge systems whose provider cannot be "
+"identified (custom in-house challenge pages that are not Cloudflare, AWS "
+"WAF, or any other recognized vendor). Prefer a provider-specific tag "
+"whenever the provider can be pinned down from response headers or body "
+"signatures."
+msgstr ""
+"``js_challenge``（*文件型；與 ``disabled: true`` 成對*）— 用於無法辨識"
+"供應商的 JavaScript 挑戰系統之**備用**標籤（自製的內部挑戰頁，非 Cloudflare、"
+"AWS WAF 或任何其他已知供應商）。只要能從回應標頭或 body 特徵鎖定供應商，"
+"請優先使用對應的供應商專用標籤。"
+
+#: ../../source/development.rst:166 129adc6e0ea24d4aa8ca1a052173f3bc
+msgid ""
+"``custom_bot_protection`` *(documentation-only; pair with ``disabled: "
+"true``)* — **fallback** for non-JS-challenge bot protection served by a "
+"custom/in-house system (not Cloudflare, not AWS WAF, not DDoS-Guard). "
+"Typical symptom: HTTP 403 from the site's own origin server (``server: "
+"nginx``, AWS ELB, etc.) with a branded block page, returned regardless of"
+" TLS fingerprint or residential IP. Not generically bypassable; "
+"investigate per site (cookies, session, proxy geography). Examples: "
+"Hackerearth (\"HackerEarth Guardian\"), FreelanceJob (nginx-level block)."
+msgstr ""
+"``custom_bot_protection``（*文件型；與 ``disabled: true`` 成對*）— 用於"
+"由自製 / 內部系統提供的非 JS 挑戰式反爬防護之**備用**標籤（非 Cloudflare、"
+"非 AWS WAF、非 DDoS-Guard）。典型症狀：來自網站自有來源伺服器（``server: "
+"nginx``、AWS ELB 等）的 HTTP 403 與品牌化阻擋頁，無論 TLS 指紋或住宅 IP 都"
+"一樣會擋。無通用繞過方式；請逐站調查（cookie、Session、proxy 地理）。"
+"範例：Hackerearth（「HackerEarth Guardian」）、FreelanceJob（nginx 層級封鎖）。"
+
+#: ../../source/development.rst:168 165eabadcedb40588be4c666e721977f
+msgid ""
+"**Rule: prefer provider-specific protection tags.** When a site is "
+"blocked by an identifiable anti-bot vendor, always record the vendor in "
+"the tag (``cf_js_challenge``, ``cf_firewall``, ``aws_waf_js_challenge``, "
+"``ddos_guard_challenge``, and future additions such as "
+"``sucuri_challenge``, ``incapsula_challenge``). The generic "
+"``js_challenge`` and ``custom_bot_protection`` tags are reserved for "
+"custom/unknown systems. Rationale: bypass solvers are inherently "
+"provider-specific (a Cloudflare Turnstile solver does not help with AWS "
+"WAF); recording the provider in advance lets us fan out fixes the moment "
+"a per-provider solver is added, without re-auditing every disabled site. "
+"The same principle applies to other protection categories when the "
+"provider is identifiable."
+msgstr ""
+"**原則：優先使用供應商專用防護標籤。** 當網站由可辨識的反爬供應商封鎖時，"
+"請務必將供應商記錄在標籤中（``cf_js_challenge``、``cf_firewall``、"
+"``aws_waf_js_challenge``、``ddos_guard_challenge``，以及未來可能新增的 "
+"``sucuri_challenge``、``incapsula_challenge``）。通用的 ``js_challenge`` 與 "
+"``custom_bot_protection`` 標籤保留給自製 / 未知系統使用。理由：繞過解算器"
+"本質上是供應商專用的（Cloudflare Turnstile 解算器無法用於 AWS WAF）；事先"
+"記錄供應商，可讓我們在新增該供應商解算器時，立刻一次擴散修復至所有相關"
+"網站，無需重新稽核每個停用網站。其他防護類別在供應商可辨識時亦適用同原則。"
+
+#: ../../source/development.rst:170 dca990ae13a1419383e6fd31588a231d
+msgid "Example:"
+msgstr "範例："
+
+#: ../../source/development.rst:183 7906c37ce63141c1a0688fafe5466a19
+msgid "``urlProbe`` (optional profile probe URL)"
+msgstr "``urlProbe``（選用的個人頁面探測 URL）"
+
+#: ../../source/development.rst:185 66de8d273f134ce39c31dd1ee1cef6cc
+msgid ""
+"By default Maigret performs the HTTP request to the same URL as ``url`` "
+"(the public profile link pattern)."
+msgstr ""
+"預設情況下，Maigret 會對與 ``url``（公開個人頁面連結樣板）相同的 URL 發送 "
+"HTTP 請求。"
+
+#: ../../source/development.rst:187 0d97fce7c00c4d6c984e6f9cdb5f53f1
+msgid ""
+"If you set ``urlProbe`` in ``data.json``, Maigret **fetches** that URL "
+"for the presence check (API, GraphQL, JSON endpoint, etc.), while "
+"**reports and ``url_user``** still use ``url`` — the human-readable "
+"profile page users should open."
+msgstr ""
+"若您在 ``data.json`` 中設定 ``urlProbe``，Maigret 會**抓取**該 URL 來執行"
+"存在性檢查（API、GraphQL、JSON 端點等），而**報告與 ``url_user``** 仍使用 "
+"``url`` — 給使用者開啟的人類可讀個人頁面。"
+
+#: ../../source/development.rst:189 b51aa429091344479b92a0bfebd345b9
+#, python-brace-format
+msgid ""
+"Placeholders: ``{username}``, ``{urlMain}``, ``{urlSubpath}`` (same as "
+"for ``url``). Example: GitHub uses ``url`` "
+"``https://github.com/{username}`` and ``urlProbe`` "
+"``https://api.github.com/users/{username}``; Picsart uses the web profile"
+" ``https://picsart.com/u/{username}`` and probes "
+"``https://api.picsart.com/users/show/{username}.json``."
+msgstr ""
+"佔位符：``{username}``、``{urlMain}``、``{urlSubpath}``（與 ``url`` 相同）。"
+"範例：GitHub 的 ``url`` 為 ``https://github.com/{username}``，``urlProbe`` "
+"為 ``https://api.github.com/users/{username}``；Picsart 的網頁個人頁面是 "
+"``https://picsart.com/u/{username}``，探測 URL 是 "
+"``https://api.picsart.com/users/show/{username}.json``。"
+
+#: ../../source/development.rst:191 72c1fb8c13e84588833529d00ee8c3a0
+msgid ""
+"Implementation: ``make_site_result`` in `checking.py "
+"<https://github.com/soxoj/maigret/blob/main/maigret/checking.py>`__."
+msgstr ""
+"實作：`checking.py <https://github.com/soxoj/maigret/blob/main/maigret/checking.py>`__"
+" 中的 ``make_site_result``。"
+
+#: ../../source/development.rst:194 aa51762c23604fcd92dc01f2594fbe4f
+msgid "Site check fixes using LLM"
+msgstr "以 LLM 修正網站檢查"
+
+#: ../../source/development.rst:197 1f9e4904646442a1a4286b355e611b5b
+msgid ""
+"The ``LLM/`` directory at the root of the repository contains detailed "
+"instructions for editing site checks (in Markdown format): checklist, "
+"full guide to ``checkType`` / ``data.json`` / ``urlProbe``, handling "
+"false positives, searching for public JSON APIs, and the proposal log for"
+" ``socid_extractor``."
+msgstr ""
+"倉庫根目錄下的 ``LLM/`` 資料夾包含修改網站檢查的詳細說明（Markdown 格式）："
+"檢查清單、``checkType`` / ``data.json`` / ``urlProbe`` 完整指南、處理誤判、"
+"尋找公開 JSON API，以及 ``socid_extractor`` 的提案紀錄。"
+
+#: ../../source/development.rst:199 b023dd18170d4bffa9192aab660dc5b4
+msgid "Main files:"
+msgstr "主要檔案："
+
+#: ../../source/development.rst:201 9558bd0419c94f7993cf9b91c9b4946f
+msgid ""
+"`site-checks-playbook.md <https://github.com/soxoj/maigret/blob/main/LLM"
+"/site-checks-playbook.md>`_ — short checklist"
+msgstr ""
+"`site-checks-playbook.md <https://github.com/soxoj/maigret/blob/main/LLM/site-checks-playbook.md>`_"
+" — 簡短檢查清單"
+
+#: ../../source/development.rst:202 33654f3e93d04edc811ea82078a3a828
+msgid ""
+"`site-checks-guide.md <https://github.com/soxoj/maigret/blob/main/LLM"
+"/site-checks-guide.md>`_ — detailed guide"
+msgstr ""
+"`site-checks-guide.md <https://github.com/soxoj/maigret/blob/main/LLM/site-checks-guide.md>`_"
+" — 詳細指南"
+
+#: ../../source/development.rst:203 80bef4864504421795623bfa48d00988
+msgid ""
+"`socid_extractor_improvements.log "
+"<https://github.com/soxoj/maigret/blob/main/LLM/socid_extractor_improvements.log>`_"
+" — template and entries for identity extractor improvements"
+msgstr ""
+"`socid_extractor_improvements.log "
+"<https://github.com/soxoj/maigret/blob/main/LLM/socid_extractor_improvements.log>`_"
+" — 身份擷取器改進的範本與紀錄"
+
+#: ../../source/development.rst:205 9749d5af07914a24b71cb09da3da9eb9
+msgid ""
+"These files should be kept up-to-date whenever changes are made to the "
+"check logic in the code or in ``data.json``."
+msgstr ""
+"每當程式碼或 ``data.json`` 中的檢查邏輯有所變動，請同步更新這些檔案。"
+
+#: ../../source/development.rst:210 834e808c149b47edab98d52fd9132ab1
+msgid "Activation mechanism"
+msgstr "啟動機制（Activation mechanism）"
+
+#: ../../source/development.rst:212 f10878807da44c498a0c0adfefb5f96f
+msgid ""
+"The activation mechanism helps make requests to sites requiring "
+"additional authentication like cookies, JWT tokens, or custom headers."
+msgstr ""
+"啟動機制可協助對需要額外身份驗證（如 cookies、JWT token、自訂標頭）的網站"
+"發出請求。"
+
+#: ../../source/development.rst:214 4eb84c74246142d6913cc858256ac9bc
+msgid "Let's study the Vimeo site check record from the Maigret database:"
+msgstr "讓我們研究 Maigret 資料庫中 Vimeo 的網站檢查紀錄："
+
+#: ../../source/development.rst:242 5a1927c81ae24a4d95c259fae50ff7bc
+msgid "The activation method is:"
+msgstr "啟動方法如下："
+
+#: ../../source/development.rst:256 707588c04c8a4ccd81359e84cf265a36
+msgid "Here's how the activation process works when a JWT token becomes invalid:"
+msgstr "JWT token 失效時，啟動程序的運作方式如下："
+
+#: ../../source/development.rst:258 c955d6c603b44140bec8243bddbdbd2b
+msgid ""
+"The site check makes an HTTP request to ``urlProbe`` with the invalid "
+"token"
+msgstr ""
+"網站檢查以失效的 token 對 ``urlProbe`` 發出 HTTP 請求。"
+
+#: ../../source/development.rst:259 2e29fdab49194a0cb587cd3d9615a1cb
+msgid ""
+"The response contains an error message specified in the "
+"``activation``/``marks`` field"
+msgstr ""
+"回應中含有 ``activation``/``marks`` 欄位指定的錯誤訊息。"
+
+#: ../../source/development.rst:260 1a8af31c0b1c40db9860adf8e8b3e4d6
+msgid ""
+"When this error is detected, the ``vimeo`` activation function is "
+"triggered"
+msgstr ""
+"偵測到此錯誤時，會觸發 ``vimeo`` 啟動函式。"
+
+#: ../../source/development.rst:261 a5cb6344364a43858ac8fe7d3a548064
+msgid ""
+"The activation function obtains a new JWT token and updates it in the "
+"site check record"
+msgstr ""
+"啟動函式取得新的 JWT token，並更新到網站檢查紀錄中。"
+
+#: ../../source/development.rst:262 4f5a0ebe006842fb8ab247b9d12827d2
+msgid ""
+"On the next site check (either through retry or a new Maigret run), the "
+"valid token is used and the check succeeds"
+msgstr ""
+"下一次網站檢查（重試或新一次 Maigret 執行）會使用有效 token，檢查成功。"
+
+#: ../../source/development.rst:264 6c85abb39fc748689852d850e36e3dee
+msgid ""
+"Examples of activation mechanism implementation are available in "
+"`activation.py "
+"<https://github.com/soxoj/maigret/blob/main/maigret/activation.py>`_ "
+"file."
+msgstr ""
+"啟動機制的實作範例請見 `activation.py "
+"<https://github.com/soxoj/maigret/blob/main/maigret/activation.py>`_ 檔案。"
+
+#: ../../source/development.rst:267 e116fc66a50f4831ae85ed7cffe90659
+msgid "How to publish new version of Maigret"
+msgstr "如何發佈新版 Maigret"
+
+#: ../../source/development.rst:269 e5276efec99940df85ff47a76984402c
+msgid "**Collaborats rights are requires, write Soxoj to get them**."
+msgstr "**需要 collaborator 權限，請聯絡 Soxoj 取得。**"
+
+#: ../../source/development.rst:271 3911bc1be5264d61b1826d0e139f4328
+msgid ""
+"For new version publishing you must create a new branch in repository "
+"with a bumped version number and actual changelog first. After it you "
+"must create a release, and GitHub action automatically create a new PyPi "
+"package."
+msgstr ""
+"發佈新版時，必須先在倉庫中建立一個包含新版本號與最新 changelog 的新分支。"
+"之後再建立 release，GitHub Action 會自動產生新的 PyPi 套件。"
+
+#: ../../source/development.rst:276 05b51eee26804e798f8cddb7acf7a3f5
+msgid ""
+"New branch example: "
+"https://github.com/soxoj/maigret/commit/e520418f6a25d7edacde2d73b41a8ae7c80ddf39"
+msgstr ""
+"新分支範例：https://github.com/soxoj/maigret/commit/e520418f6a25d7edacde2d73b41a8ae7c80ddf39"
+
+#: ../../source/development.rst:277 20b8eda581f34e86aac7ddb27352c625
+msgid "Release example: https://github.com/soxoj/maigret/releases/tag/v0.4.1"
+msgstr "Release 範例：https://github.com/soxoj/maigret/releases/tag/v0.4.1"
+
+#: ../../source/development.rst:279 bc37a1d9ea2e4d119439cb76d8b406f5
+msgid ""
+"1. Make a new branch locally with a new version name. Check the current "
+"version number here: https://pypi.org/project/maigret/. **Increase only "
+"patch version (third number)** if there are no breaking changes."
+msgstr ""
+"1. 於本機建立一個帶有新版本名稱的分支。可在 https://pypi.org/project/maigret/ "
+"查目前版號。若沒有破壞性變更，**只需提升 patch 版號（第三個數字）**。"
+
+#: ../../source/development.rst:286 7182780a50894e9783bf87ada1518901
+msgid ""
+"2. Update Maigret version in four files manually. **All four must be in "
+"sync** — the previous bump missed ``docs/source/conf.py`` and "
+"``snapcraft.yaml`` and they fell behind by a release."
+msgstr ""
+"2. 手動更新四個檔案中的 Maigret 版本號。**四者必須同步** — 上次發版漏掉 "
+"``docs/source/conf.py`` 與 ``snapcraft.yaml``，導致它們落後一個版本。"
+
+#: ../../source/development.rst:290 f914e35287d24da0892c70a5cf83742c
+msgid ""
+"``pyproject.toml`` — single line ``version = \"X.Y.Z\"`` under "
+"``[tool.poetry]``."
+msgstr ""
+"``pyproject.toml`` — ``[tool.poetry]`` 下的單行 ``version = \"X.Y.Z\"``。"
+
+#: ../../source/development.rst:292 23c41a636cf940fd99ef41bc23d698b3
+msgid "``maigret/__version__.py`` — single line ``__version__ = 'X.Y.Z'``."
+msgstr "``maigret/__version__.py`` — 單行 ``__version__ = 'X.Y.Z'``。"
+
+#: ../../source/development.rst:293 3aefc44aaeda4818a02e09cd3449e7bd
+msgid ""
+"``docs/source/conf.py`` — **two** Sphinx fields. ``release`` is the full "
+"version (``'X.Y.Z'``); ``version`` is the short ``major.minor`` "
+"(``'X.Y'``, **without** the patch number). Update **both**."
+msgstr ""
+"``docs/source/conf.py`` — **兩個** Sphinx 欄位。``release`` 是完整版本"
+"（``'X.Y.Z'``）；``version`` 是簡短的 ``major.minor``（``'X.Y'``，"
+"**不含** patch 號）。請**兩個都更新**。"
+
+#: ../../source/development.rst:296 34b6735e955d4ae0b448b6f6faa560c2
+msgid ""
+"``snapcraft.yaml`` — single line ``version: X.Y.Z`` (no quotes, no ``v`` "
+"prefix)."
+msgstr ""
+"``snapcraft.yaml`` — 單行 ``version: X.Y.Z``（無引號、無 ``v`` 前綴）。"
+
+#: ../../source/development.rst:299 c4380a0f440042c8b18d06f0cf5f3855
+msgid ""
+"After editing, sanity-check with ``grep -rE '0\\.5\\.|0\\.6\\.|<old>'`` "
+"to catch any straggler reference."
+msgstr ""
+"編輯後請以 ``grep -rE '0\\.5\\.|0\\.6\\.|<old>'`` 做合理性檢查，揪出漏網之魚。"
+
+#: ../../source/development.rst:302 54d820a436f44762b98f79489d131b17
+msgid ""
+"Create a new empty text section in the beginning of the file "
+"`CHANGELOG.md` with a current date:"
+msgstr ""
+"於 `CHANGELOG.md` 檔案開頭以當前日期建立一個新的空白文字區段："
+
+#: ../../source/development.rst:308 a2021b27716d47559f73816de5f826a1
+msgid "Get auto-generate release notes:"
+msgstr "取得自動產生的 release notes："
+
+#: ../../source/development.rst:310 a67ab866a79244fc8155819658fa084d
+msgid "Open https://github.com/soxoj/maigret/releases/new"
+msgstr "開啟 https://github.com/soxoj/maigret/releases/new"
+
+#: ../../source/development.rst:311 ef66044399b7471da071356e5a7e91c7
+msgid "Click `Choose a tag`, enter `v0.4.0` (your version)"
+msgstr "點擊 `Choose a tag`，輸入 `v0.4.0`（您的版本號）"
+
+#: ../../source/development.rst:312 ../../source/development.rst:336
+#: 45fb9ce228674db79d879748158ee76c 83ae9b6a64d042398121359eb23aba34
+msgid "Click `Create new tag`"
+msgstr "點擊 `Create new tag`"
+
+#: ../../source/development.rst:313 ../../source/development.rst:337
+#: 51836f4999d44f71a2761ca55a8eb2b2 707fe7c3edcc42df82f96c95ecad8074
+msgid "Press `+ Auto-generate release notes`"
+msgstr "按下 `+ Auto-generate release notes`"
+
+#: ../../source/development.rst:314 bb96f188b7d04b4ba7854aa23a526fcd
+msgid "Copy all the text from description text field below"
+msgstr "複製下方描述文字欄位中的全部文字"
+
+#: ../../source/development.rst:315 72ab309aea8c47e9911fb5bee2b992c8
+msgid "Paste it to empty text section in `CHANGELOG.txt`"
+msgstr "貼到 `CHANGELOG.txt` 的空白區段"
+
+#: ../../source/development.rst:316 6cedd51a45d4446c91c138c5ad46122f
+msgid ""
+"Remove redundant lines `## What's Changed` and `## New Contributors` "
+"section if it exists"
+msgstr ""
+"如有 `## What's Changed` 與 `## New Contributors` 區段，請刪除多餘的行。"
+
+#: ../../source/development.rst:317 ccad4514bb2f45328fdf3275c4dbf7cb
+msgid "*Close the new release page*"
+msgstr "*關閉新建 release 的頁面*"
+
+#: ../../source/development.rst:319 a5fabbed7f75464d86b374fccee9cd91
+msgid "Commit all the changes, push, make pull request"
+msgstr "Commit 所有變更、push、建立 pull request。"
+
+#: ../../source/development.rst:328 ace4bca9f2ee40c7b4083384001ec313
+msgid "Merge pull request"
+msgstr "合併 pull request"
+
+#: ../../source/development.rst:330 b5a39628431d4137af34020abd316798
+msgid "Create new release"
+msgstr "建立新的 release"
+
+#: ../../source/development.rst:332 a4b25db34986480c8d820c14d6839933
+msgid "Open https://github.com/soxoj/maigret/releases/new again"
+msgstr "再次開啟 https://github.com/soxoj/maigret/releases/new"
+
+#: ../../source/development.rst:333 46f111e419734752bc4f95ad5a80e798
+msgid "Click `Choose a tag`"
+msgstr "點擊 `Choose a tag`"
+
+#: ../../source/development.rst:334 5ff517e734804fbfada0f588bc33b5da
+msgid "Enter actual version in format `v0.4.0`"
+msgstr "依 `v0.4.0` 格式輸入實際版本號"
+
+#: ../../source/development.rst:335 188b9b65353f44ff8cd2b24b1db47835
+msgid "Also enter actual version in the field `Release title`"
+msgstr "在 `Release title` 欄位也輸入實際版本號"
+
+#: ../../source/development.rst:338 10c0b999ad314b54bd60317386df3c5c
+msgid "**Press \"Publish release\" button**"
+msgstr "**按下「Publish release」按鈕**"
+
+#: ../../source/development.rst:340 0649c762f8c9404b968754b336a1c226
+msgid ""
+"That's all, now you can simply wait push to PyPi. You can monitor it in "
+"Action page: https://github.com/soxoj/maigret/actions/workflows/python-"
+"publish.yml"
+msgstr ""
+"以上即完成，接下來只需等待自動 push 至 PyPi。可至 Action 頁面監看："
+"https://github.com/soxoj/maigret/actions/workflows/python-publish.yml"
+
+#: ../../source/development.rst:343 a2213ee9914944029a27ca1001b4254e
+msgid "Documentation updates"
+msgstr "文件更新"
+
+#: ../../source/development.rst:345 056b69d3a8164a21a2db4f2d5620b141
+msgid ""
+"Documentations is auto-generated and auto-deployed from the ``docs`` "
+"directory."
+msgstr ""
+"文件由 ``docs`` 目錄自動生成並自動部署。"
+
+#: ../../source/development.rst:347 210069ca814e4a5bb4fe0c229a915a4b
+msgid "To manually update documentation:"
+msgstr "若要手動更新文件："
+
+#: ../../source/development.rst:349 360f83001dba473aa0761fa16238d1cd
+msgid "Change something in the ``.rst`` files in the ``docs/source`` directory."
+msgstr "於 ``docs/source`` 目錄中修改 ``.rst`` 檔案。"
+
+#: ../../source/development.rst:350 03523bb85b924d8d85123a09fd527e9a
+msgid "Install ``python -m pip install -e .`` in the docs directory."
+msgstr "於 docs 目錄執行 ``python -m pip install -e .``。"
+
+#: ../../source/development.rst:351 f21b196a0e77429d96c98577d6d52137
+msgid "Run ``make singlehtml`` in the terminal in the docs directory."
+msgstr "於 docs 目錄的終端機執行 ``make singlehtml``。"
+
+#: ../../source/development.rst:352 1cbed9705f4645e9820b9a48c30a4919
+msgid "Open ``build/singlehtml/index.html`` in your browser to see the result."
+msgstr "在瀏覽器中開啟 ``build/singlehtml/index.html`` 檢視成果。"
+
+#: ../../source/development.rst:353 15c530c084154019a0b0b9c936ca03b9
+msgid ""
+"If you edited any English ``.rst`` text (not just code blocks), refresh "
+"the per-language translation catalogs — see *Translations* below. "
+"Skipping this step lets the non-English builds silently fall back to "
+"English on the changed strings."
+msgstr ""
+"若您編輯了任何英文 ``.rst`` 文字（不僅是程式碼區塊），請更新各語系翻譯目錄"
+" — 請見下文 *Translations*。若跳過此步驟，非英文版本會在變更的字串上"
+"靜默退回英文。"
+
+#: ../../source/development.rst:357 8e252e5d737c4bf09f4ecd06b854cff4
+msgid "If everything is ok, commit and push your changes to GitHub."
+msgstr "確認一切沒問題後，commit 並 push 變更到 GitHub。"
+
+#: ../../source/development.rst:360 6b891c86119e4d82b19b28b3719690c9
+msgid "Translations"
+msgstr "翻譯"
+
+#: ../../source/development.rst:362 0bf981f48a7d426cbac12258ea04585a
+msgid ""
+"The docs are translated via Sphinx's standard gettext workflow. English "
+"``.rst`` files are the source of truth; translations live as ``.po`` "
+"catalogs under ``docs/source/locale/<lang>/LC_MESSAGES/`` (currently only"
+" ``zh_CN``)."
+msgstr ""
+"文件透過 Sphinx 標準 gettext 工作流程進行翻譯。英文 ``.rst`` 檔為唯一事實"
+"來源；翻譯以 ``.po`` 目錄存放於 ``docs/source/locale/<lang>/LC_MESSAGES/``"
+"（目前僅有 ``zh_CN``）。"
+
+#: ../../source/development.rst:366 28ec66886aff4bbf8d364c6a188f05dc
+msgid ""
+"After editing any English ``.rst`` file, refresh the catalogs so existing"
+" translations stay aligned with the new strings:"
+msgstr ""
+"每次編輯英文 ``.rst`` 後請更新翻譯目錄，使既有翻譯與新字串保持對齊："
+
+#: ../../source/development.rst:374 87b4df00dbea45e9a0d9c6cbacf25c01
+msgid ""
+"This regenerates the ``.pot`` files via ``sphinx-build -b gettext`` and "
+"runs ``sphinx-intl update`` to merge them into the per-language ``.po`` "
+"files. New English strings appear with an empty ``msgstr \"\"``; changed "
+"strings get a ``#, fuzzy`` marker that translators should review and re-"
+"translate."
+msgstr ""
+"這會以 ``sphinx-build -b gettext`` 重新生成 ``.pot`` 檔，並執行 "
+"``sphinx-intl update`` 將其合併進各語系 ``.po`` 檔。新出現的英文字串會以"
+"空白 ``msgstr \"\"`` 出現；變動的字串會帶 ``#, fuzzy`` 標記，譯者應檢視"
+"並重新翻譯。"
+
+#: ../../source/development.rst:379 badd4181d9b042f4ab2bb7ed5aca5b19
+msgid "Preview a translated build locally:"
+msgstr "在本機預覽翻譯版本："
+
+#: ../../source/development.rst:387 08fae255e45d4e13bdfaa5989f31d2d8
+msgid "CJK escape-spaces gotcha"
+msgstr "CJK escape-space 注意事項"
+
+#: ../../source/development.rst:389 5f54c12e9191437ab4886bce6f8f4483
+msgid ""
+"reStructuredText inline markup (bold, inline code, hyperlinks) requires "
+"whitespace or punctuation on both sides to close. In English this is "
+"free: a space or full stop always follows. In Chinese / Japanese / Korean"
+" translations the next character is often a CJK letter with no separator,"
+" and docutils then emits warnings like::"
+msgstr ""
+"reStructuredText 行內標記（粗體、行內程式碼、超連結）需要在兩側有空白或"
+"標點才能正確閉合。在英文中這自然成立：後面總會接空白或句號。但在中 / 日 / 韓"
+"翻譯中，後續往往直接接 CJK 字元而無分隔符，docutils 會因此發出類似這樣的"
+"警告::"
+
+#: ../../source/development.rst:398 99ad04d4acc54b91a3e15ed6828f7a05
+msgid ""
+"The fix is an explicit RST escape-space — a backslash followed by a space"
+" — between the closing marker and the next CJK character. In the rendered"
+" ``.rst`` this is written as ``\\<space>``; inside a ``.po`` ``msgstr`` "
+"it must be written as ``\\\\<space>`` because the ``.po`` parser eats one"
+" backslash level."
+msgstr ""
+"解法是在閉合標記與下一個 CJK 字元之間，明確加入 RST 的 escape-space — "
+"反斜線加空白。在原始的 ``.rst`` 中寫成 ``\\<space>``；在 ``.po`` 的 "
+"``msgstr`` 內則必須寫成 ``\\\\<space>``，因為 ``.po`` 解析器會吃掉一層反斜線。"
+
+#: ../../source/development.rst:414 7c80c2cc93074f199fc9aecd4e206967
+msgid ""
+"The same rule applies after inline code before a CJK character, and after"
+" a hyperlink before a CJK opening bracket — always insert "
+"``\\\\<space>``. After editing any ``.po`` file, run ``make html-zh_CN``;"
+" these warnings only surface at build time."
+msgstr ""
+"行內程式碼接 CJK 字元、超連結接 CJK 開括號的情況也適用同樣規則 — 一律插入 "
+"``\\\\<space>``。編輯完任何 ``.po`` 後，請執行 ``make html-zh_CN``；這些"
+"警告只在 build time 才會浮現。"
+
+#: ../../source/development.rst:419 28a9226091b84d82b4241f0dfebff404
+msgid ""
+"To add a new language, run ``make intl-update LANG=<code>`` (e.g. ``ja``,"
+" ``de``, ``pt_BR``) — this scaffolds an empty catalog. Read the Docs "
+"publishes each language as a separate project linked under the parent "
+"(see the `Localization guide "
+"<https://docs.readthedocs.com/platform/stable/localization.html>`_); a "
+"maintainer needs to create the translation project once in the RTD admin "
+"UI, set its language, and mark it as a translation of the main "
+"``maigret`` project to enable the language switcher."
+msgstr ""
+"若要新增語系，請執行 ``make intl-update LANG=<code>``（例如 ``ja``、"
+"``de``、``pt_BR``） — 這會建立空白目錄骨架。Read the Docs 會將每個語系"
+"以獨立專案發佈並掛在母專案下（請見`本地化指南 "
+"<https://docs.readthedocs.com/platform/stable/localization.html>`_）；維護者"
+"需在 RTD 後台手動建立翻譯專案、設定其語系，並將其標記為主專案 ``maigret`` "
+"的翻譯，以啟用語系切換功能。"
+
+#: ../../source/development.rst:428 81c86ec9895847a5b4c4b1c4fac62d43
+msgid "Roadmap"
+msgstr "路線圖"
+
+#: ../../source/development.rst:431 23c3a3b730d1410b9820f54fd72813e7
+msgid ""
+"This roadmap requires updating to reflect the current project status and "
+"future plans."
+msgstr ""
+"此路線圖需要更新，以反映目前的專案狀態與未來規劃。"

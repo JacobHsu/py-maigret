@@ -1,0 +1,124 @@
+# Traditional Chinese translation of Maigret documentation.
+# Copyright (C) 2025, soxoj
+# This file is distributed under the same license as the Maigret package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Maigret 0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-27 15:55+0800\n"
+"PO-Revision-Date: 2026-06-27 16:00+0800\n"
+"Last-Translator: \n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../source/library-usage.rst:4 c3de65b4012e4055b3b7e01a3c3dd7fe
+msgid "Library usage"
+msgstr "作為函式庫使用"
+
+#: ../../source/library-usage.rst:6 02a4e7bfcd174ded8bad9583416ac852
+msgid ""
+"Maigret's CLI is a thin wrapper around an async Python API. You can embed"
+" Maigret in your own tools, pipelines, and OSINT workflows — no need to "
+"shell out."
+msgstr ""
+"Maigret 的 CLI 是非同步 Python API 上薄薄的一層包裝。您可將 Maigret 嵌入"
+"自己的工具、流水線與 OSINT 工作流程中 — 不需透過呼叫 shell。"
+
+#: ../../source/library-usage.rst:8 18b1735fd0bc43c6a9fb7685ab88d538
+msgid ""
+"This page covers the common patterns. For the full argument list of the "
+"underlying function, see ``maigret.checking.maigret`` in the source."
+msgstr ""
+"本頁涵蓋常見用法。底層函式的完整參數清單請見原始碼中的 "
+"``maigret.checking.maigret``。"
+
+#: ../../source/library-usage.rst:11 8a26b7d35c004a4f8c16a83d01ab1b8b
+msgid "Installation"
+msgstr "安裝"
+
+#: ../../source/library-usage.rst:18 36c2cf26288c421abe2d9727f230ac68
+msgid "Minimal example"
+msgstr "最小範例"
+
+#: ../../source/library-usage.rst:20 38ebe8bc3678422dbcc51c97664feb61
+msgid "A working end-to-end search against the top 500 sites:"
+msgstr "對前 500 名網站完成一次端對端搜尋的可運作範例："
+
+#: ../../source/library-usage.rst:52 107c4c23dfdf4eb5b9ffaabe33f5971f
+msgid "Key points:"
+msgstr "關鍵重點："
+
+#: ../../source/library-usage.rst:54 6b7f372fbef04a238dedb0bb4b2ca63c
+msgid ""
+"``maigret_search`` is an ``async`` function — wrap it with "
+"``asyncio.run(...)`` or ``await`` it from inside your own event loop."
+msgstr ""
+"``maigret_search`` 是 ``async`` 函式 — 請以 ``asyncio.run(...)`` 包裝，"
+"或在您自己的事件迴圈中以 ``await`` 呼叫。"
+
+#: ../../source/library-usage.rst:55 18f615bb4eb1420c99cd300a6dcbe087
+msgid ""
+"``is_parsing_enabled=True`` turns on ``socid_extractor`` so "
+"``result[\"ids_data\"]`` is populated with profile fields (bio, linked "
+"accounts, uids, etc.)."
+msgstr ""
+"``is_parsing_enabled=True`` 會啟用 ``socid_extractor``，使 "
+"``result[\"ids_data\"]`` 帶入個人頁面欄位（簡介、關聯帳號、uid 等）。"
+
+#: ../../source/library-usage.rst:56 38e9c4eced25467094e95cf00d792315
+msgid ""
+"Each entry in the returned dict has a ``\"status\"`` object with "
+"``is_found()``, plus ``url_user``, ``http_status``, ``rank``, "
+"``ids_data``, and more."
+msgstr ""
+"回傳 dict 中的每個項目都帶有 ``\"status\"`` 物件（含 ``is_found()``）以及 "
+"``url_user``、``http_status``、``rank``、``ids_data`` 等。"
+
+#: ../../source/library-usage.rst:59 2f59a447485341a2b7dc1ebda492fae5
+msgid "Filtering sites"
+msgstr "篩選網站"
+
+#: ../../source/library-usage.rst:61 a8d177d7d9f24e0e8dd6e70bc74fc402
+msgid "``ranked_sites_dict`` accepts the same filters as the CLI:"
+msgstr "``ranked_sites_dict`` 接受與 CLI 相同的篩選方式："
+
+#: ../../source/library-usage.rst:78 e7142b479201422ca5b4e68f7ffd0c9f
+msgid "Running inside an existing event loop"
+msgstr "在既有事件迴圈中執行"
+
+#: ../../source/library-usage.rst:80 ef57bb171c2841489b2e58cd9a8ec2bc
+msgid ""
+"If your application already runs an asyncio loop (FastAPI, aiohttp "
+"server, a Discord bot, etc.), ``await`` ``maigret_search`` directly "
+"instead of calling ``asyncio.run``:"
+msgstr ""
+"若您的應用程式已有 asyncio 事件迴圈（FastAPI、aiohttp server、Discord 機器人"
+"等），請直接 ``await`` ``maigret_search`` 而非呼叫 ``asyncio.run``："
+
+#: ../../source/library-usage.rst:98 30d8318c1a7d4a5095a9758feffaf3e0
+msgid "Routing through a proxy"
+msgstr "經由代理路由"
+
+#: ../../source/library-usage.rst:100 b5354ebcf8e64c078f278c3bcb2f779a
+msgid ""
+"The same proxy / Tor / I2P flags the CLI exposes are plain keyword "
+"arguments:"
+msgstr ""
+"CLI 上提供的 proxy / Tor / I2P 旗標，在函式呼叫中皆為一般的關鍵字參數："
+
+#: ../../source/library-usage.rst:115 1ada37d584ae44c0bb63d696b1df269e
+msgid "Full function signature"
+msgstr "完整函式簽章"
+
+#: ../../source/library-usage.rst:139 a01e3df559b74cc29fea9e064476f7e5
+msgid ""
+"See :doc:`command-line-options` for a description of each option — the "
+"semantics match the CLI flags one-to-one."
+msgstr ""
+"各選項說明請見 :doc:`command-line-options` — 語意與 CLI 旗標一對一對應。"

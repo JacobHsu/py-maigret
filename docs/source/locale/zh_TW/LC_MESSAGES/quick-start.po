@@ -1,0 +1,48 @@
+# Traditional Chinese translation of Maigret documentation.
+# Copyright (C) 2025, soxoj
+# This file is distributed under the same license as the Maigret package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Maigret 0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-27 15:55+0800\n"
+"PO-Revision-Date: 2026-06-27 16:00+0800\n"
+"Last-Translator: \n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../source/quick-start.rst:4 a6c910db57b64136839f76414c03c5fc
+msgid "Quick start"
+msgstr "快速開始"
+
+#: ../../source/quick-start.rst:6 7a8f88ccdaaa4ff399fb1c7c9e922136
+msgid ""
+"After :doc:`installing Maigret <installation>`, you can begin searching "
+"by providing one or more usernames to look up:"
+msgstr ""
+"完成 :doc:`Maigret 安裝 <installation>` 後，只要提供一個或多個欲查詢的使用者"
+"名稱即可開始搜尋："
+
+#: ../../source/quick-start.rst:8 c21bc6c66e1d431087f24c615fef8bd5
+msgid "``maigret username1 username2 ...``"
+msgstr "``maigret username1 username2 ...``"
+
+#: ../../source/quick-start.rst:10 8d34c87e38464f44830b64ab3fe9b744
+msgid ""
+"Maigret will search for accounts with the specified usernames across a "
+"vast number of websites. It will provide you with a list of URLs to any "
+"discovered accounts, along with relevant information extracted from those"
+" profiles."
+msgstr ""
+"Maigret 會在大量網站上搜尋使用該使用者名稱的帳號，並提供一份所有找到的帳號"
+"連結清單，以及從這些個人頁面上擷取出的相關資訊。"
+
+#: ../../source/quick-start.rst:13 36dd4a5d30a247e592e648e23390b509
+msgid "Maigret search results screenshot"
+msgstr "Maigret 搜尋結果截圖"

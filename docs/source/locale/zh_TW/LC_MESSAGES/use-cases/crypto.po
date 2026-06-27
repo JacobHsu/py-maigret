@@ -1,0 +1,503 @@
+# Traditional Chinese translation of Maigret documentation.
+# Copyright (C) 2025, soxoj
+# This file is distributed under the same license as the Maigret package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Maigret 0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-27 15:55+0800\n"
+"PO-Revision-Date: 2026-06-27 16:00+0800\n"
+"Last-Translator: \n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../source/use-cases/crypto.rst:4 42f61f531c1243cbbf526f09fc4f4fb7
+msgid "Cryptocurrency & Web3 Investigations"
+msgstr "加密貨幣與 Web3 調查"
+
+#: ../../source/use-cases/crypto.rst:6 9e3740219f8e4f099e8d1187777b25f1
+msgid ""
+"Blockchain transactions are public, but the people behind wallets are "
+"not. Maigret helps bridge this gap by finding Web3 accounts tied to a "
+"username, revealing the person behind a pseudonymous crypto persona."
+msgstr ""
+"區塊鏈交易是公開的，但錢包背後的人並不是。Maigret 透過尋找與某個使用者名稱"
+"關聯的 Web3 帳號來彌補這個落差，揭露隱身於匿名加密身份背後的真實人物。"
+
+#: ../../source/use-cases/crypto.rst:9 ea1d3c77f01d4703a147b905c1e09412
+msgid "Why it matters"
+msgstr "為何重要"
+
+#: ../../source/use-cases/crypto.rst:11 9711265a8af44e6bbc64ad975c1ac73a
+msgid ""
+"Crypto investigations often start with a wallet address or an ENS name "
+"but hit a wall — the blockchain tells you *what* happened, not *who* did "
+"it. A username, however, is reused across platforms. If someone trades on"
+" OpenSea as ``zachxbt`` and posts on Warpcast as ``zachxbt``, Maigret "
+"connects the dots and builds a full profile."
+msgstr ""
+"加密調查通常從錢包地址或 ENS 名稱開始，但會撞牆 — 區塊鏈告訴你*發生了什麼*，"
+"卻不告訴你*是誰做的*。然而使用者名稱會跨平台重複使用。若某人在 OpenSea 上以 "
+"``zachxbt`` 交易、又在 Warpcast 以 ``zachxbt`` 發文，Maigret 即可串起這些"
+"線索，建立完整檔案。"
+
+#: ../../source/use-cases/crypto.rst:13 f675a113621049808773da9718c5df7c
+msgid "Common scenarios:"
+msgstr "常見情境："
+
+#: ../../source/use-cases/crypto.rst:15 80ea1e7aa3324130840d92ab32e64cd6
+msgid ""
+"**Scam attribution.** A rug-pull promoter uses the same alias on Fragment"
+" (Telegram username marketplace), OpenSea, and a personal blog."
+msgstr ""
+"**詐騙歸因。** 一名 rug-pull 推手在 Fragment（Telegram 使用者名稱市集）、"
+"OpenSea 與個人部落格上使用同一個別名。"
+
+#: ../../source/use-cases/crypto.rst:16 2b80961464f744409278571dc5a170cc
+msgid ""
+"**Sanctions compliance.** Verifying whether a counterparty's online "
+"footprint matches known sanctioned individuals."
+msgstr ""
+"**制裁合規。** 驗證交易對手的線上足跡是否與已知受制裁個人吻合。"
+
+#: ../../source/use-cases/crypto.rst:17 c2636ff89f9e4401b87bfc4425a190a0
+msgid ""
+"**Due diligence.** Before an OTC deal or DAO vote, checking whether the "
+"other party has a consistent online presence or is a freshly created "
+"sockpuppet."
+msgstr ""
+"**盡職調查。** 在 OTC 交易或 DAO 投票前，確認對方是否有一致的線上活動，"
+"還是新建的人頭帳號。"
+
+#: ../../source/use-cases/crypto.rst:18 49437a87a82c4db897d18464721904c2
+msgid ""
+"**Stolen funds tracing.** A stolen NFT appears on OpenSea under a new "
+"account — but the username matches a Warpcast profile with real-world "
+"links."
+msgstr ""
+"**贓款追蹤。** 被竊的 NFT 出現在 OpenSea 的新帳號下 — 但該使用者名稱與某個 "
+"Warpcast 個人頁面相符，且該頁面有現實世界的連結。"
+
+#: ../../source/use-cases/crypto.rst:21 0cfce3a770a7451fb001ca2db2871fcc
+msgid "Supported sites"
+msgstr "支援的網站"
+
+#: ../../source/use-cases/crypto.rst:23 c18c6fbfba30427ba6c168b4e823bf74
+msgid "Maigret currently checks the following crypto and Web3 platforms:"
+msgstr "Maigret 目前可檢查下列加密與 Web3 平台："
+
+#: ../../source/use-cases/crypto.rst:29 8e4d0339c8014f429125241c70a0aa23
+msgid "Site"
+msgstr "網站"
+
+#: ../../source/use-cases/crypto.rst:30 89fef68492e94499b81a760b2016852b
+msgid "What it reveals"
+msgstr "可揭露的內容"
+
+#: ../../source/use-cases/crypto.rst:31 61c3e36786e44ab6a6cdc63ce7c95338
+msgid "Notes"
+msgstr "備註"
+
+#: ../../source/use-cases/crypto.rst:32 faf2852fedd14360ba68b973ee14600b
+msgid "**OpenSea**"
+msgstr "**OpenSea**"
+
+#: ../../source/use-cases/crypto.rst:33 91ee42d40c7945ad8d9811f966ea96ca
+msgid "NFT collections, trading history, profile bio, linked website"
+msgstr "NFT 收藏、交易歷史、個人簡介、關聯網站"
+
+#: ../../source/use-cases/crypto.rst:35 8d8cbd50dab646bbb630a1f76b1fd434
+msgid "**Rarible**"
+msgstr "**Rarible**"
+
+#: ../../source/use-cases/crypto.rst:36 a8f6256e03b04db0b0a9bb217e1c0cf5
+msgid "NFT marketplace profile, collections, listing history"
+msgstr "NFT 市集個人頁面、收藏、上架歷史"
+
+#: ../../source/use-cases/crypto.rst:37 ab38af20f458490e9a06b027b92c732b
+msgid "Complements OpenSea for NFT attribution across marketplaces"
+msgstr "補足 OpenSea，可跨市集追蹤 NFT 歸屬"
+
+#: ../../source/use-cases/crypto.rst:38 34361d1b5d6744cc9218e4d2b5cf0f13
+msgid "**Zora**"
+msgstr "**Zora**"
+
+#: ../../source/use-cases/crypto.rst:39 41d500c80b8e472da0db191c4de27fff
+msgid "Zora Network profile, minted NFTs, creator activity"
+msgstr "Zora Network 個人頁面、已鑄 NFT、創作者活動"
+
+#: ../../source/use-cases/crypto.rst:40 8adabf51c0964109bbae5e57564ba4ba
+msgid "Ethereum L2 creator platform; useful for on-chain art attribution"
+msgstr "以太坊 L2 創作者平台；對鏈上藝術品歸屬很有幫助"
+
+#: ../../source/use-cases/crypto.rst:41 902ff63d10a24c6da6597e37fe23805a
+msgid "**Polymarket**"
+msgstr "**Polymarket**"
+
+#: ../../source/use-cases/crypto.rst:42 1ba85289661f4c15bb8a9ff5b8fc084c
+msgid "Prediction-market profile, positions, public portfolio P&L"
+msgstr "預測市場個人頁面、持倉、公開投組損益"
+
+#: ../../source/use-cases/crypto.rst:43 af5a3fa76e72440d99b5f4f718d92887
+msgid "Useful for political/financial prediction attribution"
+msgstr "對政治/金融預測的歸因相當有用"
+
+#: ../../source/use-cases/crypto.rst:44 10ccec2d609c458e891a8c8ce24dcdba
+msgid "**Warpcast** (Farcaster)"
+msgstr "**Warpcast**（Farcaster）"
+
+#: ../../source/use-cases/crypto.rst:45 626f31810e2847f0a0f263793e50cc8c
+msgid "Decentralized social profile, posts, follower graph, Farcaster ID"
+msgstr "去中心化社群個人頁面、貼文、追蹤者網絡、Farcaster ID"
+
+#: ../../source/use-cases/crypto.rst:46 67380cc709854fa8877c286e4301089f
+msgid ""
+"Every Farcaster ID maps to an Ethereum address via the on-chain ID "
+"registry"
+msgstr ""
+"每個 Farcaster ID 都透過鏈上 ID 註冊表對應到一個以太坊地址"
+
+#: ../../source/use-cases/crypto.rst:47 907a74739f4a4e92934ce8aee9853fd9
+msgid "**Fragment**"
+msgstr "**Fragment**"
+
+#: ../../source/use-cases/crypto.rst:48 00bb958c6cf64b72b505d5288486046f
+msgid "Telegram username ownership, TON wallet address, purchase date and price"
+msgstr "Telegram 使用者名稱所有權、TON 錢包地址、購買日期與價格"
+
+#: ../../source/use-cases/crypto.rst:49 21ce42faa74d467cbf07e57083ecd32c
+msgid "Valuable for linking Telegram identities to TON wallets"
+msgstr "對於將 Telegram 身份連結到 TON 錢包極具價值"
+
+#: ../../source/use-cases/crypto.rst:50 b975ed935529415997220b3ff9db260d
+msgid "**Paragraph**"
+msgstr "**Paragraph**"
+
+#: ../../source/use-cases/crypto.rst:51 0fa8f01c9c27485a8c815f02b0b70273
+msgid "Web3 blog/newsletter, ETH wallet address, linked Twitter handle"
+msgstr "Web3 部落格 / 電子報、ETH 錢包地址、關聯 Twitter 帳號"
+
+#: ../../source/use-cases/crypto.rst:52 10099484ef9c4319aa6f0177ddfc57b3
+msgid "Richest cross-platform data among crypto sites"
+msgstr "在加密類網站中跨平台資料最豐富"
+
+#: ../../source/use-cases/crypto.rst:53 d383ff165a37425d905935b8b01889b2
+msgid "**Tonometerbot**"
+msgstr "**Tonometerbot**"
+
+#: ../../source/use-cases/crypto.rst:54 c3533b11a24343ddbc4498488113382b
+msgid "TON wallet balance, subscriber count, NFT collection, rankings"
+msgstr "TON 錢包餘額、訂閱者數、NFT 收藏、排名"
+
+#: ../../source/use-cases/crypto.rst:55 c0c4c4264fe04c61bfe0c83d28cde49a
+msgid "TON blockchain analytics"
+msgstr "TON 區塊鏈分析"
+
+#: ../../source/use-cases/crypto.rst:56 9d21e4fefcfd42b98d37f980481981f5
+msgid "**Spatial**"
+msgstr "**Spatial**"
+
+#: ../../source/use-cases/crypto.rst:57 58c710fc95ef4154a5aa1ad3be120327
+msgid ""
+"Metaverse profile, linked social accounts (Discord, Twitter, Instagram, "
+"LinkedIn, TikTok)"
+msgstr ""
+"元宇宙個人頁面、關聯社群帳號（Discord、Twitter、Instagram、LinkedIn、TikTok）"
+
+#: ../../source/use-cases/crypto.rst:58 ad0c0eb13c6347c3ae286debb830a202
+msgid "Rich cross-platform links"
+msgstr "豐富的跨平台連結"
+
+#: ../../source/use-cases/crypto.rst:59 3eacebef511f42e9b071d1d82b623cd8
+msgid "**Revolut.me**"
+msgstr "**Revolut.me**"
+
+#: ../../source/use-cases/crypto.rst:60 dadac535f9ed4c47be8ee5fb28c0571b
+msgid ""
+"Payment handle: first/last name, country code, base currency, supported "
+"payment methods"
+msgstr ""
+"付款帳號：姓、名、國家代碼、基礎貨幣、支援的付款方式"
+
+#: ../../source/use-cases/crypto.rst:61 6940e6c5d9a740369fbfae48d9941f3b
+msgid ""
+"Not strictly Web3, but widely used by crypto OTC traders for fiat off-"
+"ramps; the public API returns structured KYC-adjacent data"
+msgstr ""
+"嚴格來說不算 Web3，但加密 OTC 交易者常用作法幣出金；其公開 API 回傳結構化、"
+"近 KYC 等級的資料"
+
+#: ../../source/use-cases/crypto.rst:64 646460b3611f41d49d96d0e818c2593e
+msgid "Real-world example: zachxbt"
+msgstr "實例：zachxbt"
+
+#: ../../source/use-cases/crypto.rst:66 aab03c76dd6e45bfb8b1cf7c552cafa2
+msgid ""
+"`ZachXBT <https://twitter.com/zachxbt>`_ is a well-known on-chain "
+"investigator. Let's see what Maigret can find from just the username "
+"``zachxbt``:"
+msgstr ""
+"`ZachXBT <https://twitter.com/zachxbt>`_ 是知名的鏈上調查者。看看 Maigret "
+"僅憑使用者名稱 ``zachxbt`` 可以找到什麼："
+
+#: ../../source/use-cases/crypto.rst:72 3f5a2535dfdd41a2bc1fa47b06df2b30
+msgid ""
+"Maigret finds 5 accounts and automatically extracts structured data from "
+"each:"
+msgstr ""
+"Maigret 找到 5 個帳號，並自動從每個帳號擷取結構化資料："
+
+#: ../../source/use-cases/crypto.rst:74 e63057c3f9764a65aa24297cb890b64f
+msgid ""
+"**Fragment** — confirms the Telegram username ``@zachxbt`` is claimed, "
+"reveals the TON wallet address (``EQBisZrk...``), purchase price (10 "
+"TON), and date (January 2023)."
+msgstr ""
+"**Fragment** — 確認 Telegram 使用者名稱 ``@zachxbt`` 已被佔用，揭露 TON "
+"錢包地址（``EQBisZrk...``）、購買價格（10 TON）與日期（2023 年 1 月）。"
+
+#: ../../source/use-cases/crypto.rst:76 5a6bf1340ff841f5aeb29a5830e09be5
+msgid ""
+"**Paragraph** — the richest result. Returns the real name used on the "
+"platform (``ZachXBT``), bio (``Scam survivor turned 2D investigator``), "
+"an Ethereum wallet address (``0x23dBf066...``), and a linked Twitter "
+"handle (``zachxbt``). The ``wallet_address`` field is especially valuable"
+" — it directly links the pseudonym to an on-chain identity."
+msgstr ""
+"**Paragraph** — 最豐富的結果。回傳該平台上使用的真實姓名（``ZachXBT``）、"
+"簡介（``Scam survivor turned 2D investigator``）、以太坊錢包地址"
+"（``0x23dBf066...``）以及關聯的 Twitter 帳號（``zachxbt``）。"
+"``wallet_address`` 欄位尤其有價值 — 它直接將化名連結到鏈上身份。"
+
+#: ../../source/use-cases/crypto.rst:78 2b32f337b3b643e8a27f39c7b3731ac5
+msgid ""
+"**Warpcast** — Farcaster profile with a Farcaster ID (``fid: 20931``), "
+"profile image, and social graph (33K followers). Every Farcaster ID is "
+"tied to an Ethereum address via the on-chain ID registry, so this is "
+"another on-chain anchor."
+msgstr ""
+"**Warpcast** — Farcaster 個人頁面，含 Farcaster ID（``fid: 20931``）、頭像"
+"與社群網絡（33K 追蹤者）。每個 Farcaster ID 都透過鏈上 ID 註冊表綁定一個"
+"以太坊地址，因此這是另一個鏈上錨點。"
+
+#: ../../source/use-cases/crypto.rst:80 8a5ea87cbd2c49e586fe54ab9d10f667
+msgid ""
+"**OpenSea** — NFT marketplace profile with bio (``On-chain sleuth | 10x "
+"rug pull survivor``), avatar (hosted on ``seadn.io`` with an Ethereum "
+"address in the URL path), and a link to an external investigations page."
+msgstr ""
+"**OpenSea** — NFT 市集個人頁面，含簡介（``On-chain sleuth | 10x rug pull "
+"survivor``）、頭像（託管於 ``seadn.io``，URL 路徑內含以太坊地址），以及"
+"指向外部調查頁的連結。"
+
+#: ../../source/use-cases/crypto.rst:82 bd45a2989c3148bca4791ab4f8965d14
+msgid ""
+"**Hive Blog** — blockchain-based blog account created in March 2025. Low "
+"activity (1 post), but confirms the username is claimed across blockchain"
+" ecosystems."
+msgstr ""
+"**Hive Blog** — 2025 年 3 月建立的區塊鏈部落格帳號。活動量低（1 篇貼文），"
+"但確認該使用者名稱在區塊鏈生態系中也被佔用。"
+
+#: ../../source/use-cases/crypto.rst:84 63ba390cfd1b4b8888b3e2a418c8e4a8
+msgid "From a single username, Maigret produces:"
+msgstr "從一個使用者名稱，Maigret 即可產出："
+
+#: ../../source/use-cases/crypto.rst:86 745395bb820b4b24bad1731d9988f3c3
+msgid ""
+"**2 wallet addresses** — one TON (from Fragment), one Ethereum (from "
+"Paragraph)"
+msgstr ""
+"**2 個錢包地址** — 一個 TON（來自 Fragment）、一個以太坊（來自 Paragraph）"
+
+#: ../../source/use-cases/crypto.rst:87 3c40bbd06fb941e5996da5e52ea1e68e
+msgid "**1 confirmed Twitter handle** — ``zachxbt`` (from Paragraph)"
+msgstr "**1 個已確認的 Twitter 帳號** — ``zachxbt``（來自 Paragraph）"
+
+#: ../../source/use-cases/crypto.rst:88 8d94a1c7aa41417390312b1fcc91b2c3
+msgid "**1 Telegram username** — ``@zachxbt`` (from Fragment)"
+msgstr "**1 個 Telegram 使用者名稱** — ``@zachxbt``（來自 Fragment）"
+
+#: ../../source/use-cases/crypto.rst:89 c77036c513b2450fbecc960ea4ca2392
+msgid "**1 external link** — ``investigations.notion.site`` (from OpenSea)"
+msgstr "**1 個外部連結** — ``investigations.notion.site``（來自 OpenSea）"
+
+#: ../../source/use-cases/crypto.rst:90 6854b3025233476aa3f67836a64fb524
+msgid "**Social graph data** — 33K Farcaster followers, blog activity timestamps"
+msgstr "**社群網絡資料** — 33K Farcaster 追蹤者、部落格活動時間戳"
+
+#: ../../source/use-cases/crypto.rst:92 a3d423df928f445d865ffb57adff36da
+msgid ""
+"This is enough to pivot into blockchain analysis tools (Etherscan, "
+"Arkham, Nansen) using the wallet addresses, or into social media analysis"
+" using the Twitter handle."
+msgstr ""
+"已足以利用錢包地址轉入區塊鏈分析工具（Etherscan、Arkham、Nansen），或利用 "
+"Twitter 帳號轉入社群媒體分析。"
+
+#: ../../source/use-cases/crypto.rst:95 761ad55b6bec4b18bfa0124b52b20961
+msgid "Workflow: from username to wallet"
+msgstr "工作流程：從使用者名稱到錢包"
+
+#: ../../source/use-cases/crypto.rst:97 a7cec9e9b4c141cf93022b2f6abbf1e7
+msgid "**Step 1: Search crypto platforms**"
+msgstr "**步驟 1：搜尋加密平台**"
+
+#: ../../source/use-cases/crypto.rst:103 0b1a0c0cd0664013b62bb4c72e8ed7cf
+msgid "Review the results. Pay attention to:"
+msgstr "檢視結果。請特別留意："
+
+#: ../../source/use-cases/crypto.rst:105 f3d7770712b04be39da536197676a464
+msgid ""
+"**Fragment** — if the username is claimed, you get a TON wallet address "
+"directly."
+msgstr ""
+"**Fragment** — 若該使用者名稱已被佔用，可直接得到一個 TON 錢包地址。"
+
+#: ../../source/use-cases/crypto.rst:106 367639844a924f6bb74da3cca7294ec9
+msgid ""
+"**Paragraph** — blog profiles often contain an ETH address and a Twitter "
+"handle."
+msgstr ""
+"**Paragraph** — 部落格個人頁面常含 ETH 地址與 Twitter 帳號。"
+
+#: ../../source/use-cases/crypto.rst:107 d2e0b00d136645bc85f629cadea47e46
+msgid ""
+"**Warpcast** — Farcaster IDs map to Ethereum addresses via the on-chain "
+"registry."
+msgstr ""
+"**Warpcast** — Farcaster ID 透過鏈上註冊表對應到以太坊地址。"
+
+#: ../../source/use-cases/crypto.rst:108 215869e35fa442bcb568e6496cbb2ad2
+msgid "**OpenSea** — avatar URLs sometimes contain wallet addresses in the path."
+msgstr "**OpenSea** — 頭像 URL 的路徑有時會內含錢包地址。"
+
+#: ../../source/use-cases/crypto.rst:110 641800bda4fa47e49b7a7349159c5f70
+msgid "**Step 2: Expand with extracted identifiers**"
+msgstr "**步驟 2：以擷取出的識別碼展開**"
+
+#: ../../source/use-cases/crypto.rst:112 07c3eaaaff5f4317a0dc178fff263956
+msgid ""
+"Maigret automatically extracts additional identifiers from found profiles"
+" (real names, linked accounts, profile URLs) and recursively searches for"
+" them. This is enabled by default. If Maigret finds a linked Twitter "
+"handle on a Paragraph profile, it will automatically search for that "
+"handle across all sites."
+msgstr ""
+"Maigret 會自動從找到的個人頁面擷取額外識別碼（真實姓名、關聯帳號、個人頁面 "
+"URL），並對其進行遞迴搜尋。此功能預設啟用。若 Maigret 在某 Paragraph 個人"
+"頁面找到關聯的 Twitter 帳號，就會自動在所有網站上搜尋該帳號。"
+
+#: ../../source/use-cases/crypto.rst:114 66ef0501c19b41579d9cf78879cd7b3f
+msgid "**Step 3: Cross-reference with non-crypto platforms**"
+msgstr "**步驟 3：與非加密平台交叉比對**"
+
+#: ../../source/use-cases/crypto.rst:116 72711b1a886f41fcb578704c5cb7bf1d
+msgid ""
+"The real power is connecting crypto personas to mainstream accounts. Drop"
+" the tag filter:"
+msgstr ""
+"真正的威力在於把加密身份連結到主流帳號。請拿掉標籤篩選："
+
+#: ../../source/use-cases/crypto.rst:122 42ff48e367294242a1793fc859423ffd
+msgid ""
+"This checks all 3000+ sites. A match on GitHub, Reddit, or a forum can "
+"reveal the person behind the wallet."
+msgstr ""
+"這會檢查全部 3000+ 個網站。命中 GitHub、Reddit 或論壇可能就會揭露錢包背後"
+"的人物。"
+
+#: ../../source/use-cases/crypto.rst:125 76b8e61b6d354f68952772cb2eb1731e
+msgid "Workflow: from wallet to identity"
+msgstr "工作流程：從錢包到身份"
+
+#: ../../source/use-cases/crypto.rst:127 4e59b6f77dce4602bdea95ef6f83d385
+msgid ""
+"If you start with a wallet address rather than a username, you can use "
+"complementary tools to get a username first:"
+msgstr ""
+"若您一開始拿到的是錢包地址而非使用者名稱，可先使用配套工具取得使用者名稱："
+
+#: ../../source/use-cases/crypto.rst:129 ff63ea31d9b2418d816aeea5460bef37
+msgid ""
+"**ENS / Unstoppable Domains** — resolve the wallet address to a human-"
+"readable name (``vitalik.eth``). Then search that name in Maigret."
+msgstr ""
+"**ENS / Unstoppable Domains** — 將錢包地址解析為人類可讀名稱（``vitalik.eth``）。"
+"再以該名稱在 Maigret 中搜尋。"
+
+#: ../../source/use-cases/crypto.rst:130 260c201f81c842a3801d903cc8c5b10b
+msgid ""
+"**Etherscan labels** — check if the address has a public label (exchange,"
+" known entity)."
+msgstr ""
+"**Etherscan 標籤** — 檢查該地址是否有公開標籤（交易所、已知實體）。"
+
+#: ../../source/use-cases/crypto.rst:131 4794f2141ac844e29d7c83258e1de65d
+msgid ""
+"**Fragment** — search the TON wallet address to find which Telegram "
+"usernames it purchased."
+msgstr ""
+"**Fragment** — 以 TON 錢包地址搜尋它購買過哪些 Telegram 使用者名稱。"
+
+#: ../../source/use-cases/crypto.rst:132 ae5e766828724b4da2bd7a65b1fb8fb9
+msgid ""
+"**Arkham Intelligence / Nansen** — blockchain attribution platforms that "
+"may tag the address with a known identity."
+msgstr ""
+"**Arkham Intelligence / Nansen** — 區塊鏈歸因平台，可能會以已知身份標記該地址。"
+
+#: ../../source/use-cases/crypto.rst:134 3054855cbb2849009f9c524113971e49
+msgid "Once you have a username candidate, feed it to Maigret."
+msgstr "一旦有了候選使用者名稱，就餵給 Maigret。"
+
+#: ../../source/use-cases/crypto.rst:137 6e85fbdf88734a6983e1eed1411e2416
+msgid "Tips"
+msgstr "小撇步"
+
+#: ../../source/use-cases/crypto.rst:139 a3444240b6b046b388310bfc09855ad4
+msgid ""
+"**Username reuse is the #1 signal.** Crypto-native users often reuse "
+"their ENS name (``alice.eth``) or a variation (``alice_eth``, "
+"``aliceeth``) across platforms. Try all variations."
+msgstr ""
+"**使用者名稱重複使用是第一指標。** 加密圈原生使用者常跨平台重用 ENS 名稱"
+"（``alice.eth``）或其變體（``alice_eth``、``aliceeth``）。請把所有變體都試一遍。"
+
+#: ../../source/use-cases/crypto.rst:140 90988d0a163f4d978e6fb34c1b5ba897
+msgid ""
+"**Fragment is uniquely valuable** because it directly links Telegram "
+"usernames to TON wallet addresses — a rare on-chain / off-chain bridge."
+msgstr ""
+"**Fragment 具有獨特價值**，因為它直接將 Telegram 使用者名稱連結到 TON 錢包"
+"地址 — 是難得的鏈上 / 鏈下橋樑。"
+
+#: ../../source/use-cases/crypto.rst:141 c21fe299c480472caa28d7fad090f5b2
+msgid ""
+"**Warpcast profiles are Ethereum-native.** Every Farcaster account is "
+"tied to an Ethereum address via the ID registry contract. If you find a "
+"Warpcast profile, you implicitly have a wallet address."
+msgstr ""
+"**Warpcast 個人頁面是以太坊原生的。** 每個 Farcaster 帳號都透過 ID 註冊合約"
+"綁定一個以太坊地址。只要找到 Warpcast 個人頁面，就等於拿到一個錢包地址。"
+
+#: ../../source/use-cases/crypto.rst:142 0703c2af77d647198a020b2a206525bb
+msgid ""
+"**Paragraph often has the richest data** — wallet address, Twitter "
+"handle, bio, and activity timestamps in a single API response."
+msgstr ""
+"**Paragraph 的資料通常最豐富** — 一次 API 回應即可拿到錢包地址、Twitter "
+"帳號、簡介與活動時間戳。"
+
+#: ../../source/use-cases/crypto.rst:143 66f58e396e054670b8de4329983c9a3d
+msgid ""
+"**Use** ``--exclude-tags`` **to skip irrelevant sites** when you're "
+"focused on crypto:"
+msgstr ""
+"專注於加密調查時，可**使用** ``--exclude-tags`` **跳過不相關的網站**："

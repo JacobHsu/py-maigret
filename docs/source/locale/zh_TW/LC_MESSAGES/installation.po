@@ -1,0 +1,414 @@
+# Traditional Chinese translation of Maigret documentation.
+# Copyright (C) 2025, soxoj
+# This file is distributed under the same license as the Maigret package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Maigret 0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-27 15:55+0800\n"
+"PO-Revision-Date: 2026-06-27 16:00+0800\n"
+"Last-Translator: \n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../source/installation.rst:4 97af88be9b8d49b8b9ba4d3979aad6e2
+msgid "Installation"
+msgstr "安裝"
+
+#: ../../source/installation.rst:6 13159db7d5fd47cc84accacfb0fe874d
+msgid ""
+"Maigret can be installed using pip, Docker, or simply can be launched "
+"from the cloned repo. Also, it is available online via the `community "
+"Telegram bot <https://sites.google.com/view/maigret-bot-link>`_, source "
+"code of a bot is `available on GitHub <https://github.com/soxoj/maigret-"
+"tg-bot>`_."
+msgstr ""
+"Maigret 可透過 pip、Docker 安裝，也可以從 clone 下來的 repo 直接執行。此外，"
+"也可透過`社群 Telegram 機器人 <https://sites.google.com/view/maigret-bot-link>`_"
+"在線上使用，該機器人的原始碼`公開於 GitHub <https://github.com/soxoj/maigret-"
+"tg-bot>`_。"
+
+#: ../../source/installation.rst:11 aeeada449ee8451d8803fa3061817a11
+msgid "Windows Standalone EXE-binaries"
+msgstr "Windows 獨立執行檔（EXE）"
+
+#: ../../source/installation.rst:13 5aa94894af66492c93a4703155ed8b76
+msgid ""
+"A standalone ``maigret_standalone.exe`` for Windows is published in the "
+"`Releases section <https://github.com/soxoj/maigret/releases>`_ of the "
+"GitHub repository. A fresh build is produced automatically after each "
+"commit to the **main** and **dev** branches."
+msgstr ""
+"Windows 平台的獨立執行檔 ``maigret_standalone.exe`` 發佈於 GitHub 倉庫的"
+"`Releases 頁面 <https://github.com/soxoj/maigret/releases>`_。每次有 commit"
+"進入 **main** 或 **dev** 分支時都會自動產生新的版本。"
+
+#: ../../source/installation.rst:18 4abf3a13f26e47cfa46b04251edd4444
+msgid "There are two ways to launch the EXE:"
+msgstr "有兩種方式可以啟動該執行檔："
+
+#: ../../source/installation.rst:20 d12ab26dedaa47b0b959b24ac9e4055d
+msgid ""
+"**Double-click it from Explorer.** Maigret will prompt you for a "
+"username, run a default search, and pause at the end so the printed "
+"report links remain on screen until you press Enter."
+msgstr ""
+"**在檔案總管中直接雙擊。** Maigret 會詢問您要查詢的使用者名稱、執行預設搜尋，"
+"並於結束時暫停，讓報告連結保持在畫面上，直到您按下 Enter 為止。"
+
+#: ../../source/installation.rst:23 e3f00c7e641d4bfeb9f2ae5c4e9290f3
+msgid "**Run it from a terminal** for full control over options:"
+msgstr "**從終端機執行**，以完整掌控所有選項："
+
+#: ../../source/installation.rst:25 2e4f5b66de684ae18d58b4a9e46f09be
+msgid "Press ``Win+R``, type ``cmd``, and hit Enter (or use PowerShell)."
+msgstr "按下 ``Win+R``，輸入 ``cmd``，按 Enter（或使用 PowerShell）。"
+
+#: ../../source/installation.rst:26 b075eeb508ad45088c07e875f572b10d
+msgid ""
+"Change to the folder where you saved the file, e.g. ``cd "
+"%USERPROFILE%\\Downloads``."
+msgstr ""
+"切換到您存放該檔案的資料夾，例如 ``cd %USERPROFILE%\\Downloads``。"
+
+#: ../../source/installation.rst:28 5e05af40bc58435b9708a4d5d25e1638
+msgid "Run it with at least one username:"
+msgstr "至少帶入一個使用者名稱來執行："
+
+#: ../../source/installation.rst:37 edc65a4928ce441cb1616f4246561ec7
+msgid "Reports are written next to the EXE in a ``reports\\`` subfolder."
+msgstr "報告會輸出到執行檔旁的 ``reports\\`` 子資料夾中。"
+
+#: ../../source/installation.rst:39 08d85cf7e284483caf5cc2107ea81d25
+msgid "Video guide on how to run it: https://youtu.be/qIgwTZOmMmM."
+msgstr "操作影片指南：https://youtu.be/qIgwTZOmMmM。"
+
+#: ../../source/installation.rst:43 e8eb1f565873471491344227618c8550
+msgid "Cloud Shells and Jupyter notebooks"
+msgstr "Cloud Shells 與 Jupyter Notebook"
+
+#: ../../source/installation.rst:45 d25809694d6d455382714edfbf033972
+msgid ""
+"In case you don't want to install Maigret locally, you can use cloud "
+"shells and Jupyter notebooks. Press one of the buttons below and follow "
+"the instructions to launch it in your browser."
+msgstr ""
+"如果您不想在本機安裝 Maigret，可以改用 Cloud Shell 或 Jupyter Notebook。"
+"點擊下方任一按鈕，依指示操作即可於瀏覽器中啟動。"
+
+#: ../../source/installation.rst:50 fe57b65cd52046a08c8e209af09850fb
+msgid "Open in Cloud Shell"
+msgstr "在 Cloud Shell 中開啟"
+
+#: ../../source/installation.rst:54 ef3a447a6a3442bb92403c73d1de189f
+msgid "Run on Replit"
+msgstr "在 Replit 上執行"
+
+#: ../../source/installation.rst:59 f99562e23d0848e9987cd8db3307451b
+msgid "Open In Colab"
+msgstr "在 Colab 中開啟"
+
+#: ../../source/installation.rst:64 6fea64e928a74e00bd884c3071084f44
+msgid "Open In Binder"
+msgstr "在 Binder 中開啟"
+
+#: ../../source/installation.rst:71 e4690536bf7e4703aa150fbac292e918
+msgid ""
+"Cloud Shell: "
+"https://console.cloud.google.com/cloudshell/open?git_repo=https://github.com/soxoj/maigret&tutorial=README.md"
+msgstr ""
+"Cloud Shell：https://console.cloud.google.com/cloudshell/open?git_repo=https://github.com/soxoj/maigret&tutorial=README.md"
+
+#: ../../source/installation.rst:73 0327ef97a7334c5d8a6eae304a2bd86b
+msgid "Replit: https://repl.it/github/soxoj/maigret"
+msgstr "Replit：https://repl.it/github/soxoj/maigret"
+
+#: ../../source/installation.rst:75 d3008feeca0d4263b1a868c18de4d7f7
+msgid ""
+"Google Colab: "
+"https://colab.research.google.com/gist/soxoj/879b51bc3b2f8b695abb054090645000"
+"/maigret-collab.ipynb"
+msgstr ""
+"Google Colab：https://colab.research.google.com/gist/soxoj/879b51bc3b2f8b695abb054090645000/maigret-collab.ipynb"
+
+#: ../../source/installation.rst:77 b7c94c34e6fc491daf5cdc4425b919f6
+msgid ""
+"Binder: "
+"https://mybinder.org/v2/gist/soxoj/9d65c2f4d3bec5dd25949197ea73cf3a/HEAD"
+msgstr ""
+"Binder：https://mybinder.org/v2/gist/soxoj/9d65c2f4d3bec5dd25949197ea73cf3a/HEAD"
+
+#: ../../source/installation.rst:80 9c65e6ef60b34fd0b2cd1bf3e63feb4d
+msgid "Local installation from PyPi"
+msgstr "從 PyPi 進行本機安裝"
+
+#: ../../source/installation.rst:82 0f3faf98f39b4dfda32698a924e94c06
+msgid ""
+"Maigret ships with a bundled site database. After installation from PyPI "
+"(or any other method), it can **automatically fetch a newer compatible "
+"database from GitHub** when you run it—see :ref:`database-auto-update` in"
+" :doc:`settings`."
+msgstr ""
+"Maigret 內建一份站點資料庫。從 PyPI 安裝後（或任何其他方式），執行時可以"
+"**自動從 GitHub 取得相容的較新版資料庫** — 請見 :doc:`settings` 中的 "
+":ref:`database-auto-update`。"
+
+#: ../../source/installation.rst:85 2e7fe0f4e62a437492e4c3ec06f245ed
+msgid "Python 3.10 or higher and pip is required, **Python 3.11 is recommended.**"
+msgstr "需要 Python 3.10 或更高版本，並安裝 pip，**建議使用 Python 3.11。**"
+
+#: ../../source/installation.rst:95 828a14799d93480fb33beb2a486d51a0
+msgid ""
+"PDF report support is shipped as an **optional extra** because it relies "
+"on system-level graphics libraries that pip cannot install for you. If "
+"you plan to use ``--pdf``, install Maigret with the ``pdf`` extra:"
+msgstr ""
+"PDF 報告支援為**選用附加功能**，因為它依賴 pip 無法代為安裝的系統層級圖形函式庫。"
+"若您打算使用 ``--pdf``，請在安裝 Maigret 時加上 ``pdf`` extra："
+
+#: ../../source/installation.rst:103 b23fb98ea67b4879b171a462c1d27bac
+msgid ""
+"See :ref:`pdf-extra` below for the full background on why PDF support is "
+"optional and how to fix the most common build errors."
+msgstr ""
+"關於為何 PDF 為選用功能以及最常見建置錯誤的處理方式，請見下方 :ref:`pdf-extra`。"
+
+#: ../../source/installation.rst:107 64ebea5e98644ce79f68ca30e00b0bd0
+msgid "Development version (GitHub)"
+msgstr "開發版本（GitHub）"
+
+#: ../../source/installation.rst:125 4c2003ebd144400fb24387a3c4000ed1
+msgid "Docker"
+msgstr "Docker"
+
+#: ../../source/installation.rst:139 a3dc6a067fc14aa2a68210b460f8d9ac
+msgid "Troubleshooting"
+msgstr "疑難排解"
+
+#: ../../source/installation.rst:141 620c62c6f3304f4bb1aca9929b7d5469
+msgid ""
+"If you encounter build errors during installation such as ``cannot find "
+"ft2build.h`` or errors related to ``reportlab`` / ``_renderPM``, you need"
+" to install system-level dependencies required to compile native "
+"extensions."
+msgstr ""
+"安裝過程中若遇到 ``cannot find ft2build.h`` 之類的建置錯誤，或與 "
+"``reportlab`` / ``_renderPM`` 相關的錯誤，您需要安裝編譯原生擴充模組所需的"
+"系統層級相依套件。"
+
+#: ../../source/installation.rst:145 cb01e43d77bd46ecaca03032bbf3b603
+msgid "**Debian/Ubuntu/Kali:**"
+msgstr "**Debian/Ubuntu/Kali：**"
+
+#: ../../source/installation.rst:151 b12ba28131d24ade96006c5b4fbb441c
+msgid "**Fedora/RHEL/CentOS:**"
+msgstr "**Fedora/RHEL/CentOS：**"
+
+#: ../../source/installation.rst:157 ../../source/installation.rst:242
+#: 5d841a7b44fc4c43abb6ea6aad2d7556 7e949a894440453b8781fc71a65fdc8f
+msgid "**Arch Linux:**"
+msgstr "**Arch Linux：**"
+
+#: ../../source/installation.rst:163 ../../source/installation.rst:256
+#: 90bf6053bcc44b29929c58fd405253d2 a8b40138560548ee9e15a708d2982dce
+msgid "**macOS (Homebrew):**"
+msgstr "**macOS（Homebrew）：**"
+
+#: ../../source/installation.rst:169 86ca4a5995fd467486a2197d1281dffa
+msgid "After installing the system dependencies, retry the maigret installation."
+msgstr "完成系統相依套件安裝後，請重新安裝 Maigret。"
+
+#: ../../source/installation.rst:171 ca6abe32cfed46188cc8cd6ddeb69247
+msgid ""
+"If you continue to have issues, consider using Docker instead, which "
+"includes all necessary dependencies."
+msgstr ""
+"若仍遇到問題，建議改用 Docker，內含所有必要相依套件。"
+
+#: ../../source/installation.rst:177 422180a410434a3fb759ed428eb97e28
+msgid "Optional: PDF reports (``maigret[pdf]``)"
+msgstr "選用：PDF 報告（``maigret[pdf]``）"
+
+#: ../../source/installation.rst:179 322e9ed377cb424eb9bc6e06c3700666
+msgid "The ``--pdf`` report format is shipped as an optional extra. To enable it:"
+msgstr "``--pdf`` 報告格式為選用附加功能。啟用方式："
+
+#: ../../source/installation.rst:185 b72cb746920c4c6a8e617a1849c6c2d5
+msgid ""
+"If PDF support is not installed and you pass ``--pdf``, Maigret prints a "
+"warning and continues without crashing — every other output format "
+"(``--html``, ``--json``, ``--csv``, ``--txt``, ``--xmind``, ``--graph``) "
+"keeps working."
+msgstr ""
+"如果未安裝 PDF 支援卻指定了 ``--pdf``，Maigret 會印出警告但繼續執行，不會"
+"當掉 — 其他輸出格式（``--html``、``--json``、``--csv``、``--txt``、"
+"``--xmind``、``--graph``）仍可正常運作。"
+
+#: ../../source/installation.rst:191 9fbb90c5b37f48e6a058c8a5ff3b0a2e
+msgid "Why is PDF optional?"
+msgstr "為何 PDF 設為選用？"
+
+#: ../../source/installation.rst:193 06f43e8e0eaf4189a5b8a4bcf6f160cf
+msgid ""
+"Maigret renders PDFs by converting an HTML template, and that conversion "
+"pipeline ultimately depends on the ``cairo`` graphics library through a "
+"chain of Python packages roughly shaped like::"
+msgstr ""
+"Maigret 透過轉換 HTML 模板來產生 PDF，這條轉換管線最終會依賴 ``cairo`` 圖形"
+"函式庫，相依套件大致長這樣::"
+
+#: ../../source/installation.rst:199 c0f38410eff345cf9f9ffd4b88d12c15
+msgid ""
+"The bottom of that chain is a C library — ``libcairo2`` — that has to "
+"exist on the host *before* pip can build the Python bindings. The Python "
+"binding package (``pycairo``) currently ships **only Windows wheels** on "
+"PyPI; on Linux and macOS pip falls back to building from source, and the "
+"build fails the moment ``pkg-config`` cannot find ``cairo``. The error "
+"looks like::"
+msgstr ""
+"這條相依鏈的最底層是一個 C 函式庫 — ``libcairo2`` — 它必須先存在於主機上，"
+"pip 才能編譯出 Python 綁定。Python 綁定套件 ``pycairo`` 目前在 PyPI 上"
+"**只提供 Windows wheels**；在 Linux 與 macOS 上 pip 會退回從原始碼建置，"
+"而當 ``pkg-config`` 找不到 ``cairo`` 時就會失敗。錯誤訊息類似::"
+
+#: ../../source/installation.rst:209 7fc0a476c1824787826509a2bf04464f
+msgid ""
+"Pulling this whole chain for every Maigret install just so the much "
+"smaller group of users who actually want PDFs can have them is a poor "
+"trade — so ``xhtml2pdf`` is gated behind the ``pdf`` extra."
+msgstr ""
+"為了少數真的需要 PDF 的使用者，而強迫所有人都拉這整條相依鏈並不划算 — "
+"因此 ``xhtml2pdf`` 被收進 ``pdf`` extra 中。"
+
+#: ../../source/installation.rst:213 22ab02fd5d1a4f96826165d06c435720
+msgid ""
+"Two more packages — ``arabic-reshaper`` and ``python-bidi`` — are bundled"
+" into the same extra. Maigret core never imports them; they are only used"
+" by ``xhtml2pdf`` to shape Arabic glyphs and lay out right-to-left text "
+"in PDFs. ``python-bidi`` v0.5+ is also a Rust binding, so on niche "
+"platforms without a published wheel it would otherwise pull in a Cargo "
+"build for users who never asked for PDF support."
+msgstr ""
+"另有兩個套件 — ``arabic-reshaper`` 與 ``python-bidi`` — 也納入同一 extra。"
+"Maigret 核心從未匯入它們，僅 ``xhtml2pdf`` 用來處理 PDF 中的阿拉伯文字形與"
+"由右至左排版。``python-bidi`` v0.5+ 同時是一個 Rust 綁定，因此在沒有發佈"
+"wheel 的小眾平台上，否則會迫使從未要求 PDF 支援的使用者得跑 Cargo 建置。"
+
+#: ../../source/installation.rst:221 e1f911739b344455931d9fc8ab39b5b4
+msgid "Installing the system prerequisites"
+msgstr "安裝系統先決條件"
+
+#: ../../source/installation.rst:223 3736ceb6cb91476587873afb5fe014a3
+msgid ""
+"Install the cairo headers, ``pkg-config``, and a working C toolchain "
+"*before* running ``pip install 'maigret[pdf]'``."
+msgstr ""
+"請在執行 ``pip install 'maigret[pdf]'`` *之前*，先安裝 cairo headers、"
+"``pkg-config`` 以及可運作的 C 編譯工具鏈。"
+
+#: ../../source/installation.rst:226 a29634c6a26849d9a73a4837bc5c1903
+msgid "**Debian / Ubuntu / Linux Mint / Kali:**"
+msgstr "**Debian / Ubuntu / Linux Mint / Kali：**"
+
+#: ../../source/installation.rst:235 15f7eca592e64e989fd00c3a2e274bdd
+msgid "**Fedora / RHEL / CentOS:**"
+msgstr "**Fedora / RHEL / CentOS：**"
+
+#: ../../source/installation.rst:249 623c271bbd404f20836ab836b51976c8
+msgid "**Alpine Linux:**"
+msgstr "**Alpine Linux：**"
+
+#: ../../source/installation.rst:264 143db94cc11c436e9126f5559d1b63df
+msgid "**Windows:**"
+msgstr "**Windows：**"
+
+#: ../../source/installation.rst:266 77efaebcdeec45b59f6c2158ae12894e
+msgid ""
+"No system packages are needed — ``pycairo`` ships prebuilt wheels for "
+"Windows. Just run:"
+msgstr ""
+"不需要任何系統套件 — ``pycairo`` 在 Windows 上提供預編譯的 wheels。直接執行："
+
+#: ../../source/installation.rst:273 e833daf65e944b8fad7261d04a2f5fa9
+msgid "**Google Cloud Shell / Colab / Replit / generic CI:**"
+msgstr "**Google Cloud Shell / Colab / Replit / 一般 CI：**"
+
+#: ../../source/installation.rst:275 01e9d65c4e1045c288f7dd8d411b34a7
+msgid ""
+"These environments behave like Debian/Ubuntu — install the same "
+"``libcairo2-dev pkg-config python3-dev build-essential`` triple before "
+"``pip install 'maigret[pdf]'``. If you do not control the base image and "
+"cannot ``apt install``, skip the extra and use ``--html`` reports "
+"instead; HTML reports contain the same data and open in any browser."
+msgstr ""
+"這些環境的行為類似 Debian/Ubuntu — 在執行 ``pip install 'maigret[pdf]'`` "
+"之前，請先安裝同樣的 ``libcairo2-dev pkg-config python3-dev build-essential`` "
+"三件套。如果您無法掌控 base image，也無法 ``apt install``，請跳過此 extra "
+"並改用 ``--html`` 報告；HTML 報告包含相同資料，且可在任何瀏覽器中開啟。"
+
+#: ../../source/installation.rst:282 9bff1cadff5c4aa89775fed5f5a876f9
+msgid "``maigret: command not found`` after install"
+msgstr "安裝後出現 ``maigret: command not found``"
+
+#: ../../source/installation.rst:284 cc22a1f04c8d481aac24263e3c6085bf
+msgid "If pip prints warnings like::"
+msgstr "如果 pip 印出類似這樣的警告::"
+
+#: ../../source/installation.rst:289 b6d327156396474abea4d31251424b68
+msgid ""
+"…and ``maigret --version`` then fails with ``command not found``, your "
+"``--user`` install put the entry-point script in a directory the shell "
+"does not search. Add it to ``PATH``:"
+msgstr ""
+"…接著執行 ``maigret --version`` 跑出 ``command not found``，表示 ``--user`` "
+"安裝把進入點 script 放到了 shell 不會搜尋的目錄。將該路徑加入 ``PATH``："
+
+#: ../../source/installation.rst:298 7575bdc2d97541d3a51181711e2aabd7
+msgid ""
+"Or install into a virtual environment, where the entry point lands in the"
+" venv's ``bin/`` automatically:"
+msgstr ""
+"或者改裝進虛擬環境，進入點會自動放到 venv 的 ``bin/`` 之下："
+
+#: ../../source/installation.rst:308 755dc3cd0a26431c91388dae94899bbb
+msgid "Optional: Cloudflare bypass solver"
+msgstr "選用：Cloudflare 繞過工具"
+
+#: ../../source/installation.rst:312 1698162932954aa7b225b79f9c317968
+msgid ""
+"**Experimental.** The Cloudflare webgate is under active development; the"
+" configuration schema and CLI behaviour may change without backwards-"
+"compatibility guarantees."
+msgstr ""
+"**實驗性功能。** Cloudflare webgate 仍在積極開發中；設定 schema 與 CLI 行為"
+"可能變動，不保證向下相容。"
+
+#: ../../source/installation.rst:316 fef078bff56f40598ee163179fc45770
+msgid ""
+"Sites tagged ``cf_js_challenge`` / ``cf_firewall`` need a real browser to"
+" pass their JavaScript challenge. To check those sites you can run a "
+"local `FlareSolverr <https://github.com/FlareSolverr/FlareSolverr>`_ "
+"instance — Maigret will route protected checks to it when ``--cloudflare-"
+"bypass`` is set:"
+msgstr ""
+"標記為 ``cf_js_challenge`` / ``cf_firewall`` 的網站，需要真正的瀏覽器才能"
+"通過其 JavaScript 挑戰。若要檢查這些網站，可在本機執行一個 `FlareSolverr "
+"<https://github.com/FlareSolverr/FlareSolverr>`_ 實例 — 設定 "
+"``--cloudflare-bypass`` 後，Maigret 會將受保護的檢查路由至該服務："
+
+#: ../../source/installation.rst:325 23bbd4026d2e4a4d833f0b6ceb0ac1ed
+msgid ""
+"This is **optional** — Maigret runs without it; only sites whose "
+"``protection`` field intersects "
+"``settings.cloudflare_bypass.trigger_protection`` require the solver. See"
+" :ref:`cloudflare-bypass` for details."
+msgstr ""
+"此功能**為選用** — 沒有它 Maigret 仍可運作；只有當網站的 ``protection`` "
+"欄位與 ``settings.cloudflare_bypass.trigger_protection`` 相交時才會需要此"
+"解算服務。詳情請見 :ref:`cloudflare-bypass`。"

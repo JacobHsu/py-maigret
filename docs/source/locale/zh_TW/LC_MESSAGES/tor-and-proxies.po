@@ -1,0 +1,322 @@
+# Traditional Chinese translation of Maigret documentation.
+# Copyright (C) 2025, soxoj
+# This file is distributed under the same license as the Maigret package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Maigret 0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-27 15:55+0800\n"
+"PO-Revision-Date: 2026-06-27 16:00+0800\n"
+"Last-Translator: \n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../source/tor-and-proxies.rst:4 2f620486349449ee87f0aded9cf7e088
+msgid "Tor, I2P, and proxies"
+msgstr "Tor、I2P 與代理"
+
+#: ../../source/tor-and-proxies.rst:6 d729c2d702b44f9c8ccff99857eb0abd
+msgid ""
+"Maigret can route checks through an HTTP/SOCKS proxy, the Tor network, or"
+" I2P. Three CLI flags cover three distinct goals — knowing which one you "
+"need is the most common stumbling block."
+msgstr ""
+"Maigret 可透過 HTTP/SOCKS 代理、Tor 網路或 I2P 路由檢查。三個 CLI 旗標涵蓋"
+"三種截然不同的目的 — 弄清楚要用哪一個是最常見的卡點。"
+
+#: ../../source/tor-and-proxies.rst:9 992d671e4dd94234b36a0ee2f5be639e
+msgid "``--proxy`` vs ``--tor-proxy`` (and ``--i2p-proxy``)"
+msgstr "``--proxy`` 與 ``--tor-proxy``（以及 ``--i2p-proxy``）的差異"
+
+#: ../../source/tor-and-proxies.rst:11 db8b10eeb2924193bfd9a562a07e093c
+msgid ""
+"The most-asked question (see `issue #544 "
+"<https://github.com/soxoj/maigret/issues/544>`_):"
+msgstr ""
+"最常見的問題（見 `issue #544 <https://github.com/soxoj/maigret/issues/544>`_）："
+
+#: ../../source/tor-and-proxies.rst:13 a7f502f4e6284378b1c8ca1a211df64e
+msgid ""
+"**You want every check to go through Tor** (e.g. you're on Tails OS, or "
+"behind a country-level block, or your IP is rate-limited). → Use "
+"``--proxy``, pointing at your Tor SOCKS port:"
+msgstr ""
+"**您希望所有檢查都走 Tor**（例如您正在使用 Tails OS、處於國家級封鎖之後、或"
+"IP 被限速）。→ 請使用 ``--proxy``，指向您的 Tor SOCKS 連接埠："
+
+#: ../../source/tor-and-proxies.rst:19 3547c5eaf5e64aefa2af1e0fe7715bd2
+msgid ""
+"**You want to reach ``.onion`` sites in the Maigret database**, while the"
+" rest of the run still uses your normal connection. → Use ``--tor-"
+"proxy``:"
+msgstr ""
+"**您想存取 Maigret 資料庫中的 ``.onion`` 網站**，而其他網站仍走您的一般連線。"
+"→ 請使用 ``--tor-proxy``："
+
+#: ../../source/tor-and-proxies.rst:25 7390c64658274bc0837d39b0999f7d23
+msgid ""
+"``--tor-proxy`` is **only** consulted for sites whose ``url`` is a "
+"``.onion`` host. For every other site Maigret uses your direct connection"
+" (or ``--proxy`` if set). Without ``--tor-proxy``, ``.onion`` sites are "
+"silently skipped."
+msgstr ""
+"``--tor-proxy`` **僅**用於 ``url`` 是 ``.onion`` 主機的網站。其他網站 Maigret "
+"會走您的直連（若有設定 ``--proxy`` 則改走它）。未指定 ``--tor-proxy`` 時，"
+"``.onion`` 網站會被靜默跳過。"
+
+#: ../../source/tor-and-proxies.rst:27 6fba830f69ff49658b9349497575864b
+msgid ""
+"The same split applies to ``--i2p-proxy``: it is consulted only for "
+"``.i2p`` hosts, never for clearweb sites."
+msgstr ""
+"``--i2p-proxy`` 也採同樣分流：僅用於 ``.i2p`` 主機，明網網站絕不使用。"
+
+#: ../../source/tor-and-proxies.rst:29 60a8b20cec764a7d8bab815ce7339fe9
+msgid ""
+"Defaults: ``--tor-proxy`` defaults to ``socks5://127.0.0.1:9050`` and "
+"``--i2p-proxy`` to ``http://127.0.0.1:4444``. ``--proxy`` has no default."
+" Maigret does **not** launch ``tor`` or an I2P router for you — start the"
+" daemon first."
+msgstr ""
+"預設值：``--tor-proxy`` 預設為 ``socks5://127.0.0.1:9050``，``--i2p-proxy`` "
+"預設為 ``http://127.0.0.1:4444``。``--proxy`` 無預設值。Maigret **不會**幫"
+"您啟動 ``tor`` 或 I2P 路由器 — 請先啟動 daemon。"
+
+#: ../../source/tor-and-proxies.rst:32 815444cf0eef483eb89f9baf9a8aa704
+msgid "Tor Browser vs system ``tor``: port numbers"
+msgstr "Tor Browser 與系統 ``tor`` 的連接埠差異"
+
+#: ../../source/tor-and-proxies.rst:34 b07780a18edd49a19fafb9a4ae445d40
+msgid "The SOCKS port differs by Tor installation:"
+msgstr "SOCKS 連接埠會因 Tor 安裝方式而不同："
+
+#: ../../source/tor-and-proxies.rst:36 5f13916d05f244d99f5c51ba26353be4
+msgid ""
+"**System ``tor`` daemon** (``apt install tor``, ``brew install tor``, "
+"Tails) listens on ``9050``."
+msgstr ""
+"**系統 ``tor`` daemon**（``apt install tor``、``brew install tor``、Tails）"
+"監聽於 ``9050``。"
+
+#: ../../source/tor-and-proxies.rst:37 864f59c2da9149b488f0f1f3e2d9c7fd
+msgid "**Tor Browser bundle** ships its own ``tor`` listening on ``9150``."
+msgstr "**Tor Browser bundle** 內附自家的 ``tor``，監聽於 ``9150``。"
+
+#: ../../source/tor-and-proxies.rst:39 52bee20880da40f6a984ec4ff510cd71
+msgid "If a connection refuses, try the other port:"
+msgstr "若連線被拒絕，請改試另一個埠："
+
+#: ../../source/tor-and-proxies.rst:50 83edc91d3e5942e2b8ff17bcf69fd591
+msgid "A note on results over Tor"
+msgstr "關於透過 Tor 取得結果的說明"
+
+#: ../../source/tor-and-proxies.rst:52 692215be085a4674963fe2c6dc3f36a0
+msgid ""
+"Most public WAFs (Cloudflare, DDoS-Guard, AWS WAF, Akamai) block Tor exit"
+" nodes by default — usually more aggressively than they block datacenter "
+"IPs. A Tor run typically produces **more UNKNOWNs and fewer CLAIMEDs** "
+"than the same run from a residential connection. This is not a bug in "
+"Maigret; it is the cost of anonymity."
+msgstr ""
+"大多數公開的 WAF（Cloudflare、DDoS-Guard、AWS WAF、Akamai）預設封鎖 Tor 出口"
+"節點 — 通常比機房 IP 還更嚴格。透過 Tor 執行相同搜尋，相較於住宅連線通常會"
+"得到**更多 UNKNOWN 與更少 CLAIMED**。這不是 Maigret 的 bug，而是匿名性的代價。"
+
+#: ../../source/tor-and-proxies.rst:54 fb7ebedb784546329197cb0b94484a4e
+msgid "Recommended flags for a Tor run:"
+msgstr "Tor 執行時建議的旗標："
+
+#: ../../source/tor-and-proxies.rst:60 b4a9ec71ddaa4761ba993a8ce9fb4cea
+msgid ""
+"``--timeout 60`` — Tor circuits add 1–3 seconds per request; the default "
+"30 s causes spurious timeouts."
+msgstr ""
+"``--timeout 60`` — Tor circuit 每個請求會多 1–3 秒；預設 30 秒會造成不必要"
+"的逾時。"
+
+#: ../../source/tor-and-proxies.rst:61 e965f43168e7494688c8517284426e98
+msgid ""
+"``--retries 2`` — retries cover transient circuit failures, which are "
+"common on Tor."
+msgstr ""
+"``--retries 2`` — 重試可涵蓋 Tor 上常見的暫時性 circuit 失敗。"
+
+#: ../../source/tor-and-proxies.rst:62 a85982a3e961486a982c44d87d19befe
+msgid ""
+"Optional ``-n 20`` — lowering concurrency (default 100) reduces the "
+"chance of exits rate-limiting you."
+msgstr ""
+"選用 ``-n 20`` — 降低併發（預設 100）可減少出口節點對您限速的機率。"
+
+#: ../../source/tor-and-proxies.rst:64 5de7453693584b67befe0ce74c7e49ca
+msgid ""
+"If you mainly need to bypass WAFs (rather than to remain anonymous), a "
+"residential proxy will usually outperform Tor by a wide margin. See the "
+"**\"Lots of sites fail / timeout / return 403\"** section in "
+"`TROUBLESHOOTING.md "
+"<https://github.com/soxoj/maigret/blob/main/TROUBLESHOOTING.md>`_."
+msgstr ""
+"若您主要目的是繞過 WAF（而非保持匿名），住宅代理的表現通常會大幅優於 Tor。"
+"請見 `TROUBLESHOOTING.md <https://github.com/soxoj/maigret/blob/main/TROUBLESHOOTING.md>`_"
+" 中的 **\"Lots of sites fail / timeout / return 403\"** 章節。"
+
+#: ../../source/tor-and-proxies.rst:67 5053106eb7ab4cfab9d0d4b7d2d10f1f
+msgid "Running on Tails OS"
+msgstr "於 Tails OS 上執行"
+
+#: ../../source/tor-and-proxies.rst:69 7bc3c75d3b6b455e893d1751fee3106f
+msgid ""
+"Tails forces every outbound connection through Tor at the network layer. "
+"Maigret needs no special configuration to comply — pointing ``--proxy`` "
+"at the Tails Tor daemon is enough:"
+msgstr ""
+"Tails 在網路層強制所有對外連線走 Tor。Maigret 無須特殊設定 — 只要把 "
+"``--proxy`` 指向 Tails 的 Tor daemon 即可："
+
+#: ../../source/tor-and-proxies.rst:75 e44e9b4634b344bfb269877b0bfc2a9d
+msgid "Things that are **not** needed:"
+msgstr "**不需要**的東西："
+
+#: ../../source/tor-and-proxies.rst:77 4046d96eff3447ec8dd183b51fa46b32
+msgid ""
+"``torsocks maigret …`` and ``torify maigret …`` — these wrap libc socket "
+"calls, but Maigret's HTTP client (``aiohttp`` / ``curl_cffi``) bypasses "
+"libc for network I/O, so the wrapper has no effect. Use ``--proxy`` "
+"instead."
+msgstr ""
+"``torsocks maigret …`` 與 ``torify maigret …`` — 它們會包裝 libc socket "
+"呼叫，但 Maigret 的 HTTP 客戶端（``aiohttp`` / ``curl_cffi``）的網路 I/O 繞過 "
+"libc，因此這類包裝無效。請改用 ``--proxy``。"
+
+#: ../../source/tor-and-proxies.rst:78 1e957374d99d459ebf191562cf35e857
+msgid ""
+"``--tor-proxy`` — on Tails, *everything* must go via Tor (the OS enforces"
+" this), so the niche \"only .onion via Tor\" mode that ``--tor-proxy`` "
+"provides does not apply."
+msgstr ""
+"``--tor-proxy`` — 在 Tails 上*所有*連線都必須走 Tor（OS 強制），因此 "
+"``--tor-proxy`` 所提供的「只讓 .onion 走 Tor」這種利基模式並不適用。"
+
+#: ../../source/tor-and-proxies.rst:81 9f3ca48d12dc486f90c03ffe41718613
+msgid "Installation over Tor on Tails"
+msgstr "於 Tails 上透過 Tor 安裝"
+
+#: ../../source/tor-and-proxies.rst:83 ab3b9919f7f74ff4beb43ab4074bff85
+msgid ""
+"``pip`` itself does not know about Tor; on Tails you need ``torsocks`` to"
+" wrap it:"
+msgstr ""
+"``pip`` 本身不認識 Tor；在 Tails 上需要用 ``torsocks`` 包裝："
+
+#: ../../source/tor-and-proxies.rst:89 e854424977ab4fac80306f73228c00c3
+msgid ""
+"After install, the binary lands in ``~/.local/bin/maigret``. If "
+"``maigret: command not found``, either add ``~/.local/bin`` to ``PATH`` "
+"or invoke it as ``python3 -m maigret <username>``."
+msgstr ""
+"安裝後執行檔位於 ``~/.local/bin/maigret``。若出現 ``maigret: command not "
+"found``，請將 ``~/.local/bin`` 加入 ``PATH``，或以 ``python3 -m maigret "
+"<username>`` 呼叫。"
+
+#: ../../source/tor-and-proxies.rst:92 fff56857189a4a75981183aff9959fac
+msgid "Persisting Maigret across Tails sessions"
+msgstr "在 Tails Session 之間保留 Maigret"
+
+#: ../../source/tor-and-proxies.rst:94 de81c5ea52de48c88d5ce060c63f484a
+msgid ""
+"Tails wipes ``~/.local/`` on reboot unless you configure the Persistent "
+"Storage to keep it. This is Tails configuration, not Maigret "
+"configuration — see the official Tails docs:"
+msgstr ""
+"Tails 重開機時會清掉 ``~/.local/``，除非您將 Persistent Storage 設定為保留"
+"它。這是 Tails 的設定，不是 Maigret 的 — 請見官方 Tails 文件："
+
+#: ../../source/tor-and-proxies.rst:96 69225a0d04be432787afadc60af0b934
+msgid ""
+"`Persistent Storage on Tails "
+"<https://tails.boum.org/doc/persistent_storage/>`_"
+msgstr ""
+"`Tails 上的 Persistent Storage <https://tails.boum.org/doc/persistent_storage/>`_"
+
+#: ../../source/tor-and-proxies.rst:97 e083a1dae9f343aa891db0b60fc623a3
+msgid ""
+"`Configuring Persistent Storage features "
+"<https://tails.boum.org/doc/persistent_storage/configure/>`_"
+msgstr ""
+"`設定 Persistent Storage 功能 <https://tails.boum.org/doc/persistent_storage/configure/>`_"
+
+#: ../../source/tor-and-proxies.rst:99 fc599cb760a040a0a7518d55a48d360a
+msgid ""
+"A step-by-step recipe contributed by a user (persisting "
+"``~/.local/lib/python3.9`` and ``~/.local/bin`` and patching ``.bashrc``)"
+" is in `issue #544 "
+"<https://github.com/soxoj/maigret/issues/544#issuecomment-1356469171>`__."
+" Treat it as a starting point: the Python version and Tails internals "
+"change between Tails releases."
+msgstr ""
+"一位使用者貢獻的逐步教學（將 ``~/.local/lib/python3.9`` 與 ``~/.local/bin`` "
+"設為持久化，並修改 ``.bashrc``）位於 `issue #544 "
+"<https://github.com/soxoj/maigret/issues/544#issuecomment-1356469171>`__。"
+"請視為起點：Python 版本與 Tails 內部會隨 Tails 版本更新而改變。"
+
+#: ../../source/tor-and-proxies.rst:102 900ad4157e8d4f27aa39904aba72f3eb
+msgid "Reports on Tails — where to save them"
+msgstr "Tails 上的報告 — 該存到哪裡"
+
+#: ../../source/tor-and-proxies.rst:104 4ff562dd65444b48963c5543a5c65675
+msgid ""
+"The default ``reports/`` directory lives next to the working directory "
+"and is wiped with the amnesiac session. To save reports somewhere "
+"persistent, either pass ``-fo``:"
+msgstr ""
+"預設 ``reports/`` 目錄位於工作目錄旁，會隨健忘 Session 一併清除。若要把報告"
+"存到持久位置，可使用 ``-fo``："
+
+#: ../../source/tor-and-proxies.rst:110 5da1386e00254731916273626d3c3805
+msgid ""
+"or set ``\"reports_path\"`` in your ``settings.json`` to a persistent "
+"path. See :doc:`settings`."
+msgstr ""
+"或於 ``settings.json`` 中將 ``\"reports_path\"`` 設為持久路徑。請見 "
+":doc:`settings`。"
+
+#: ../../source/tor-and-proxies.rst:113 87a6fbc9bbcc4059b334f8a855b09c4c
+msgid "Programmatic equivalents (Python library)"
+msgstr "程式化等效用法（Python 函式庫）"
+
+#: ../../source/tor-and-proxies.rst:115 855e0aa48c5b4298b08b58a14bcbb058
+msgid ""
+"The same options are available through the Python API. See :doc:`library-"
+"usage` — the relevant keyword arguments are ``proxy=``, ``tor_proxy=`` "
+"and ``i2p_proxy=``, accepting the same URL formats as the CLI flags."
+msgstr ""
+"相同選項也可透過 Python API 使用。請見 :doc:`library-usage` — 對應的關鍵字"
+"參數為 ``proxy=``、``tor_proxy=`` 與 ``i2p_proxy=``，接受與 CLI 旗標相同的 "
+"URL 格式。"
+
+#: ../../source/tor-and-proxies.rst:118 72d491b721e945bbb7a89c431271d2a1
+msgid "See also"
+msgstr "另請參閱"
+
+#: ../../source/tor-and-proxies.rst:120 85aec769ffad4797bdcace040a7a101e
+msgid ":doc:`command-line-options` — full reference for the three flags."
+msgstr ":doc:`command-line-options` — 三個旗標的完整參考。"
+
+#: ../../source/tor-and-proxies.rst:121 7b22c010f14b4edd9c413ec495774818
+msgid ""
+"`TROUBLESHOOTING.md "
+"<https://github.com/soxoj/maigret/blob/main/TROUBLESHOOTING.md>`_ — quick"
+" recipes for ``.onion`` / I2P sites and for WAF-induced 403s."
+msgstr ""
+"`TROUBLESHOOTING.md <https://github.com/soxoj/maigret/blob/main/TROUBLESHOOTING.md>`_ "
+"— 處理 ``.onion`` / I2P 網站及 WAF 觸發 403 的快速作法。"
+
+#: ../../source/tor-and-proxies.rst:122 ce1a5bdbf53845cba7da819ce76b447f
+msgid ":doc:`library-usage` — proxy options for embedded use."
+msgstr ":doc:`library-usage` — 嵌入式使用時的代理選項。"

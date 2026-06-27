@@ -1,0 +1,166 @@
+# Traditional Chinese translation of Maigret documentation.
+# Copyright (C) 2025, soxoj
+# This file is distributed under the same license as the Maigret package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Maigret 0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-27 15:55+0800\n"
+"PO-Revision-Date: 2026-06-27 16:00+0800\n"
+"Last-Translator: \n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../source/tags.rst:4 3a1ef6a3232a4f699ff5387dbef72c4d
+msgid "Tags"
+msgstr "標籤"
+
+#: ../../source/tags.rst:6 6f0e737e87904cdcbb03f44f167f6a0f
+msgid ""
+"The use of tags allows you to select a subset of the sites from big "
+"Maigret DB for search."
+msgstr ""
+"標籤可讓您從龐大的 Maigret 資料庫中挑選出特定子集的網站進行搜尋。"
+
+#: ../../source/tags.rst:9 1e05eda234704395ac5beb143e93886a
+msgid "Tags markup is still not stable."
+msgstr "標籤標記目前尚未穩定。"
+
+#: ../../source/tags.rst:11 944ebe4c488e4546870c84cba985e082
+msgid "There are several types of tags:"
+msgstr "標籤有以下幾種類型："
+
+#: ../../source/tags.rst:13 9bcb343b200b4f9894cd92d8fa7ef998
+msgid ""
+"**Country codes**: ``us``, ``jp``, ``br``... (`ISO 3166-1 alpha-2 "
+"<https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2>`_). A country tag "
+"means that having an account on the site implies a connection to that "
+"country — either origin or residence. The goal is attribution, not "
+"perfect accuracy."
+msgstr ""
+"**國家代碼**：``us``、``jp``、``br``…（`ISO 3166-1 alpha-2 "
+"<https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2>`_）。國家標籤代表在該網站"
+"擁有帳號意味著與該國有所關聯 — 出身地或居住地皆有可能。目標是進行歸因，"
+"而非追求完全精準。"
+
+#: ../../source/tags.rst:15 6f2f79857c8f4f578e3d5a39d4f87f09
+msgid ""
+"**Global sites** (GitHub, YouTube, Reddit, Medium, etc.) get **no country"
+" tag** — an account there says nothing about where a person is from."
+msgstr ""
+"**全球性網站**（GitHub、YouTube、Reddit、Medium 等）**不會掛上國家標籤** — "
+"於這些網站擁有帳號並無法透露其所在地。"
+
+#: ../../source/tags.rst:16 aa5828d7adc7421d98e4fa7a74188be2
+msgid ""
+"**Regional/local sites** where an account implies a specific country "
+"**must** have a country tag: ``VK`` → ``ru``, ``Naver`` → ``kr``, "
+"``Zhihu`` → ``cn``."
+msgstr ""
+"**區域/在地網站**只要擁有帳號就指向特定國家，**必須**掛國家標籤：``VK`` → "
+"``ru``、``Naver`` → ``kr``、``Zhihu`` → ``cn``。"
+
+#: ../../source/tags.rst:17 f40ccd71310f4e2caed85d9e72100109
+msgid ""
+"Multiple country tags are allowed when a service is used predominantly in"
+" a few countries (e.g. ``Xing`` → ``de``, ``eu``)."
+msgstr ""
+"當某項服務主要在少數幾個國家使用時，可掛多個國家標籤（例如 ``Xing`` → "
+"``de``、``eu``）。"
+
+#: ../../source/tags.rst:18 b995f0aa33c444f5b7fc509a99d45597
+msgid ""
+"Do **not** assign country tags based on traffic statistics alone — a site"
+" popular in India by traffic is not \"Indian\" if it is used globally."
+msgstr ""
+"**請勿**僅憑流量統計決定國家標籤 — 在印度流量高的網站若是全球使用，並不算"
+"「印度網站」。"
+
+#: ../../source/tags.rst:20 7aa389781e3a408490ce1d7eadf51f87
+msgid ""
+"**Site engines**. Most of them are forum engines now: ``uCoz``, "
+"``vBulletin``, ``XenForo`` et al. Full list of engines stored in the "
+"Maigret database."
+msgstr ""
+"**網站引擎**。目前大多為論壇引擎：``uCoz``、``vBulletin``、``XenForo`` 等等。"
+"完整引擎清單儲存於 Maigret 資料庫中。"
+
+#: ../../source/tags.rst:22 7c6d2900fc6c458a8f71be34bae6c8d2
+msgid ""
+"**Sites' subject/type and interests of its users**. Full list of "
+"\"standard\" tags is `present in the source code "
+"<https://github.com/soxoj/maigret/blob/main/maigret/sites.py#L13>`_ only "
+"for a moment."
+msgstr ""
+"**網站的主題/類型，以及使用者的興趣**。「標準」標籤的完整清單目前僅"
+"`位於原始碼中 <https://github.com/soxoj/maigret/blob/main/maigret/sites.py#L13>`_。"
+
+#: ../../source/tags.rst:25 0e6329fc6fa245ac863996a1d6f4ec83
+msgid "Usage"
+msgstr "使用方式"
+
+#: ../../source/tags.rst:26 0900c78a447043b59050ba4bddf8049e
+msgid ""
+"``--tags us,jp`` -- search on US and Japanese sites (actually marked as "
+"such in the Maigret database)"
+msgstr ""
+"``--tags us,jp`` -- 於美國與日本網站搜尋（依 Maigret 資料庫中實際標記）"
+
+#: ../../source/tags.rst:28 763d52928a89430bafd13b16be35fee3
+msgid "``--tags coding`` -- search on sites related to software development."
+msgstr "``--tags coding`` -- 於與軟體開發相關的網站搜尋。"
+
+#: ../../source/tags.rst:30 d3e572df6c294ebb9c6b9c2431716d40
+msgid "``--tags ucoz`` -- search on uCoz sites only (mostly CIS countries)"
+msgstr "``--tags ucoz`` -- 只於 uCoz 網站搜尋（多為獨立國協國家）"
+
+#: ../../source/tags.rst:33 1d8de4e17ea3492e8b398b1dfed4aac0
+msgid "Blacklisting (excluding) tags"
+msgstr "黑名單（排除）標籤"
+
+#: ../../source/tags.rst:34 acb66d2dbe184d87bbfe528b7479f3a4
+msgid ""
+"You can exclude sites with certain tags from the search using "
+"``--exclude-tags``:"
+msgstr ""
+"可以使用 ``--exclude-tags`` 從搜尋中排除帶有特定標籤的網站："
+
+#: ../../source/tags.rst:36 c9e650c6ad6c445e95c6d46afa9126b9
+msgid ""
+"``--exclude-tags porn,dating`` -- skip all sites tagged with ``porn`` or "
+"``dating``."
+msgstr ""
+"``--exclude-tags porn,dating`` -- 跳過所有標籤為 ``porn`` 或 ``dating`` 的網站。"
+
+#: ../../source/tags.rst:38 ab62e442a8264dd9b9c628f1dfbde85f
+msgid "``--exclude-tags ru`` -- skip all Russian sites."
+msgstr "``--exclude-tags ru`` -- 跳過所有俄羅斯網站。"
+
+#: ../../source/tags.rst:40 facbf31378d1471da3407cb75c7bd946
+msgid ""
+"You can combine ``--tags`` and ``--exclude-tags`` to fine-tune your "
+"search:"
+msgstr ""
+"可結合 ``--tags`` 與 ``--exclude-tags`` 精細調整搜尋："
+
+#: ../../source/tags.rst:42 4b1b34c8b236482094b9ee8f61d8e248
+msgid ""
+"``--tags forum --exclude-tags ru`` -- search on forum sites, but skip "
+"Russian ones."
+msgstr ""
+"``--tags forum --exclude-tags ru`` -- 於論壇網站搜尋，但跳過俄羅斯網站。"
+
+#: ../../source/tags.rst:44 7ac0df15384a461d81cc1f388eb3a3b1
+msgid ""
+"In the web interface, the tag cloud supports three states per tag: click "
+"once to **include** (green), click again to **exclude** "
+"(dark/strikethrough), and click once more to return to **neutral** (red)."
+msgstr ""
+"在 Web 介面中，標籤雲對每個標籤支援三種狀態：點一次設為**納入**（綠色）、"
+"再點一次設為**排除**（深色/刪除線），再點一次回到**中性**（紅色）。"

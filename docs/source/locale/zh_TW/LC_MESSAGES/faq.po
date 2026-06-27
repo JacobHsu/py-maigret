@@ -1,0 +1,383 @@
+# Traditional Chinese translation of Maigret documentation.
+# Copyright (C) 2025, soxoj
+# This file is distributed under the same license as the Maigret package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Maigret 0.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-27 15:55+0800\n"
+"PO-Revision-Date: 2026-06-27 16:00+0800\n"
+"Last-Translator: \n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../../source/faq.rst:4 d621f0b23f4645be8641182edab2b83d
+msgid "FAQ"
+msgstr "常見問題"
+
+#: ../../source/faq.rst:6 1c24d893b7334c7b843a68ac8bf85984
+msgid ""
+"Short answers to the questions users most often type into the docs "
+"search. For deeper coverage each section links to the relevant page."
+msgstr ""
+"使用者最常在文件搜尋輸入的問題之簡短答覆。更深入的內容各章節皆連結至相關頁面。"
+
+#: ../../source/faq.rst:10 3465303fb1004043a772d15adb34a3a3
+msgid "Can I search by email address?"
+msgstr "可以用 email 位址搜尋嗎？"
+
+#: ../../source/faq.rst:12 a6dc86cadac94ab1a9460fe285b23445
+msgid ""
+"**No.** Maigret only takes a username (or one of the :doc:`supported "
+"identifier types <supported-identifier-types>`) as input — searching by "
+"an email or mail address is out of scope. Looking up a mail address "
+"requires different techniques (probing password-reset flows, registration"
+" endpoints) and is the job of a separate class of tool."
+msgstr ""
+"**不行。** Maigret 僅接受使用者名稱（或 :doc:`支援的識別碼類型 "
+"<supported-identifier-types>` 之一）作為輸入 — 以 email 或郵件位址搜尋不在"
+"範圍內。查 email 需要不同技術（探測密碼重置流程、註冊端點），屬於另一類工具"
+"的工作。"
+
+#: ../../source/faq.rst:19 2b297335f0ba4ec798cfcfde72fe4972
+msgid "Recommended open-source tools for email lookup:"
+msgstr "建議的 email 查詢開源工具："
+
+#: ../../source/faq.rst:21 b706f403d56f4cdb9f69a9b8196c7080
+msgid "`mailcat <https://github.com/sharsil/mailcat>`_"
+msgstr "`mailcat <https://github.com/sharsil/mailcat>`_"
+
+#: ../../source/faq.rst:22 cbb808bedefd4679af492640c2152d48
+msgid "`holehe <https://github.com/megadose/holehe>`_"
+msgstr "`holehe <https://github.com/megadose/holehe>`_"
+
+#: ../../source/faq.rst:23 29e703d5e2d64003a60c25793546ce86
+msgid "`user-scanner <https://github.com/kaifcodec/user-scanner>`_"
+msgstr "`user-scanner <https://github.com/kaifcodec/user-scanner>`_"
+
+#: ../../source/faq.rst:25 939fc2085ffe429cbc788fb420245abc
+msgid "Online services:"
+msgstr "線上服務："
+
+#: ../../source/faq.rst:27 7a5a0553b4104a359a4befb0159862fa
+msgid "`Noimosiny <https://noimosiny.com>`_"
+msgstr "`Noimosiny <https://noimosiny.com>`_"
+
+#: ../../source/faq.rst:28 59d592a99e4444789ee8ca05b5972a75
+msgid "`OSINT Industries <https://osint.industries>`_"
+msgstr "`OSINT Industries <https://osint.industries>`_"
+
+#: ../../source/faq.rst:29 c56d6ac80599401dadecbb427121bcaa
+msgid "`Epieos <https://epieos.com>`_"
+msgstr "`Epieos <https://epieos.com>`_"
+
+#: ../../source/faq.rst:31 eecbfe80b9bc4f36859177114834461a
+msgid ""
+"Note: if Maigret has already found an account for a username, it often "
+"extracts the linked email from the profile page automatically — see :ref"
+":`extracting-information-from-pages`."
+msgstr ""
+"提醒：若 Maigret 已找到某使用者名稱的帳號，通常會自動從個人頁面擷取關聯 "
+"email — 請見 :ref:`extracting-information-from-pages`。"
+
+#: ../../source/faq.rst:36 f8eaa7a4ab344c9d9d480919b7f3ddbc
+msgid "Can I configure a proxy / SOCKS / Tor / I2P?"
+msgstr "可以設定 proxy / SOCKS / Tor / I2P 嗎？"
+
+#: ../../source/faq.rst:38 b2d5136c27aa4e1894c4e9397dafe097
+msgid "**Yes.** Three flags cover three distinct goals:"
+msgstr "**可以。** 三個旗標對應三種不同目的："
+
+#: ../../source/faq.rst:40 4d05f22fda384edb9b54e934dae29a6c
+msgid ""
+"``--proxy URL`` — route **every** check through the given HTTP or SOCKS "
+"proxy (also the right flag for routing the whole run through Tor with "
+"``socks5://127.0.0.1:9050``, a residential proxy, or a corporate "
+"gateway)."
+msgstr ""
+"``--proxy URL`` — 將**所有**檢查經由指定的 HTTP 或 SOCKS 代理路由（要把整次"
+"執行透過 Tor ``socks5://127.0.0.1:9050``、住宅代理或公司閘道發送，也是用"
+"這個旗標）。"
+
+#: ../../source/faq.rst:44 24858ebcc84c44659479a62104a24318
+msgid ""
+"``--tor-proxy URL`` — used **only** for ``.onion`` sites in the database."
+" Clearweb sites still go via your direct connection (or ``--proxy`` if "
+"set)."
+msgstr ""
+"``--tor-proxy URL`` — **僅**用於資料庫中的 ``.onion`` 網站。明網網站仍走"
+"您的直連（若有設定 ``--proxy`` 則改走它）。"
+
+#: ../../source/faq.rst:47 e598d7ce7a0744cd8e64e6a9f3919dac
+msgid "``--i2p-proxy URL`` — same idea, only for ``.i2p`` hosts."
+msgstr "``--i2p-proxy URL`` — 同概念，只用於 ``.i2p`` 主機。"
+
+#: ../../source/faq.rst:49 64a8150e444c4536a7ab26f775c66ba8
+msgid ""
+"The most common confusion is ``--proxy`` vs ``--tor-proxy``: ``--proxy`` "
+"is \"everything through this gateway\", ``--tor-proxy`` is \"only onion "
+"sites through Tor\"."
+msgstr ""
+"最常見的混淆是 ``--proxy`` 與 ``--tor-proxy``：``--proxy`` 意為「所有連線都"
+"走此閘道」，``--tor-proxy`` 則是「只有 onion 網站走 Tor」。"
+
+#: ../../source/faq.rst:53 5e94f3e7c67c465391a955b35231b328
+msgid ""
+"Full walkthrough (Tor Browser vs system ``tor`` port numbers, Tails OS, "
+"timeout / retry tuning): :doc:`tor-and-proxies`."
+msgstr ""
+"完整教學（Tor Browser 與系統 ``tor`` 連接埠差異、Tails OS、逾時/重試調校）："
+":doc:`tor-and-proxies`。"
+
+#: ../../source/faq.rst:56 6d01dc202e48426caa581f0380c52ca6
+msgid ""
+"If your goal is actually \"bypass WAF blocks / fix 403 errors\", see the "
+"*Sites fail / timeout / 403* section below — a residential proxy almost "
+"always outperforms Tor or a VPN for that."
+msgstr ""
+"若您真正的目標其實是「繞過 WAF 封鎖 / 解決 403 錯誤」，請見下方 *Sites fail "
+"/ timeout / 403* 章節 — 對此而言，住宅代理幾乎總是優於 Tor 或 VPN。"
+
+#: ../../source/faq.rst:61 ab129968c6a54b8da538fffc686cb0cb
+msgid "Can I use a VPN with Maigret?"
+msgstr "可以搭配 VPN 使用 Maigret 嗎？"
+
+#: ../../source/faq.rst:63 d4b910e2722c4cb3af891c97c4395b88
+msgid ""
+"**Yes**, but ``--proxy`` is usually a better choice. A VPN works "
+"transparently at the OS level — Maigret needs no special configuration to"
+" use one. However:"
+msgstr ""
+"**可以**，但通常 ``--proxy`` 是更好的選擇。VPN 在 OS 層透明運作 — Maigret "
+"不需要特殊設定即可使用。然而："
+
+#: ../../source/faq.rst:67 d7206bf577534140bc7eb4be661df283
+msgid ""
+"``--proxy`` is per-process: it does not affect other apps and does not "
+"leak when toggled."
+msgstr ""
+"``--proxy`` 為個別程序：不會影響其他應用，切換時也不會洩漏。"
+
+#: ../../source/faq.rst:69 a11db7596f8d46bf83b52f4e2df3cc4a
+msgid ""
+"``--proxy`` makes the egress IP visible in logs, which is useful when "
+"diagnosing why a batch of sites returned ``UNKNOWN``."
+msgstr ""
+"``--proxy`` 會讓出口 IP 出現在 log 中，當需要診斷大批網站為何回 "
+"``UNKNOWN`` 時相當有用。"
+
+#: ../../source/faq.rst:71 586a313a86b84b3d83a6299114921957
+msgid ""
+"``--proxy`` accepts a different value per run, so you can rotate between "
+"residential and datacenter exits without touching system network "
+"settings."
+msgstr ""
+"``--proxy`` 每次執行可接受不同值，因此可以在住宅與機房出口之間輪換，"
+"完全不用動到系統網路設定。"
+
+#: ../../source/faq.rst:75 1e8e55d31ab54254b6dadc77711a5f9d
+msgid ""
+"If a lot of sites are returning 403, the cause is almost certainly that "
+"the VPN exit IP is on a WAF blocklist (Cloudflare, DDoS-Guard, Akamai all"
+" blanket-block common VPN ranges). A residential proxy via ``--proxy`` is"
+" the usual fix — see the `\"Lots of sites fail / timeout / return 403\" "
+"section <https://github.com/soxoj/maigret/blob/main/TROUBLESHOOTING.md"
+"#lots-of-sites-fail--timeout--return-403>`_ in TROUBLESHOOTING.md."
+msgstr ""
+"若大量網站回 403，原因幾乎可以肯定是 VPN 出口 IP 落在 WAF 黑名單上"
+"（Cloudflare、DDoS-Guard、Akamai 普遍全段封鎖常見 VPN 區段）。透過 "
+"``--proxy`` 使用住宅代理通常即可解決 — 請見 TROUBLESHOOTING.md 中"
+"`\"Lots of sites fail / timeout / return 403\" 章節 "
+"<https://github.com/soxoj/maigret/blob/main/TROUBLESHOOTING.md#lots-of-sites-fail--timeout--return-403>`_。"
+
+#: ../../source/faq.rst:84 4ac564d3046b4643966e80b1683b5c91
+msgid "Does Maigret check domains via DNS?"
+msgstr "Maigret 會透過 DNS 檢查網域嗎？"
+
+#: ../../source/faq.rst:86 f7302ebe6f394a5da6f0d58306c74672
+#, python-brace-format
+msgid ""
+"**Yes, experimentally.** With ``--with-domains`` Maigret resolves a small"
+" set of ``{username}.<tld>`` patterns through DNS (A-records) in parallel"
+" with the normal HTTP checks. The current set is ``.ddns.net``, ``.com``,"
+" ``.pro``, ``.me``, ``.biz``, ``.email``, ``.guru`` — 7 entries in the "
+"database with ``protocol: dns``."
+msgstr ""
+"**會，目前為實驗性。** 加上 ``--with-domains`` 後，Maigret 會與一般 HTTP "
+"檢查並行，透過 DNS（A 記錄）解析少量 ``{username}.<tld>`` 形式的網域。"
+"目前清單為 ``.ddns.net``、``.com``、``.pro``、``.me``、``.biz``、"
+"``.email``、``.guru`` — 資料庫中 7 個 ``protocol: dns`` 條目。"
+
+#: ../../source/faq.rst:96 ab7888f57a2c41e1a1407392bcc01d1b
+msgid ""
+"The flag is marked **experimental**: DNS-only checks can flag parking "
+"domains and catch-all wildcards as if the username were registered, so "
+"treat hits as a lead rather than confirmation."
+msgstr ""
+"此旗標標記為**實驗性**：純 DNS 檢查可能將 parking 網域與萬用比對誤判為已被"
+"註冊，請將命中視為線索而非確認。"
+
+#: ../../source/faq.rst:100 d280bfac7d4447dfa0e57972eed86697
+msgid ""
+"If your task is wider DNS reconnaissance — subdomain enumeration, WHOIS "
+"history, typo-squatting — Maigret is the wrong tool. Established "
+"alternatives:"
+msgstr ""
+"若您要做的是更廣泛的 DNS 偵察 — 子網域列舉、WHOIS 歷史、typo-squatting — "
+"Maigret 不是適合的工具。已成熟的替代方案："
+
+#: ../../source/faq.rst:104 5708fe43578c4f3094bda3fb24ed29eb
+msgid ""
+"`dnstwist <https://github.com/elceef/dnstwist>`_ — typo-squatting and "
+"look-alike domains."
+msgstr ""
+"`dnstwist <https://github.com/elceef/dnstwist>`_ — typo-squatting 與"
+"近似網域。"
+
+#: ../../source/faq.rst:106 a450903f1862446790b2861dfac9b639
+msgid ""
+"`amass <https://github.com/owasp-amass/amass>`_ / `subfinder "
+"<https://github.com/projectdiscovery/subfinder>`_ — subdomain "
+"enumeration."
+msgstr ""
+"`amass <https://github.com/owasp-amass/amass>`_ / `subfinder "
+"<https://github.com/projectdiscovery/subfinder>`_ — 子網域列舉。"
+
+#: ../../source/faq.rst:109 121f7498bb5244a6a2545780a36c8fb0
+msgid ""
+"`theHarvester <https://github.com/laramies/theHarvester>`_ — email / host"
+" / subdomain harvesting by domain."
+msgstr ""
+"`theHarvester <https://github.com/laramies/theHarvester>`_ — 依網域蒐集"
+" email / host / 子網域。"
+
+#: ../../source/faq.rst:113 8ef9e45baf7a40b19dc43e15ab0dabe4
+msgid "Is there a Maigret Telegram bot?"
+msgstr "有 Maigret 的 Telegram 機器人嗎？"
+
+#: ../../source/faq.rst:115 f3486575519a47fb9760e87f94416ad3
+msgid ""
+"**Yes.** A community-maintained bot lets you run Maigret without "
+"installing anything locally:"
+msgstr ""
+"**有。** 由社群維護的機器人讓您不需在本機安裝任何東西即可執行 Maigret："
+
+#: ../../source/faq.rst:118 b3eb8dcbcdc7490489964d7c843c1505
+msgid ""
+"Working instance: `sites.google.com/view/maigret-bot-link "
+"<https://sites.google.com/view/maigret-bot-link>`_ (redirect — the hosted"
+" bot may move between providers)."
+msgstr ""
+"可用機器人入口：`sites.google.com/view/maigret-bot-link "
+"<https://sites.google.com/view/maigret-bot-link>`_（轉址連結 — 託管的機器人"
+"可能會在不同服務商之間搬遷）。"
+
+#: ../../source/faq.rst:121 79d6875150674dcabf5168aec98bcb21
+msgid ""
+"Source code: `github.com/soxoj/maigret-tg-bot <https://github.com/soxoj"
+"/maigret-tg-bot>`_."
+msgstr ""
+"原始碼：`github.com/soxoj/maigret-tg-bot <https://github.com/soxoj/maigret-tg-bot>`_。"
+
+#: ../../source/faq.rst:124 5c2deb0829b34fcda49d49882bde5cca
+msgid ""
+"On the question of *searching Telegram itself*: Maigret checks whether a "
+"``t.me/<user>`` page exists as part of the normal run, but it does not "
+"parse channels, posts, members, or message contents. For Telegram content"
+" OSINT you need a dedicated tool."
+msgstr ""
+"關於*搜尋 Telegram 本身*：Maigret 一般執行時會檢查 ``t.me/<user>`` 頁面是否"
+"存在，但不會解析頻道、貼文、成員或訊息內容。要對 Telegram 內容進行 OSINT，"
+"請使用專門工具。"
+
+#: ../../source/faq.rst:130 0b5e8307239b4e4d90eca00c591a5f93
+msgid "Where is the web interface?"
+msgstr "Web 介面在哪裡？"
+
+#: ../../source/faq.rst:136 8b212e3a6e7a48bba6eab62228c903d5
+msgid ""
+"Then open http://127.0.0.1:5000. Screenshots and a full walkthrough are "
+"in :ref:`web-interface`."
+msgstr ""
+"接著開啟 http://127.0.0.1:5000。截圖與完整教學請見 :ref:`web-interface`。"
+
+#: ../../source/faq.rst:140 17c152c500164708a20e5297df411ef7
+msgid "Sites fail / timeout / return 403 — connection failures"
+msgstr "網站失敗 / 逾時 / 回 403 — 連線失敗"
+
+#: ../../source/faq.rst:142 078d86c7c4df4e57a36698a05b2c3d54
+msgid ""
+"This is the most common report and is almost always caused by anti-bot "
+"protection (Cloudflare, DDoS-Guard, Akamai) or a slow link, not by a bug "
+"in Maigret. Quick tweaks, in order:"
+msgstr ""
+"這是最常見的回報，幾乎都是反爬蟲防護（Cloudflare、DDoS-Guard、Akamai）或"
+"慢速連線造成，而非 Maigret 的 bug。依順序快速調校："
+
+#: ../../source/faq.rst:146 608a1b8802d54249ad2a2c0e073e03dd
+msgid ""
+"``--timeout 60`` — the default 30 s is tight for slow networks and for "
+"Tor."
+msgstr ""
+"``--timeout 60`` — 預設 30 秒對慢速網路與 Tor 來說過於緊迫。"
+
+#: ../../source/faq.rst:148 69e4e3f29fbc46d38f602539ccd1f7fd
+msgid "``--retries 2`` — covers transient failures."
+msgstr "``--retries 2`` — 涵蓋暫時性失敗。"
+
+#: ../../source/faq.rst:149 37d18e5d49c6488397dedfdcc5f4adba
+msgid "``-n 20`` — lower concurrency reduces WAF rate-limiting."
+msgstr "``-n 20`` — 降低併發可減少 WAF 限速。"
+
+#: ../../source/faq.rst:150 dfc6ce9703d542d4bf4186798f352b06
+msgid ""
+"``--proxy http://user:pass@residential-proxy:port`` — datacenter IPs "
+"(AWS, GCP, DigitalOcean) and most VPN ranges are blanket-blocked; "
+"residential / mobile exits usually fix the bulk of 403s."
+msgstr ""
+"``--proxy http://user:pass@residential-proxy:port`` — 機房 IP（AWS、GCP、"
+"DigitalOcean）以及大多數 VPN 區段都被全段封鎖；改走住宅 / 行動出口通常可解掉"
+"大部分 403。"
+
+#: ../../source/faq.rst:154 9421a929d8194812bed5e2896373938d
+msgid ""
+"The full troubleshooting matrix (per-error recipes for 403, timeout, SSL,"
+" captcha, ``UNKNOWN`` floods) lives in `TROUBLESHOOTING.md "
+"<https://github.com/soxoj/maigret/blob/main/TROUBLESHOOTING.md>`_."
+msgstr ""
+"完整疑難排解清單（針對 403、逾時、SSL、CAPTCHA、``UNKNOWN`` 洪水的逐錯誤"
+"對策）位於 `TROUBLESHOOTING.md <https://github.com/soxoj/maigret/blob/main/TROUBLESHOOTING.md>`_。"
+
+#: ../../source/faq.rst:160 015b994437684029af28784cbaa60732
+msgid "How do I generate a PDF report?"
+msgstr "如何產生 PDF 報告？"
+
+#: ../../source/faq.rst:162 d0e204e7abf746f5885ca6bf642cf789
+msgid ""
+"PDF support is an optional extra because it pulls heavy graphics "
+"dependencies:"
+msgstr ""
+"PDF 支援為選用 extra，因為它會拉入沉重的圖形相依套件："
+
+#: ../../source/faq.rst:170 780935458d594449ae4a6c907c3c7fbf
+msgid ""
+"On Linux / macOS you also need system libraries (Pango, Cairo, GDK-"
+"PixBuf). Per-OS install steps are in the *Optional: PDF reports* section "
+"of :doc:`installation`."
+msgstr ""
+"在 Linux / macOS 上還需要安裝系統函式庫（Pango、Cairo、GDK-PixBuf）。各 OS "
+"的安裝步驟請見 :doc:`installation` 的 *選用：PDF 報告* 章節。"
+
+#: ../../source/faq.rst:174 526bedd5f1c34d86b18decde0e752f86
+msgid ""
+"For other report formats (``--html``, ``--md``, ``--json``, ``--csv``, "
+"``--txt``, ``--xmind``), see :doc:`command-line-options`."
+msgstr ""
+"其他報告格式（``--html``、``--md``、``--json``、``--csv``、``--txt``、"
+"``--xmind``）請見 :doc:`command-line-options`。"
